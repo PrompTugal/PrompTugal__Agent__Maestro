@@ -3,7 +3,7 @@
  "made": "2026-12-07",
  "by": "cl-6.maestro@dinis gen 13 (session_016CrbJLBDcRJSva2DWpKKvV)",
  "source": "inventory-2026-12-07.json (00:34Z); shape: cl-8.jml leaver draft (SovereignWebsite/Site__Agent__Maestro, site/factory/dinis-cruz/cl-8/jml-drafts/leaver.md)",
- "state": "APPROVED by Dinis (event 09bca440, 02:08:38Z, in the maestro's session: \"yes, archive the leavers list as proposed\"; recorded by decisions b52007b). Keys retired by this batch record at 2026-12-07T02:12:12Z (security's route, 02:11Z); archive after security passes it, one at a time, wakes off first. The 11 for their cell lead are not in this batch.",
+ "state": "APPROVED by Dinis (event 09bca440, 02:08:38Z, in the maestro's session: \"yes, archive the leavers list as proposed\"; recorded by decisions b52007b). Done: 73 archived 02:14 to 02:25Z, one at a time; no wake was bound to any leaver. Five sessions showed unpushed work at archive (see unpushed_at_archive).",
  "order": [
   "agent (if it can still commit): state saved, successor or 'none, wound down', key retired, run report",
   "maestro: retitle '[archived] <title>, <note>'",
@@ -29,12 +29,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJJKUtCUXi5dhrb3Ahs)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:23:35Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:23:35Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
@@ -49,12 +49,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJJHiyZ6968bS1Y93CJ)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:23:41Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:23:41Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
@@ -69,12 +69,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJJUE14YL1LNKZprwAQ)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:23:48Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:23:48Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
@@ -89,12 +89,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJJUE14YL1LNKZprwAQ)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:23:58Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:23:58Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
@@ -109,12 +109,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJJUE14YL1LNKZprwAQ)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:24:04Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:24:04Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
@@ -129,12 +129,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJN5mzzdoq8UwEEtW16)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:24:13Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:24:13Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "none retired: the agent's current key belongs to its live session (DUPLICATE); this older session's key, if any, was superseded at its replacement"
   },
@@ -149,12 +149,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJNg1XgTNMAitqrwF7p)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:24:22Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:24:22Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "none retired: the agent's current key belongs to its live session (DUPLICATE); this older session's key, if any, was superseded at its replacement"
   },
@@ -169,12 +169,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:14:05Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:14:05Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.accountant@PrompTugal.dinis",
@@ -197,12 +197,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:14:15Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:14:15Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.algarve@PrompTugal.dinis",
@@ -225,12 +225,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:14:24Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:14:24Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.analyst@PrompTugal.dinis",
@@ -253,12 +253,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:14:33Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:14:33Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.backup@PrompTugal.dinis",
@@ -281,12 +281,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:14:43Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:14:43Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.bulletins@PrompTugal.dinis",
@@ -309,12 +309,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:14:52Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:14:52Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.checker@PrompTugal.dinis",
@@ -337,12 +337,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:15:03Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:15:03Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.civic@PrompTugal.dinis",
@@ -365,12 +365,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJLFjyG9SFuN6iBkNm6)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:24:32Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:24:32Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
@@ -405,12 +405,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:15:15Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:15:15Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.conductor@PrompTugal.dinis",
@@ -433,12 +433,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:15:25Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:15:25Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.correspondent@PrompTugal.dinis",
@@ -461,12 +461,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:15:36Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:15:36Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.curator@PrompTugal.dinis",
@@ -489,12 +489,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJJjXWM1qPZAH81ZrAz)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:24:38Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:24:38Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
@@ -509,12 +509,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:15:45Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:15:45Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.customers@PrompTugal.dinis",
@@ -557,12 +557,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:15:55Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:15:55Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.designer@PrompTugal.dinis",
@@ -605,12 +605,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:16:05Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:16:05Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.devops@PrompTugal.dinis",
@@ -633,12 +633,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:16:15Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:16:15Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.events@PrompTugal.dinis",
@@ -661,12 +661,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:16:22Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:16:22Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.higgsfield@PrompTugal.dinis",
@@ -689,12 +689,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:16:31Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:16:31Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.historian@PrompTugal.dinis",
@@ -717,12 +717,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:16:40Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:16:40Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.investors@PrompTugal.dinis",
@@ -745,12 +745,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:16:50Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:16:50Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.journalist@PrompTugal.dinis",
@@ -773,12 +773,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJNeBPeshWJNe67sw86)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:24:44Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:24:44Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
@@ -853,12 +853,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:17:02Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:17:02Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.librarian@dinis",
@@ -879,12 +879,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:17:11Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:17:11Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.library home helper",
@@ -905,12 +905,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:17:20Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:17:20Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.live@PrompTugal.dinis",
@@ -933,12 +933,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJLEL95wbzcGXGLSJos)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:24:55Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:24:55Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
@@ -953,12 +953,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:17:29Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:17:29Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.lvt@PrompTugal.dinis",
@@ -981,12 +981,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJNTwFDxiWPyafiwrf4)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:25:05Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:25:05Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
@@ -1041,12 +1041,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:17:38Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:17:38Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.ontologist@PrompTugal.dinis",
@@ -1069,12 +1069,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:17:48Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:17:48Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.outreach@PrompTugal.dinis",
@@ -1097,12 +1097,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:17:58Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:17:58Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.place.faro@PrompTugal.dinis",
@@ -1125,12 +1125,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJJ2nYoqRUkZsbp7Gah)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:25:13Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:25:13Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
@@ -1145,12 +1145,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:18:07Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:18:07Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.place.lisboa@PrompTugal.dinis",
@@ -1173,12 +1173,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:18:13Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:18:13Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.place.loule@PrompTugal.dinis",
@@ -1201,12 +1201,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:18:23Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:18:23Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.places@PrompTugal.dinis",
@@ -1229,12 +1229,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:18:32Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:18:32Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.programme@PrompTugal.dinis",
@@ -1257,12 +1257,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:18:41Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:18:41Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.researcher@PrompTugal.dinis",
@@ -1285,12 +1285,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:18:49Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:18:49Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.reviewer@PrompTugal.dinis",
@@ -1313,12 +1313,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:19:00Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:19:00Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
@@ -1341,12 +1341,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:19:11Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:19:11Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
@@ -1369,12 +1369,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:19:20Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:19:20Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.rights.helper.3@PrompTugal.dinis",
@@ -1397,12 +1397,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:19:31Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:19:31Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.rights.helper.4@PrompTugal.dinis",
@@ -1423,12 +1423,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:19:41Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:19:41Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.acores@PrompTugal.dinis",
@@ -1451,12 +1451,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:19:46Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:19:46Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.alentejo.2@PrompTugal.dinis",
@@ -1479,12 +1479,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:19:53Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:19:53Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.alentejo@PrompTugal.dinis",
@@ -1507,12 +1507,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:20:02Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:20:02Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.algarve@PrompTugal.dinis",
@@ -1535,12 +1535,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:20:13Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:20:13Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.centro.2@PrompTugal.dinis",
@@ -1563,12 +1563,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:20:23Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:20:23Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.centro@PrompTugal.dinis",
@@ -1591,12 +1591,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:20:29Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:20:29Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.lvt.2@PrompTugal.dinis",
@@ -1619,12 +1619,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:20:39Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:20:39Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.lvt@PrompTugal.dinis",
@@ -1647,12 +1647,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:20:45Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:20:45Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.madeira@PrompTugal.dinis",
@@ -1675,12 +1675,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:20:54Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:20:54Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.norte.2@PrompTugal.dinis",
@@ -1703,12 +1703,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:21:00Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:21:00Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.scout.norte@PrompTugal.dinis",
@@ -1731,12 +1731,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:21:12Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:21:12Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.security@dinis",
@@ -1759,12 +1759,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:21:22Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:21:22Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.sherpa@PrompTugal.dinis",
@@ -1787,12 +1787,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:21:31Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:21:31Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.signals@PrompTugal.dinis",
@@ -1815,12 +1815,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:21:41Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:21:41Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.site@PrompTugal.dinis",
@@ -1843,12 +1843,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:21:51Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:21:51Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.social@PrompTugal.dinis",
@@ -1931,12 +1931,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:21:58Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:21:58Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.startups@PrompTugal.dinis",
@@ -1959,12 +1959,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:22:07Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:22:07Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.synthetic@PrompTugal.dinis",
@@ -1987,12 +1987,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:22:17Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:22:17Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.telemetry@PrompTugal.dinis",
@@ -2015,12 +2015,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:22:22Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:22:22Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.translator@PrompTugal.dinis",
@@ -2043,12 +2043,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:22:32Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:22:32Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.travel@PrompTugal.dinis",
@@ -2071,12 +2071,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:23:04Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:23:04Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.video@PrompTugal.dinis",
@@ -2099,12 +2099,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:23:14Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:23:14Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.videos@PrompTugal.dinis",
@@ -2127,12 +2127,12 @@
    "proposed": "archive (no cell, idle over 48 hours)",
    "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "done: batch record d97405b (Security ff0c57a)",
+    "schedules-off": "none bound (checked 2026-12-07T02:23:25Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:23:25Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": {
     "agent": "cl-6.weather@PrompTugal.dinis",
@@ -2155,12 +2155,12 @@
    "proposed": "archive (replaced; live session is session_016CrbJKsegVvrJZmjp8PZAo)",
    "key_to_retire": "that session's key, if it published one (to check)",
    "checks": {
-    "state-saved": "open",
-    "handover": "open",
-    "keys-retired": "open",
-    "schedules-off": "open",
-    "run-report": "open",
-    "archived": "open"
+    "state-saved": "not asked (security's route: no leaver woken)",
+    "handover": "not asked (security's route: no leaver woken)",
+    "keys-retired": "n/a: agent's key belongs to its live session",
+    "schedules-off": "none bound (checked 2026-12-07T02:25:24Z)",
+    "run-report": "not asked (security's route: no leaver woken)",
+    "archived": "2026-12-07T02:25:24Z, by cl-6.maestro gen 13 at Dinis's words 09bca440"
    },
    "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   }
@@ -2174,5 +2174,12 @@
    "lead": 11,
    "older": 14
   }
- }
+ },
+ "unpushed_at_archive": [
+  "18 librarian unpushed_work=true (76eddf0)",
+  "36 scout.alentejo.2 unpushed_work=true",
+  "41 scout.lvt.2 unpushed_work=true",
+  "46 security@dinis unpushed_work=true",
+  "61 library session_016CrbJKCRkuuw98m2Eifzbd unpushed_work=true (branch key/cl-6.library-3)"
+ ]
 }
