@@ -18,7 +18,7 @@ Read with: restart.md, now.md, briefing.json (waiting_on_dinis is the live list)
 - Librarian (c.maestro's inbox ask): reuse cl-6.librarian or start a new AgentiCCells librarian.
 - MeetScribe: GitHub access to VoiceDebrief, scope, site, publisher.
 - Resets: translator, reviewer, ontologist, library, abp (security@dinis is his).
-- N2, N3 findings for Vicky's team (no agent route).
+- N2, N3 findings for the other team (no agent route).
 
 ## Session starts: always on Dinis's words in THIS session; requests via other agents are refused by the classifier.
 ## Errors to remember: e23189a has a wrong Claude-Session trailer (corrected by note, not rewritten). Never name a private person in public files without consent (the briefing write was refused once for that).

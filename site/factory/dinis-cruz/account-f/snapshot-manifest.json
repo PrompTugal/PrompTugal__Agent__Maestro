@@ -3,7 +3,7 @@
  "made_by": "cl-6.maestro@dinis",
  "source_repository": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
  "source_commit": "f646357",
- "note": "snapshot, no history; plus one local change (cells/index.json: #67 repositories exist); vicky.md left out (another team's tracker naming a person)",
+ "note": "snapshot, no history; plus one local change (cells/index.json: #67 repositories exist); other-team.md left out (another team's tracker naming a person)",
  "files": [
   {
    "path": "CLAUDE.md",
@@ -86,7 +86,7 @@
    "sha256": "4d4645ae2c2d661351d578a6e28360fe860911eaefbe8f767fd5564363a46868"
   },
   {
-   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-unblock-vickys-team.md",
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-unblock-other-team.md",
    "sha256": "00d915f99bc47f329d5996837376a7c69ca82570e68d1950c4dc23d88ebf436c"
   },
   {
@@ -282,7 +282,7 @@
    "sha256": "f88d22e4084c3b226cf212fe4c31662dffcf1edad989bef26af8caea5da8955a"
   },
   {
-   "path": "site/factory/dinis-cruz/account-f/plans/2026-11-26-vickys-team-upgrade.md",
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-11-26-other-team-upgrade.md",
    "sha256": "4ffd5a96797585e24eabd375d873bfbe666e8530f6620c487869fd940e146cc1"
   },
   {
@@ -450,7 +450,7 @@
    "sha256": "d6b3556f73e23c5b51d42d0d203e928a01499d6ab464195bc0bdeecc029e9fd6"
   },
   {
-   "path": "site/factory/dinis-cruz/account-f/start-prompts/vicky-conductor.md",
+   "path": "site/factory/dinis-cruz/account-f/start-prompts/other-team-conductor.md",
    "sha256": "78eef105fe579525c86971542597ad66a18aec27c5ec2bb21ccc9cfc2b39c0af"
   },
   {
@@ -458,7 +458,7 @@
    "sha256": "c74a4ce73e5617b741dc3a3179e67a1b7d92e74ae7a89b0d1fac44be90a3ac86"
   },
   {
-   "path": "site/factory/dinis-cruz/account-f/tools/vicky.py",
+   "path": "site/factory/dinis-cruz/account-f/tools/other_team.py",
    "sha256": "d6f5b52a3c34b501f52eaa50c58191530064e774009352f5f8d8bb3eb36ce1fc"
   },
   {

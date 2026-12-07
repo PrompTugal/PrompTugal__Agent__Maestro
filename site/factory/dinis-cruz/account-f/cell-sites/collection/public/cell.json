@@ -1,0 +1,59 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.collection.f",
+ "cell_repository": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+ "lead": "cl-6.collection@PrompTugal.dinis",
+ "members": [
+  "cl-6.data@PrompTugal.dinis",
+  "cl-6.data.london@PrompTugal.dinis",
+  "cl-6.reader@PrompTugal.dinis",
+  "cl-6.cyber@PrompTugal.dinis",
+  "cl-6.place.london@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.collection@PrompTugal.dinis",
+   "role": "lead",
+   "state": "DORMANT",
+   "working_on": "collection fix authorised, waiting to reset Dev",
+   "last_active": "2026-12-04T15:19:14Z"
+  },
+  {
+   "agent": "cl-6.data@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "twice-daily data wakes; 5 Dec 07:03 wake released (5e3d48e)",
+   "last_active": "2026-12-07T00:23:39Z"
+  },
+  {
+   "agent": "cl-6.data.london@PrompTugal.dinis",
+   "role": "member",
+   "state": "DORMANT",
+   "working_on": "NCSC and CERT-EU hosts for London data environment",
+   "last_active": "2026-12-03T11:47:04Z"
+  },
+  {
+   "agent": "cl-6.reader@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "Wikidata P62 list-4 attempt",
+   "last_active": "2026-12-05T01:24:52Z"
+  },
+  {
+   "agent": "cl-6.cyber@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "London cyber feed reader; NCSC (20) and CERT-EU (10) advisory feeds committed to Agent__Cyber dev",
+   "last_active": "2026-12-05T15:51:56Z"
+  },
+  {
+   "agent": "cl-6.place.london@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "London hourly feeds refreshed (News__Data 63563a7); London paused",
+   "last_active": "2026-12-06T18:15:12Z"
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead"
+}

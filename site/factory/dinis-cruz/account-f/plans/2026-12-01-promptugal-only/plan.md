@@ -81,7 +81,7 @@ Archive the 44 other sessions, plus the shared ones marked for archive above. Ar
    
    Keep the ones whose work is live, and archive the rest after capture. Several are blocked on Dinis: conductor, outreach, videos, events, signals, travel and infra.
 4. **London.** data.london and place.london are named PrompTugal but cover London. Their start record lapsed at 30 Nov 23:59 UTC. Should London stay in scope?
-5. **Vicky's team** is on her own account and is not affected.
+5. **the other team** is on her own account and is not affected.
 
 ## Lines for Dinis
 

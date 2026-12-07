@@ -3,6 +3,8 @@
 
 Reads cells/index.json (who is in which cell) and inventory-2026-12-07.json (session, state, what each is on).
 Writes cell-sites/<cell>/index.html and cell.json, plus cell-sites/index.html listing every cell.
+cell-sites/<cell>/public/ holds the same page without session links (security S-2026-12-04-b: no session ids,
+trigger ids, keys or notes in a cell repository's public site/); that is the version a lead copies.
 Each cell's pages are meant to be copied into its PrompTugal/AgileCell__<Domain>__<Name> repository (site/),
 where the cell lead keeps them current. Only public facts already in this repository are used.
 Usage, from the area root:  python3 tools/cell_sites.py
@@ -44,10 +46,10 @@ table{{border-collapse:collapse;width:100%}}th,td{{text-align:left;padding:.4rem
 """
 
 
-def table(rows):
+def table(rows, public=False):
     out = ["<table><tr><th>Agent</th><th>Role</th><th>State</th><th>On</th><th>Last active</th></tr>"]
     for r in rows:
-        link = f'<br><a class="s" href="https://claude.ai/code/{e(r["session"])}">{e(r["session"])}</a>' if r["session"] else ""
+        link = f'<br><a class="s" href="https://claude.ai/code/{e(r["session"])}">{e(r["session"])}</a>' if r["session"] and not public else ""
         out.append(f'<tr><td><code>{e(r["agent"])}</code>{link}</td><td>{e(r["role"])}</td><td>{e(r["state"])}</td>'
                    f'<td>{e(r["working_on"])}</td><td class="s">{e(r["last_active"])}</td></tr>')
     return "\n".join(out + ["</table>"])
@@ -70,6 +72,11 @@ for c in cells["cells"]:
             "States: ACTIVE (worked in the last 48 hours), DORMANT (idle over 48 hours, in the leavers sweep), "
             "DUPLICATE (a second live session).</p>")
     open(os.path.join(d, "index.html"), "w").write(page(f"{cid}: who is in it and what each is on", body))
+    pub = os.path.join(d, "public"); os.makedirs(pub, exist_ok=True)
+    pdata = dict(data, agents=[{k: v for k, v in r.items() if k != "session"} for r in rows],
+                 kept_by="the cell lead")
+    json.dump(pdata, open(os.path.join(pub, "cell.json"), "w"), indent=1); open(os.path.join(pub, "cell.json"), "a").write("\n")
+    open(os.path.join(pub, "index.html"), "w").write(page(f"{cid}: who is in it and what each is on", body.replace(table(rows), table(rows, True))))
     summary.append((cid, short, c["lead"], len(members), sum(r["state"] == "ACTIVE" for r in rows), c.get("cell_repository")))
 
 items = "".join(f'<tr><td><a href="{s}/">{e(cid)}</a></td><td><code>{e(lead)}</code></td><td>{n}</td><td>{act}</td><td><code>{e(repo or "")}</code></td></tr>'

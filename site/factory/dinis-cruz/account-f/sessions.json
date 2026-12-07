@@ -636,7 +636,7 @@
   {
    "name": "cl-6.reviewer@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJMGozMvJhLHPUTvy9j",
-   "does": "wave 4: reviewer (twin of Vicky's)",
+   "does": "wave 4: reviewer (twin of the other team lead's)",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
    "model": "sonnet"
@@ -644,7 +644,7 @@
   {
    "name": "cl-6.curator@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJLsMrLvFQSaXufU7Xs",
-   "does": "wave 4: curator (twin of Vicky's)",
+   "does": "wave 4: curator (twin of the other team lead's)",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
    "model": "sonnet"
@@ -652,7 +652,7 @@
   {
    "name": "cl-6.checker@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJKoRCCouKXS7AP8XFe",
-   "does": "wave 4: checker (twin of Vicky's)",
+   "does": "wave 4: checker (twin of the other team lead's)",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
    "model": "sonnet",
@@ -661,7 +661,7 @@
   {
    "name": "cl-6.programme@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJLwnkTq2kxfioHp6py",
-   "does": "wave 4: programme (twin of Vicky's)",
+   "does": "wave 4: programme (twin of the other team lead's)",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
    "model": "sonnet"
@@ -669,7 +669,7 @@
   {
    "name": "cl-6.analyst@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJKUGGAH6r8MhbuAxyV",
-   "does": "wave 4: analyst (twin of Vicky's)",
+   "does": "wave 4: analyst (twin of the other team lead's)",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
    "model": "sonnet"
