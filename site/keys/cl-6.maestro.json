@@ -1,0 +1,26 @@
+{
+  "agent": "cl-6.maestro@dinis",
+  "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+  "status": "active",
+  "fingerprint": "sha256:588d1eecd9ca110e",
+  "signing_fingerprint": "sha256:6f560e81fc680c49",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKPMJwhEmWLfkMUrBCBW5+E7Yp2wx2ZlzVPH9tylEmLCQyC8Ja+dBqWRuWfCV5xuZ8PVpxzMvus4/F7BJEm3ns4=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAome/O2rh5CiY8h9O+JjD\nQJ7t01KqpxOG4h0eyS8JQ1sMFPb8RoFR8hTyur2KNdfvdvvCNDTz4CiC1OW4zypd\nyahrGVr8OxRQ2RktQGAekMoEFvQdhKxGkCsPRxLNm525Lkc4TiLdF3N1eWPGsZvd\nHXs/LBVIsVkayIaqICKDIRTN12HAlZOTNiqO/tsUpUzqzyh7nOM4NNq9OtdFzTAg\nLGeHCukwDCgBcXKBkMbffULfSD/k4HWLqEgL3/AsPLjoL8psRiu3sbtqkgx1ItA3\nF9yJnzi0LAES+RR+yTnZnYQt30CthIfN1nAzN2at9msS1fhhpD7E+933k1yRJiBl\ngES7c6cVjw0ysou1WpqWuSrTjH2Z6nub4mLbJfvODLplxE71pWaAKv6hsvKQ+52b\nNM2xqLnuHTO/hvFU0GKqxjNgKr6UcNJn6YvNyUVcjhgtZYpcbNwc8LAdv6s19NiT\nxNJkcCh2KJz4SkHRtwVW7+8bJg95vKGfWc5+s6cWKxgr+W29uMyQ1cBbsGgVnI+A\n1EZWQrnJF2/VZBZXuWo0Yebdgs137dZMeLo8p76hbZNj8cDT1zNf4ctEd0cwmCQ4\nMiZZMV6G6R5OXPwKL+3aK91xrpJVLu73V5WwMtq6jFgaqVCGJFXc9Q6YinP2Y7EU\n33xNGlnAhQ7CdESxjLcLy7cCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEo8wnCESZYt+QxSsEIFbn4TtinbDH\nZmXNU8f23KUSYsJDILwlr50GpZG5Z8JXnG5nw9WnHMy+6zj8XsEkSbeezg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6-maestro-sovereignwebsite",
+    "fingerprint": "sha256:588d1eecd9ca110e",
+    "signing_fingerprint": "sha256:6f560e81fc680c49"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": {
+    "signing_fingerprint": "sha256:e0467879d5021a7c",
+    "encryption_fingerprint": "sha256:a77cfc2bed289f15",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "status": "superseded",
+    "since": "2026-12-04",
+    "note": "The eleventh session's key (d428ade); its full entry is in this file's git history."
+  },
+  "role": "Dinis Cruz's maestro on Claude account 6 (account F)"
+}
