@@ -1,7 +1,7 @@
 {
   "agent": "cl-6.maestro@dinis",
   "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:588d1eecd9ca110e",
   "signing_fingerprint": "sha256:6f560e81fc680c49",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKPMJwhEmWLfkMUrBCBW5+E7Yp2wx2ZlzVPH9tylEmLCQyC8Ja+dBqWRuWfCV5xuZ8PVpxzMvus4/F7BJEm3ns4=",
@@ -22,5 +22,7 @@
     "since": "2026-12-04",
     "note": "The eleventh session's key (d428ade); its full entry is in this file's git history."
   },
-  "role": "Dinis Cruz's maestro on Claude account 6 (account F)"
+  "role": "Dinis Cruz's maestro on Claude account 6 (account F)",
+  "superseded_by": "cl-6.maestro-gen13",
+  "superseded_since": "2026-12-07"
 }
