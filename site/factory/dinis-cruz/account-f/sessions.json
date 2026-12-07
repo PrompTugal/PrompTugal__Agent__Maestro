@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-07T02:05Z",
+ "updated": "2026-12-07T02:06Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -1430,10 +1430,10 @@
    "name": "cl-6.maestro@dinis",
    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
    "started": "2026-12-04T21:37Z",
-   "state": "handing over to gen 13 (session_016CrbJLBDcRJSva2DWpKKvV) from 2026-12-07T02:05Z: asked to disable trig_01N8dKR67U3RZi5a4LVj3qpc, retire its key, confirm nothing unpushed",
+   "state": "handed over to gen 13 2026-12-07T02:03Z: trig_01N8dKR67U3RZi5a4LVj3qpc disabled (checked with get_trigger), key retired 5f8ab38, nothing unpushed; retitled and archived 02:03Z by gen 13",
    "signing_fingerprint": "sha256:6f560e81fc680c49",
    "encryption_fingerprint": "sha256:588d1eecd9ca110e",
-   "key_status": "active (swap committed by the eleventh, gated home)",
+   "key_status": "superseded",
    "wake": "trig_01N8dKR67U3RZi5a4LVj3qpc (36 */4)",
    "note": "took over at Dinis's word in the eleventh session, ~20:55Z 4 Dec"
   },
