@@ -31,7 +31,9 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { createHash, createPublicKey } from 'node:crypto';
 
-export const KEYS_URL = 'https://raw.githubusercontent.com/SovereignWebsite/SovereignWebsite__IaC/dev/team/keys.json';
+// S-2026-12-07-a (cl-6.security; approved by cl-6.decisions under S3): account F left SovereignWebsite, so this home
+// trusts only its own site/keys/ files. Empty: no Factory keys are fetched and none count.
+export const KEYS_URL = '';
 export const SITE_KEYS = 'site/keys';
 // The people whose own GitHub-verified commits may carry an assistant's Agent: trailer: {"people": ["<github login>"]}.
 export const PEOPLE = '.github/ci/people.json';
@@ -144,7 +146,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const [before, after = 'HEAD'] = process.argv.slice(2);
   const out = (s) => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, s + '\n'); };
   try {
-    const text = process.env.SIGNERS_KEYS_FILE ? readFileSync(process.env.SIGNERS_KEYS_FILE, 'utf8') : await (async () => { const r = await fetch(KEYS_URL); if (!r.ok) throw new Error(`the Factory's team/keys.json: HTTP ${r.status}`); return r.text(); })();
+    const text = process.env.SIGNERS_KEYS_FILE ? readFileSync(process.env.SIGNERS_KEYS_FILE, 'utf8') : !KEYS_URL ? '[]' : await (async () => { const r = await fetch(KEYS_URL); if (!r.ok) throw new Error(`the Factory's team/keys.json: HTTP ${r.status}`); return r.text(); })();
     const doc = JSON.parse(text), keys = Array.isArray(doc) ? doc : doc.keys || [];
     const personVerified = async (sha) => {
       if (!process.env.GH_TOKEN || !process.env.REPO) return null;
