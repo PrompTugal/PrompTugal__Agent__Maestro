@@ -1,0 +1,1618 @@
+{
+ "schema": "jml/leavers/v0",
+ "made": "2026-12-07",
+ "by": "cl-6.maestro@dinis gen 13 (session_016CrbJLBDcRJSva2DWpKKvV)",
+ "source": "inventory-2026-12-07.json (00:34Z); shape: cl-8.jml leaver draft (SovereignWebsite/Site__Agent__Maestro, site/factory/dinis-cruz/cl-8/jml-drafts/leaver.md)",
+ "state": "DRAFT: no session is archived until Dinis gives his go on this list (leaver.md, maestro step 2), then one by one: retitle, wakes off, keys retired, archive",
+ "order": [
+  "agent (if it can still commit): state saved, successor or 'none, wound down', key retired, run report",
+  "maestro: retitle '[archived] <title>, <note>'",
+  "maestro: scheduled wakes off",
+  "maestro: archive, one at a time",
+  "maestro: fill 'archived' with Dinis's words and time"
+ ],
+ "counts": {
+  "dormant": 70,
+  "older sessions not archived": 14,
+  "proposed archive": 73,
+  "for a cell lead": 11
+ },
+ "leavers": [
+  {
+   "agent": "cl-6.data@PrompTugal.dinis",
+   "session": "session_016CrbJKtrcMMUcudUmuT2Hf",
+   "kind": "older session not archived",
+   "cell": "cell.collection.f",
+   "status_bucket": null,
+   "last_active": "2026-12-05T01:48:09Z",
+   "last_note": "title marks it archived or not live (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJJKUtCUXi5dhrb3Ahs)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.decisions@dinis",
+   "session": "session_016CrbJJrtksvQEMgWN86g4X",
+   "kind": "older session not archived",
+   "cell": "cell.trust.f",
+   "status_bucket": null,
+   "last_active": "2026-12-06T18:15:03Z",
+   "last_note": "title marks it archived or not live (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJJHiyZ6968bS1Y93CJ)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.library@PrompTugal.dinis",
+   "session": "session_016CrbJKCRkuuw98m2Eifzbd",
+   "kind": "older session not archived",
+   "cell": "cell.knowledge.f",
+   "status_bucket": null,
+   "last_active": "2026-12-03T02:53:54Z",
+   "last_note": "handed over per its own summary (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJJUE14YL1LNKZprwAQ)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.library@PrompTugal.dinis",
+   "session": "session_016CrbJLchHc3pZTHYudmg4D",
+   "kind": "older session not archived",
+   "cell": "cell.knowledge.f",
+   "status_bucket": null,
+   "last_active": "2026-12-01T23:58:17Z",
+   "last_note": "replaced per sessions.json (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJJUE14YL1LNKZprwAQ)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.library@PrompTugal.dinis",
+   "session": "session_016CrbJNfPpkijB4Czf4L2DD",
+   "kind": "older session not archived",
+   "cell": "cell.knowledge.f",
+   "status_bucket": null,
+   "last_active": "2026-12-01T23:55:39Z",
+   "last_note": "handed over per its own summary (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJJUE14YL1LNKZprwAQ)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.infra@PrompTugal.dinis",
+   "session": "session_016CrbJHySdK4GpnWfqraRCs",
+   "kind": "older session not archived",
+   "cell": "cell.platform.f",
+   "status_bucket": null,
+   "last_active": "2026-12-03T02:06:51Z",
+   "last_note": "not archived, older duplicate",
+   "proposed": "archive (replaced; live session is session_016CrbJN5mzzdoq8UwEEtW16)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.security@PrompTugal.dinis",
+   "session": "session_016CrbJKgXxEmneR8fKwoPhS",
+   "kind": "older session not archived",
+   "cell": "cell.trust.f",
+   "status_bucket": null,
+   "last_active": "2026-12-04T15:40:20Z",
+   "last_note": "not archived, older duplicate",
+   "proposed": "archive (replaced; live session is session_016CrbJNg1XgTNMAitqrwF7p)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.accountant@PrompTugal.dinis",
+   "session": "session_016CrbJLU6NN6yvcGyy3HEg3",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T10:49:00Z",
+   "last_note": "logged maestro reset to cost-events.json",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.algarve@PrompTugal.dinis",
+   "session": "session_016CrbJMVC8HRjxjq4eHdYZE",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-02T13:05:11Z",
+   "last_note": "region lead (Algarve)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.analyst@PrompTugal.dinis",
+   "session": "session_016CrbJKUGGAH6r8MhbuAxyV",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-01T07:54:09Z",
+   "last_note": "R10 run report pushed (61bd724)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.backup@PrompTugal.dinis",
+   "session": "session_016CrbJNUYx6YHF2yed4teVT",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-01T23:54:29Z",
+   "last_note": "rotated to new key (640a011)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.bulletins@PrompTugal.dinis",
+   "session": "session_016CrbJN84epGHrjZ5CT51bY",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-11-29T12:38:35Z",
+   "last_note": "feed format stable; content 8 to 10 days old",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.checker@PrompTugal.dinis",
+   "session": "session_016CrbJLsPahH5toDcB2n9Q5",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-02T00:20:16Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.civic@PrompTugal.dinis",
+   "session": "session_016CrbJLFjyG9SFuN6iBkNm6",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-01T23:58:15Z",
+   "last_note": "1 Dec successor, stopped at first step (P26 add_repo per sessions.json)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.civic@PrompTugal.dinis",
+   "session": "session_016CrbJMSWe1qtqBQrSeeHQf",
+   "kind": "older session not archived",
+   "cell": "none",
+   "status_bucket": null,
+   "last_active": "2026-12-01T23:55:11Z",
+   "last_note": "handed over per its own summary (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJLFjyG9SFuN6iBkNm6)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.collection@PrompTugal.dinis",
+   "session": "session_016CrbJLZejxx7GjiUctHBtr",
+   "kind": "dormant",
+   "cell": "cell.collection.f",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-04T15:19:14Z",
+   "last_note": "collection fix authorised, waiting to reset Dev",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.conductor@PrompTugal.dinis",
+   "session": "session_016CrbJMiN8eUtML9vvvGCVt",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-04T21:41:08Z",
+   "last_note": "offers to manage sessions",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.correspondent@PrompTugal.dinis",
+   "session": "session_016CrbJK86JwAmYEPX9SDuqQ",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-02T13:05:00Z",
+   "last_note": "P27 add_repo",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.curator@PrompTugal.dinis",
+   "session": "session_016CrbJJjXWM1qPZAH81ZrAz",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-02T13:05:05Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.curator@PrompTugal.dinis",
+   "session": "session_016CrbJLsMrLvFQSaXufU7Xs",
+   "kind": "older session not archived",
+   "cell": "none",
+   "status_bucket": null,
+   "last_active": "2026-12-03T01:15:27Z",
+   "last_note": "replaced per sessions.json (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJJjXWM1qPZAH81ZrAz)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.customers@PrompTugal.dinis",
+   "session": "session_016CrbJKeq1CbrSckUAYEf2f",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-01T08:43:52Z",
+   "last_note": "run report pushed (8f68acc)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.data.london@PrompTugal.dinis",
+   "session": "session_016CrbJMrN6VztFm2YVXmp3b",
+   "kind": "dormant",
+   "cell": "cell.collection.f",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-03T11:47:04Z",
+   "last_note": "NCSC and CERT-EU hosts for London data environment",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.designer@PrompTugal.dinis",
+   "session": "session_016CrbJJxnxjLMxgz52ZDmde",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T00:53:18Z",
+   "last_note": "round 7.4 (dde6c26) pushed",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.dev.ios@PrompTugal.dinis",
+   "session": "session_016CrbJLabYaRPavZ26FmFHv",
+   "kind": "dormant",
+   "cell": "cell.platform.f",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-04T15:11:21Z",
+   "last_note": "push blocked on GitHub access",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.devops@PrompTugal.dinis",
+   "session": "session_016CrbJK7qgEKhvrRXNs9wCo",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-01T21:46:39Z",
+   "last_note": "restart.md rule pushed; openssh-client install manual",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.events@PrompTugal.dinis",
+   "session": "session_016CrbJNMHQRQmkvWGwFt7BL",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-01T21:45:37Z",
+   "last_note": "key PR on hold",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.higgsfield@PrompTugal.dinis",
+   "session": "session_016CrbJJfRgyAeteFYZzUnwC",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-01T21:45:43Z",
+   "last_note": "video cell, Higgsfield desk",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.historian@PrompTugal.dinis",
+   "session": "session_016CrbJLLxVYAM8QwqHBV7aM",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-03T01:15:27Z",
+   "last_note": "website clone remote switch",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.investors@PrompTugal.dinis",
+   "session": "session_016CrbJJDSkkAQSxQ7VDxwzv",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-01T21:46:10Z",
+   "last_note": "own-key signing verified",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.journalist@PrompTugal.dinis",
+   "session": "session_016CrbJNeBPeshWJNe67sw86",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-03T10:51:18Z",
+   "last_note": "key relay and website push",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.journalist@PrompTugal.dinis",
+   "session": "session_016CrbJLKhavAwkyS5igaMpF",
+   "kind": "older session not archived",
+   "cell": "none",
+   "status_bucket": null,
+   "last_active": "2026-12-03T10:51:20Z",
+   "last_note": "replaced per sessions.json (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJNeBPeshWJNe67sw86)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.knowledge.designer@PrompTugal.dinis",
+   "session": "session_016CrbJN4RduSWexBTHDJpaS",
+   "kind": "dormant",
+   "cell": "cell.knowledge.f",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T01:57:50Z",
+   "last_note": "unknown",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.knowledge.dev@PrompTugal.dinis",
+   "session": "session_016CrbJMJ1fxLdaGaNT4RPqe",
+   "kind": "dormant",
+   "cell": "cell.knowledge.f",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T01:57:48Z",
+   "last_note": "pin file and signed key proof staged, unsent and uncommitted",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.knowledge@PrompTugal.dinis",
+   "session": "session_016CrbJLaTbduPtBP2sqP1aC",
+   "kind": "dormant",
+   "cell": "cell.knowledge.f",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T03:13:18Z",
+   "last_note": "revised Wikipedia fetch spec pushed (fec4b47)",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.librarian@dinis",
+   "session": "session_016CrbJL9iaXQ1KjPkESLpRK",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-11-28T02:31:19Z",
+   "last_note": "commit 76eddf0 unpushed",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.library home helper",
+   "session": "session_016CrbJLwc5jHxX1N6XTvUNf",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T02:10:32Z",
+   "last_note": "pushed cl-6.library's signed commit 103811f; one-off helper",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.live@PrompTugal.dinis",
+   "session": "session_016CrbJLEL95wbzcGXGLSJos",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-01T23:58:19Z",
+   "last_note": "1 Dec successor, stopped at first step (P26 add_repo)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.live@PrompTugal.dinis",
+   "session": "session_016CrbJMc7qc59eSmeqUAW6q",
+   "kind": "older session not archived",
+   "cell": "none",
+   "status_bucket": null,
+   "last_active": "2026-12-01T23:55:19Z",
+   "last_note": "handed over per its own summary (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJLEL95wbzcGXGLSJos)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.lvt@PrompTugal.dinis",
+   "session": "session_016CrbJNTwFDxiWPyafiwrf4",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-02T13:05:01Z",
+   "last_note": "region lead (Lisboa and Tejo valley); key file and pin update",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.lvt@PrompTugal.dinis",
+   "session": "session_016CrbJNN24HrY1YZsjNUqUf",
+   "kind": "older session not archived",
+   "cell": "none",
+   "status_bucket": null,
+   "last_active": "2026-12-02T03:33:26Z",
+   "last_note": "replaced per sessions.json (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJNTwFDxiWPyafiwrf4)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.newsroom.designer@PrompTugal.dinis",
+   "session": "session_016CrbJKybs44VJGvMcK35FT",
+   "kind": "dormant",
+   "cell": "cell.newsroom.f",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T12:06:24Z",
+   "last_note": "security verified a5d8e17 and f9ec669",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.newsroom.dev@PrompTugal.dinis",
+   "session": "session_016CrbJKu2n6ZS5sYMThXRgi",
+   "kind": "dormant",
+   "cell": "cell.newsroom.f",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T12:07:10Z",
+   "last_note": "commits 97e30a4 and 1ed0e4d pushed; security passed (2f087a7)",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.ontologist@PrompTugal.dinis",
+   "session": "session_016CrbJMXuLsMb1JSmCNukZg",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-03T10:51:13Z",
+   "last_note": "replied to journalist's proposal with conditions",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.outreach@PrompTugal.dinis",
+   "session": "session_016CrbJKSAFT2v7Mkhpc4uJd",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-11-26T18:38:39Z",
+   "last_note": "website attach denied",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.place.faro@PrompTugal.dinis",
+   "session": "session_016CrbJJ2nYoqRUkZsbp7Gah",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-02T13:05:33Z",
+   "last_note": "signed key commit and ccdr-alg.pt feed",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.place.faro@PrompTugal.dinis",
+   "session": "session_016CrbJL47y97pABEuT8LvN8",
+   "kind": "older session not archived",
+   "cell": "none",
+   "status_bucket": null,
+   "last_active": "2026-12-02T03:35:38Z",
+   "last_note": "replaced per sessions.json (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJJ2nYoqRUkZsbp7Gah)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.place.lisboa@PrompTugal.dinis",
+   "session": "session_016CrbJMfms3e4cFafNcizbm",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-02T13:04:58Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.place.loule@PrompTugal.dinis",
+   "session": "session_016CrbJNNAEQnxX3Gn3NRzwA",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-02T13:05:01Z",
+   "last_note": "W49 data for Loule",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.places@PrompTugal.dinis",
+   "session": "session_016CrbJJcoCJnQM6GGY1xC5K",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-01T23:01:53Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.programme@PrompTugal.dinis",
+   "session": "session_016CrbJLwnkTq2kxfioHp6py",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-01T07:44:10Z",
+   "last_note": "run report filed (07493a7)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.researcher@PrompTugal.dinis",
+   "session": "session_016CrbJMo1RxSSek8dG1KAgr",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-01T18:34:31Z",
+   "last_note": "R10 run report filed (6de3895)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.reviewer@PrompTugal.dinis",
+   "session": "session_016CrbJMGozMvJhLHPUTvy9j",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-01T19:04:54Z",
+   "last_note": "1 Dec wake found nothing to correct (e81b78e)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
+   "session": "session_016CrbJHuSXyvhGcVspAT99k",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T01:03:05Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
+   "session": "session_016CrbJKL5eBp15dLZev57Qm",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T01:02:32Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.rights.helper.3@PrompTugal.dinis",
+   "session": "session_016CrbJNKTWMeRRRpFavQXEm",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T03:19:51Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.rights.helper.4@PrompTugal.dinis",
+   "session": "session_016CrbJNQtSsZTTFvvsLiFfm",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-03T02:19:47Z",
+   "last_note": "robots.txt and terms check for lvt.2 and alentejo.2",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.acores@PrompTugal.dinis",
+   "session": "session_016CrbJJ7q9o28juHBzo4T3Q",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T03:19:46Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.alentejo.2@PrompTugal.dinis",
+   "session": "session_016CrbJKHw9c7tVcm7xCu29H",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T03:19:40Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.alentejo@PrompTugal.dinis",
+   "session": "session_016CrbJKFEvhmoC1ddoSNFTh",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T03:19:40Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.algarve@PrompTugal.dinis",
+   "session": "session_016CrbJN9GauHXw7hX837SSj",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-03T03:19:40Z",
+   "last_note": "waiting for a grant",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.centro.2@PrompTugal.dinis",
+   "session": "session_016CrbJKJvS9rX4KzAdB2CxM",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-03T03:19:38Z",
+   "last_note": "waiting for URLs",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.centro@PrompTugal.dinis",
+   "session": "session_016CrbJLHjGwfstDn9MPsref",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T03:19:39Z",
+   "last_note": "reader now sends PrompTugalReader/0.1 UA; no requests since",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.lvt.2@PrompTugal.dinis",
+   "session": "session_016CrbJN7h5bjajoocMNmoaH",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T11:41:10Z",
+   "last_note": "security passed 81952d3 and 979d9fb; signing pending abp role activation",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.lvt@PrompTugal.dinis",
+   "session": "session_016CrbJJUXrih6DhPedPXcr4",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T03:19:37Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.madeira@PrompTugal.dinis",
+   "session": "session_016CrbJJqGXj3TuUUoYmjsVd",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T03:19:47Z",
+   "last_note": "confirmed new PrompTugalReader UA; no requests planned",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.norte.2@PrompTugal.dinis",
+   "session": "session_016CrbJN1pN3tiTLZuzna9qN",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T03:19:35Z",
+   "last_note": "security passed 2e719a6; holding",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.scout.norte@PrompTugal.dinis",
+   "session": "session_016CrbJJtbDDuZqWJU61JbfX",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T03:19:40Z",
+   "last_note": "holding with no further requests",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.security@dinis",
+   "session": "session_016CrbJJxnyWxSU86wM2iura",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-02T13:08:26Z",
+   "last_note": "new key unpublished",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.sherpa@PrompTugal.dinis",
+   "session": "session_016CrbJMWWVdEEuaqxoSn7QC",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-01T09:29:29Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.signals@PrompTugal.dinis",
+   "session": "session_016CrbJLzfdz51sDBekg8v8X",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-11-27T07:32:29Z",
+   "last_note": "two pinned key files",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.site@PrompTugal.dinis",
+   "session": "session_016CrbJL8crEdgst6Xp8UZuQ",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-03T01:44:58Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.social@PrompTugal.dinis",
+   "session": "session_016CrbJKedr1BCfqRXVjqNjh",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-01T21:45:40Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.sources.designer@PrompTugal.dinis",
+   "session": "session_016CrbJKipNWp6GznyEuAnnt",
+   "kind": "dormant",
+   "cell": "cell.sources.f",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-04T15:13:51Z",
+   "last_note": "review of abcfc52 sent",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.sources.dev@PrompTugal.dinis",
+   "session": "session_016CrbJLx8qcDVmmNFpbHEub",
+   "kind": "dormant",
+   "cell": "cell.sources.f",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-04T15:17:36Z",
+   "last_note": "sources site live at abcfc52; waiting on security and designer reviews",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.sources@PrompTugal.dinis",
+   "session": "session_016CrbJMdLGQqFXceLRcq66z",
+   "kind": "dormant",
+   "cell": "cell.sources.f",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-04T15:17:30Z",
+   "last_note": "sources site live (abcfc52)",
+   "proposed": "cell lead says keep or archive",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.startups@PrompTugal.dinis",
+   "session": "session_016CrbJHzEkmE5jEdT2WpVzC",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-01T07:15:52Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.synthetic@PrompTugal.dinis",
+   "session": "session_016CrbJNHyDRTXXSTY3HSNZ4",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "REVIEW_READY",
+   "last_active": "2026-12-02T00:20:13Z",
+   "last_note": "unknown",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.telemetry@PrompTugal.dinis",
+   "session": "session_016CrbJKQ8xgNBKsWaaetm7x",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-02T13:07:33Z",
+   "last_note": "recorded maestro real-time-mode message (7c24d45)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.translator@PrompTugal.dinis",
+   "session": "session_016CrbJHy25niw9qrWwrVc9S",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-01T20:03:50Z",
+   "last_note": "paused after reset",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.travel@PrompTugal.dinis",
+   "session": "session_016CrbJMxEaAKd9efCfrsom6",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-11-27T07:32:40Z",
+   "last_note": "key commits on key/cl-6.travel",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.video@PrompTugal.dinis",
+   "session": "session_016CrbJJGeykkv3E7LaRFbzN",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-03T02:05:53Z",
+   "last_note": "lead, video cell; vault sourcing sent to security",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.videos@PrompTugal.dinis",
+   "session": "session_016CrbJMuWrQhMqNFVLoX3dS",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "COMPLETED",
+   "last_active": "2026-12-01T02:57:33Z",
+   "last_note": "schema draft (51039a4)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.weather@PrompTugal.dinis",
+   "session": "session_016CrbJKsegVvrJZmjp8PZAo",
+   "kind": "dormant",
+   "cell": "none",
+   "status_bucket": "BLOCKED",
+   "last_active": "2026-12-01T23:58:09Z",
+   "last_note": "1 Dec successor, stopped at first step (P26 add_repo)",
+   "proposed": "archive (no cell, idle over 48 hours)",
+   "key_to_retire": "site/keys/<name>.json in its home, if any (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  },
+  {
+   "agent": "cl-6.weather@PrompTugal.dinis",
+   "session": "session_016CrbJMaWr7p8W8MaDmhsYG",
+   "kind": "older session not archived",
+   "cell": "none",
+   "status_bucket": null,
+   "last_active": "2026-12-01T23:55:11Z",
+   "last_note": "handed over per its own summary (session not archived)",
+   "proposed": "archive (replaced; live session is session_016CrbJKsegVvrJZmjp8PZAo)",
+   "key_to_retire": "that session's key, if it published one (to check)",
+   "checks": {
+    "state-saved": "open",
+    "handover": "open",
+    "keys-retired": "open",
+    "schedules-off": "open",
+    "run-report": "open",
+    "archived": "open"
+   }
+  }
+ ]
+}

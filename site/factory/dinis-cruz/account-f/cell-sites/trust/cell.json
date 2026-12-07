@@ -1,0 +1,56 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.trust.f",
+ "cell_repository": "PrompTugal/AgileCell__Governance__Trust",
+ "lead": "cl-6.decisions@dinis",
+ "members": [
+  "cl-6.abp@PrompTugal.dinis",
+  "cl-6.security@PrompTugal.dinis",
+  "cl-6.rights@PrompTugal.dinis",
+  "cl-6.licence-to-operate@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.decisions@dinis",
+   "role": "lead",
+   "session": "session_016CrbJJHiyZ6968bS1Y93CJ",
+   "state": "ACTIVE",
+   "working_on": "onboarded, key live, working the handover",
+   "last_active": "2026-12-07T00:29:59Z"
+  },
+  {
+   "agent": "cl-6.abp@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJKpf6kzukiBSJjC1ZK",
+   "state": "ACTIVE",
+   "working_on": "S4 and status titles applied; joining the shared ABP repository",
+   "last_active": "2026-12-07T00:30:12Z"
+  },
+  {
+   "agent": "cl-6.security@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJNg1XgTNMAitqrwF7p",
+   "state": "DUPLICATE",
+   "working_on": "recording S4 word, IaC 68 pass and source, pushing",
+   "last_active": "2026-12-07T00:30:13Z"
+  },
+  {
+   "agent": "cl-6.rights@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJLqqKWfu7SqLs2AkRd",
+   "state": "ACTIVE",
+   "working_on": "findings D28/D29, run report and now.md filed (f41d3b8)",
+   "last_active": "2026-12-07T00:23:22Z"
+  },
+  {
+   "agent": "cl-6.licence-to-operate@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJLamCiQ3uPgm3HvAQn",
+   "state": "ACTIVE",
+   "working_on": "gen 1, onboarding (started 00:27Z 7 Dec)",
+   "last_active": "2026-12-07T00:29:48Z"
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead (first version made by cl-6.maestro@dinis)"
+}

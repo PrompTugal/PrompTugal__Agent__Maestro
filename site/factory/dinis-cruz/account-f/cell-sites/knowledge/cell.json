@@ -1,0 +1,47 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.knowledge.f",
+ "cell_repository": "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge",
+ "lead": "cl-6.knowledge@PrompTugal.dinis",
+ "members": [
+  "cl-6.knowledge.dev@PrompTugal.dinis",
+  "cl-6.knowledge.designer@PrompTugal.dinis",
+  "cl-6.library@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.knowledge@PrompTugal.dinis",
+   "role": "lead",
+   "session": "session_016CrbJLaTbduPtBP2sqP1aC",
+   "state": "DORMANT",
+   "working_on": "revised Wikipedia fetch spec pushed (fec4b47)",
+   "last_active": "2026-12-03T03:13:18Z"
+  },
+  {
+   "agent": "cl-6.knowledge.dev@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJMJ1fxLdaGaNT4RPqe",
+   "state": "DORMANT",
+   "working_on": "pin file and signed key proof staged, unsent and uncommitted",
+   "last_active": "2026-12-03T01:57:48Z"
+  },
+  {
+   "agent": "cl-6.knowledge.designer@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJN4RduSWexBTHDJpaS",
+   "state": "DORMANT",
+   "working_on": "unknown",
+   "last_active": "2026-12-03T01:57:50Z"
+  },
+  {
+   "agent": "cl-6.library@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJJUE14YL1LNKZprwAQ",
+   "state": "ACTIVE",
+   "working_on": "P61 part 2 applied; push of seed c234f7d blocked by session permission check",
+   "last_active": "2026-12-05T01:39:04Z"
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead (first version made by cl-6.maestro@dinis)"
+}

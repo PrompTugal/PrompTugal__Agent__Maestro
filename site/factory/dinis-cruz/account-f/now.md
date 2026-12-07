@@ -1,3 +1,17 @@
+# cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
+
+Gen 13 (https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV, Opus), started by Dinis from the web at 01:59Z with start-prompts/2026-12-07-cl-6.maestro-gen13.md; took over from gen 12 (session_016CrbJNbUBdrASP1X3mRwgr). Key cl-6.maestro-gen13 (SHA256:KVuomz5J, sgit sha256:64975d4e1c6f75c8): proof passed Security 1f4f858, first commit 7c8e0fb. Heartbeat trig_017V3LyZATDJAQgsJ3muR7nc (36 */4). Gen 12 asked to disable trig_01N8dKR67U3RZi5a4LVj3qpc, retire its key and confirm nothing unpushed; then archive.
+
+Priority (Dinis): recreate everything in the PrompTugal structure and clean up, so there is a clear picture, before more decisions.
+1. **Cell sites** (in progress): cell-sites/ holds a page and cell.json per cell (lead, members, state, what each is on), made by tools/cell_sites.py from cells/index.json and the 00:34Z inventory. Next: each lead copies its pages into its AgileCell__ repository and keeps them current.
+2. **Leavers sweep** (draft): leavers/2026-12-07.json, 70 dormant agents and 14 older sessions not archived; 73 proposed for archive, 11 for their cell lead to say keep or archive. Nothing is archived before Dinis's go on the list; then one at a time (retitle, wakes off, key retired, archive).
+3. setup.json per active agent (home first, then cell): next.
+4. Licence to Operate round with cl-6.licence-to-operate: after 3.
+
+Waits on Dinis (one line each, through cl-6.decisions): the signers gate fix S-2026-12-07-a (KEYS_URL '' so only site/keys/ count); his go on the leavers list; start cl-6.chatgpt@PrompTugal.dinis afresh once IaC #69 merges (its cell is Newsroom, its wake trig_01JAfpDuatzLEsGuzm8M4pfS); the new cl-6.decisions session on PrompTugal__Agent__Decisions; consent for a private person named in copied files.
+
+Note: commits here carry `Agent: cl-6.maestro-gen13@dinis`, because the gate maps the trailer to site/keys/<name before @>.json; the role name stays cl-6.maestro@dinis.
+
 # cl-6.maestro, now (4 Dec 2026, 21:40 UTC)
 
 Twelfth session (https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr, Opus) took over from the eleventh (https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP) at Dinis's word there (event a6a8592e, 21:36:23Z 4 Dec, read at source by cl-6.decisions, record 9148d5a): "You should be recycling your Maestro, right? ... You're at 50%". Key signing sha256:6f560e81fc680c49 (swap committed by the eleventh, gated home; proof to cl-6.security). Heartbeat trig_01N8dKR67U3RZi5a4LVj3qpc (36 */4); the eleventh disables trig_01X15o3MbHJyHndmzY9Nh1Jt. Open items and the eight waits on Dinis: [sessions/2026-12-04-eleventh/handover.md](sessions/2026-12-04-eleventh/handover.md) (107c3eb), routed through cl-6.decisions.

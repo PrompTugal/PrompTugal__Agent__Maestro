@@ -1,0 +1,38 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.sources.f",
+ "cell_repository": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+ "lead": "cl-6.sources@PrompTugal.dinis",
+ "members": [
+  "cl-6.sources.dev@PrompTugal.dinis",
+  "cl-6.sources.designer@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.sources@PrompTugal.dinis",
+   "role": "lead",
+   "session": "session_016CrbJMdLGQqFXceLRcq66z",
+   "state": "DORMANT",
+   "working_on": "sources site live (abcfc52)",
+   "last_active": "2026-12-04T15:17:30Z"
+  },
+  {
+   "agent": "cl-6.sources.dev@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJLx8qcDVmmNFpbHEub",
+   "state": "DORMANT",
+   "working_on": "sources site live at abcfc52; waiting on security and designer reviews",
+   "last_active": "2026-12-04T15:17:36Z"
+  },
+  {
+   "agent": "cl-6.sources.designer@PrompTugal.dinis",
+   "role": "member",
+   "session": "session_016CrbJKipNWp6GznyEuAnnt",
+   "state": "DORMANT",
+   "working_on": "review of abcfc52 sent",
+   "last_active": "2026-12-04T15:13:51Z"
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead (first version made by cl-6.maestro@dinis)"
+}
