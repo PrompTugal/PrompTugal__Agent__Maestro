@@ -1,0 +1,937 @@
+{
+  "checked_at": "2026-12-06T10:56:05Z",
+  "ok": [
+    "cl-6.website@PrompTugal.dinis",
+    "cl-6.dev@PrompTugal.dinis",
+    "cl-6.website.designer@PrompTugal.dinis",
+    "cl-6.website.dev@PrompTugal.dinis",
+    "cl-6.knowledge@PrompTugal.dinis"
+  ],
+  "needs_reshape": [
+    {
+      "agent": "cl-6.decisions@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Decisions",
+      "shape": "B",
+      "extra_fields": [
+        "active_from",
+        "fingerprint",
+        "how",
+        "ssh_sha256",
+        "superseded"
+      ]
+    },
+    {
+      "agent": "cl-6.maestro@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.cyber@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Cyber",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "superseded"
+      ]
+    },
+    {
+      "agent": "cl-6.editor@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Editor",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "published",
+        "ssh_fingerprint",
+        "superseded"
+      ]
+    },
+    {
+      "agent": "cl-6.security@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Security",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "ssh_fingerprint"
+      ]
+    },
+    {
+      "agent": "cl-6.sources@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+      "shape": "unknown",
+      "extra_fields": [
+        "encryption_public_key_pem",
+        "fingerprints"
+      ],
+      "top_level_keys": [
+        "agent",
+        "encryption_public_key_pem",
+        "fingerprints",
+        "session",
+        "ssh",
+        "supersedes"
+      ]
+    },
+    {
+      "agent": "cl-6.collection@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+      "shape": "A",
+      "extra_fields": [
+        "encryption_fingerprint",
+        "fingerprint_rule",
+        "signing_fingerprint"
+      ]
+    },
+    {
+      "agent": "cl-6.reader@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.infra@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Infrastructure",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.vault@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+      "shape": "A",
+      "extra_fields": [
+        "fingerprint_rule"
+      ]
+    },
+    {
+      "agent": "cl-6.homepage@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+      "shape": "unknown",
+      "extra_fields": [],
+      "top_level_keys": [
+        "agent",
+        "session",
+        "ssh"
+      ]
+    },
+    {
+      "agent": "cl-6.abp@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__ABP",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.rights@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.site@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Site",
+      "shape": "B",
+      "extra_fields": [
+        "created",
+        "fingerprints",
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.video@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Video__PrompTugal-News",
+      "shape": "unknown",
+      "extra_fields": [],
+      "top_level_keys": [
+        "agent",
+        "session",
+        "ssh"
+      ]
+    },
+    {
+      "agent": "cl-6.designer@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Designer",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.place.faro@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Place__Faro",
+      "shape": "unknown",
+      "extra_fields": [
+        "algorithm",
+        "name",
+        "note"
+      ],
+      "top_level_keys": [
+        "agent",
+        "algorithm",
+        "first_published",
+        "name",
+        "note",
+        "role",
+        "session",
+        "signing_fingerprint",
+        "ssh",
+        "status"
+      ]
+    },
+    {
+      "agent": "cl-6.journalist@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Journalist",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.place.loule@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Place__Loule",
+      "shape": "unknown",
+      "extra_fields": [
+        "name",
+        "note"
+      ],
+      "top_level_keys": [
+        "agent",
+        "created",
+        "name",
+        "note",
+        "role",
+        "session",
+        "signing_fingerprint",
+        "ssh",
+        "status",
+        "supersedes"
+      ],
+      "list_valued_fields": [
+        "supersedes"
+      ]
+    },
+    {
+      "agent": "cl-6.curator@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Curator",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.place.lisboa@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Place__Lisboa",
+      "shape": "unknown",
+      "extra_fields": [
+        "name",
+        "note",
+        "purpose",
+        "replaces",
+        "started_by"
+      ],
+      "top_level_keys": [
+        "agent",
+        "first_published",
+        "name",
+        "note",
+        "purpose",
+        "replaces",
+        "role",
+        "session",
+        "signing_fingerprint",
+        "ssh",
+        "started_by",
+        "status"
+      ]
+    },
+    {
+      "agent": "cl-6.lvt@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.algarve@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Places__Algarve",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.correspondent@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Correspondent",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.conductor@SovereignWebsite.dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Conductor",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.accountant@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.devops@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__DevOps",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.onboarding@SovereignWebsite.dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Onboarding",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.design@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Design",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.studio@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Studio",
+      "shape": "unknown",
+      "extra_fields": [
+        "encryption_public_pem",
+        "how",
+        "signing_public_pem"
+      ],
+      "top_level_keys": [
+        "agent",
+        "encryption_fingerprint",
+        "encryption_public_pem",
+        "how",
+        "session",
+        "signing_fingerprint",
+        "signing_public_pem",
+        "ssh",
+        "status"
+      ]
+    },
+    {
+      "agent": "cl-6.observability@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Observability",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.observability-sw@SovereignWebsite.dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Observability",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.data.london@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Data",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.place.london@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Place__London",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.conductor@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Conductor",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "superseded"
+      ]
+    },
+    {
+      "agent": "cl-6.conductor@sgit.dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Conductor",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.conductor-cbr@CBR.dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Conductor",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.accountant@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Accountant",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.ontologist@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Ontologist",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.observability@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Observability",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "superseded"
+      ]
+    },
+    {
+      "agent": "cl-6.sherpa@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Sherpa",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.synthetic@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Synthetic",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ],
+      "list_valued_fields": [
+        "supersedes"
+      ]
+    },
+    {
+      "agent": "cl-6.translator@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Translator",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.telemetry@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Telemetry",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.historian@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Historian",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.researcher@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Researcher",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.outreach@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Outreach",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.backup@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Backup",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.investors@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Investors",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.customers@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Customers",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.reviewer@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reviewer",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.checker@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Checker",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.programme@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Programme",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.analyst@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Analyst",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.places@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Place__Algarve",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.data@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Data",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.weather@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Weather",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.travel@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Travel",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.civic@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Civic",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.startups@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Startups",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.library@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__News__Library",
+      "shape": "unknown",
+      "extra_fields": [],
+      "top_level_keys": [
+        "agent",
+        "session",
+        "ssh"
+      ]
+    },
+    {
+      "agent": "cl-6.signals@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Signals",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "ssh_ed25519",
+        "ssh_ed25519_fingerprint"
+      ]
+    },
+    {
+      "agent": "cl-6.events@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Events",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "ssh_ed25519",
+        "ssh_ed25519_note"
+      ]
+    },
+    {
+      "agent": "cl-6.live@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Live",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "ssh_ed25519",
+        "ssh_ed25519_fingerprint"
+      ]
+    },
+    {
+      "agent": "cl-6.videos@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Videos",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "ssh_ed25519",
+        "ssh_ed25519_fingerprint"
+      ]
+    },
+    {
+      "agent": "cl-6.bulletins@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Bulletins",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note",
+        "ssh_ed25519",
+        "ssh_ed25519_fingerprint"
+      ]
+    },
+    {
+      "agent": "cl-6.security@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Security",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.strategy@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Strategy",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.router@dinis",
+      "home_repo": "SovereignWebsite/Site__Agent__Router__Claude__6",
+      "shape": "B",
+      "extra_fields": [
+        "fingerprint",
+        "how"
+      ]
+    },
+    {
+      "agent": "cl-6.social@PrompTugal.dinis",
+      "home_repo": "PrompTugal/promptugal__agent__social",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.higgsfield@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Video__PrompTugal-News",
+      "shape": "unknown",
+      "extra_fields": [],
+      "top_level_keys": [
+        "agent",
+        "session",
+        "ssh"
+      ]
+    },
+    {
+      "agent": "cl-6.london@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Data__London",
+      "shape": "unknown",
+      "extra_fields": [],
+      "top_level_keys": [
+        "agent",
+        "session",
+        "ssh"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.norte@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.centro@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.lvt@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.alentejo@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.algarve@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.madeira@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.acores@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    },
+    {
+      "agent": "cl-6.newsroom@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+      "shape": "A",
+      "extra_fields": [
+        "cell",
+        "fingerprint_rule"
+      ]
+    },
+    {
+      "agent": "cl-6.newsroom.designer@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+      "shape": "A",
+      "extra_fields": [
+        "cell",
+        "fingerprint_rule"
+      ]
+    },
+    {
+      "agent": "cl-6.newsroom.dev@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+      "shape": "A",
+      "extra_fields": [
+        "cell",
+        "fingerprint_rule",
+        "role"
+      ]
+    },
+    {
+      "agent": "cl-6.sources.designer@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+      "shape": "unknown",
+      "extra_fields": [],
+      "top_level_keys": [
+        "agent",
+        "session",
+        "ssh"
+      ]
+    },
+    {
+      "agent": "cl-6.sources.dev@PrompTugal.dinis",
+      "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+      "shape": "unknown",
+      "extra_fields": [],
+      "top_level_keys": [
+        "agent",
+        "session",
+        "ssh"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.norte.2@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.centro.2@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.lvt.2@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.scout.alentejo.2@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "ssh_public_key"
+      ]
+    },
+    {
+      "agent": "cl-6.rights.helper.3@PrompTugal.dinis",
+      "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+      "shape": "B",
+      "extra_fields": [
+        "name",
+        "note"
+      ]
+    }
+  ],
+  "unreadable": []
+}

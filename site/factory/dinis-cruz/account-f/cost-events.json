@@ -1,0 +1,803 @@
+{
+ "about": "Session resets and replacements, model changes, and wakes created, changed or disabled by cl-6.maestro@dinis, for the cost-reduction track (Dinis, 26 Nov about 16:00 UTC, relayed by cl-6.conductor@PrompTugal.dinis). Sent to cl-6.accountant@PrompTugal.dinis and cl-6.accountant@dinis as they happen. Earlier events by the previous maestro session are in its sessions.json, now.md and handover.md, not repeated here.",
+ "kept_by": "cl-6.maestro@dinis",
+ "updated": "2026-12-03T10:48Z",
+ "events": [
+  {
+   "at": "2026-11-26T13:43Z",
+   "kind": "session_reset",
+   "agent": "cl-6.maestro@dinis",
+   "old": "session_016CrbJJo93LZ9avM8raocz4",
+   "new": "session_016CrbJLv54Kh4CSTzagW2G3",
+   "why": "handover protocol at Dinis's word (\"yes, can you reset this session\"); the old session started 24 Nov; it was at 58% of its context window at 02:45 UTC and 74.1% (741,061 tokens) at 13:42 UTC by cl-6.accountant@dinis's reading, so the reset came after the protocol's 50%",
+   "model": "opus, unchanged"
+  },
+  {
+   "at": "2026-11-26T13:45Z",
+   "kind": "wake_created",
+   "trigger": "trig_01EEPbLXGfWfq8cEeStiqSmg",
+   "cron": "36 * * * *",
+   "into": "session_016CrbJLv54Kh4CSTzagW2G3",
+   "why": "the maestro's hourly wake moved to the new session"
+  },
+  {
+   "at": "2026-11-26T13:45Z",
+   "kind": "wake_disabled",
+   "trigger": "trig_012aRpKUEt11SbM3c3brYYK1",
+   "cron": "36 * * * *",
+   "into": "session_016CrbJJo93LZ9avM8raocz4",
+   "why": "replaced by trig_01EEPbLXGfWfq8cEeStiqSmg; disabled by the old session"
+  },
+  {
+   "at": "2026-11-26T13:45Z",
+   "kind": "session_archived",
+   "agent": "cl-6.maestro@dinis (old)",
+   "session": "session_016CrbJJo93LZ9avM8raocz4",
+   "why": "handover done (the old session said it was archiving itself)"
+  },
+  {
+   "at": "2026-11-26T13:54Z",
+   "kind": "session_created",
+   "agent": "cl-6.conductor@sgit.dinis",
+   "session": "session_016CrbJJApzXjpoWrGMpA4u9",
+   "model": "opus",
+   "why": "Dinis: a conductor for sgit"
+  },
+  {
+   "at": "2026-11-26T13:54Z",
+   "kind": "session_created",
+   "agent": "cl-6.conductor-cbr@CBR.dinis",
+   "session": "session_016CrbJMcK18EPwejc2vhzB5",
+   "model": "opus",
+   "why": "Dinis: a conductor for The Cyber Boardroom"
+  },
+  {
+   "at": "2026-11-26T14:05Z",
+   "kind": "wake_changed",
+   "trigger": "trig_01EEPbLXGfWfq8cEeStiqSmg",
+   "why": "prompt extended to refresh vicky.md (Dinis: visibility into Vicky's team); schedule unchanged"
+  },
+  {
+   "at": "2026-11-26T15:56Z",
+   "kind": "wake_created",
+   "trigger": "trig_01UBF8M2222JWokDoFs2skhV",
+   "cron": "CRON_TZ=Europe/Lisbon 37 10,21 * * *",
+   "into": "session_016CrbJK3xXBhUMA6rucuPPd (cl-6.abp@PrompTugal.dinis, sonnet)",
+   "why": "pending wake; cl-6.abp said it can work"
+  },
+  {
+   "at": "2026-11-26T16:33Z",
+   "kind": "session_created",
+   "agent": "cl-6.social@dinis",
+   "session": "session_016CrbJMyN2aLFYQ5HJR3HqP",
+   "model": "sonnet",
+   "why": "Dinis: create a missing agent when he asks for it"
+  },
+  {
+   "at": "2026-11-26T16:35Z",
+   "kind": "wake_created",
+   "trigger": "trig_01Uu1G7KTUa9mkV6hF1m7SYR",
+   "cron": "47 8 * * 1,3,4,5",
+   "into": "session_016CrbJMyN2aLFYQ5HJR3HqP (cl-6.social@dinis, sonnet)",
+   "why": "its proposed weekly rhythm, one wake four days a week"
+  },
+  {
+   "at": "2026-11-26T16:38Z",
+   "kind": "session_reset",
+   "agent": "cl-6.conductor@PrompTugal.dinis",
+   "old": "session_016CrbJKttr9TiHHDsuGnmF1",
+   "new": "session_016CrbJMiN8eUtML9vvvGCVt",
+   "model": "opus, unchanged",
+   "why": "signed record 2026-11-26__conductor-reset: 8 repositories narrowed to 1; old session at 40% of its window (404,460 tokens) at 16:08 UTC; old archived once the new one confirms"
+  },
+  {
+   "at": "2026-11-26T16:38Z",
+   "kind": "session_created",
+   "agent": "cl-6.place.london@PrompTugal.dinis",
+   "session": "session_016CrbJKifSCoGBhUJDMMjpN",
+   "model": "sonnet",
+   "why": "signed record 2026-11-26__place-london-start"
+  },
+  {
+   "at": "2026-11-26T16:38Z",
+   "kind": "wake_created",
+   "trigger": "trig_01VWwNuhgsJs23ehwqaaq1HT",
+   "cron": "CRON_TZ=Europe/Lisbon 25 7,18 * * *",
+   "into": "session_016CrbJKifSCoGBhUJDMMjpN (cl-6.place.london, sonnet)",
+   "why": "its record names these two wakes"
+  },
+  {
+   "at": "2026-11-26T16:39Z",
+   "kind": "session_created",
+   "agent": "cl-6.conductor-sw@SovereignWebsite.dinis",
+   "session": "session_016CrbJJDDrc1h8iMR8TwXKq",
+   "model": "opus",
+   "why": "Dinis: create a missing agent when he asks for it"
+  },
+  {
+   "at": "2026-11-26T16:41Z",
+   "kind": "session_archived",
+   "agent": "cl-6.conductor@PrompTugal.dinis (old)",
+   "session": "session_016CrbJKttr9TiHHDsuGnmF1",
+   "why": "record 2026-11-26__conductor-reset step 4, after the new session confirmed (key sha256:93d6e3a51260713f, 9041407); old session at archive: 50.5% of its window (504,709 tokens), reported cost $91.30"
+  },
+  {
+   "at": "2026-11-26T16:43Z",
+   "kind": "wake_created",
+   "trigger": "trig_01Exkuw8Yfc7D9XMoME9PFo9",
+   "cron": "47 9,18 * * *",
+   "into": "session_016CrbJJDDrc1h8iMR8TwXKq (cl-6.conductor-sw, opus)",
+   "why": "its proposal: refresh its map twice a day"
+  },
+  {
+   "at": "2026-11-26T16:45Z",
+   "kind": "environment_created",
+   "environment": "env_014fJkugLPBiSUBfBqSeK1G7 PrompTugal data (London)",
+   "why": "Dinis: only the London data agent makes London's requests; six hosts"
+  },
+  {
+   "at": "2026-11-26T16:46Z",
+   "kind": "session_created",
+   "agent": "cl-6.data.london@PrompTugal.dinis",
+   "session": "session_016CrbJMrN6VztFm2YVXmp3b",
+   "model": "sonnet",
+   "why": "Dinis: a London data agent"
+  },
+  {
+   "at": "2026-11-26T16:47Z",
+   "kind": "session_created",
+   "agent": "cl-6.observability@dinis",
+   "session": "session_016CrbJMgtqM8V2iwvg4M8BZ",
+   "model": "sonnet",
+   "why": "Dinis asked whether a top-level observability agent exists; it did not"
+  },
+  {
+   "at": "2026-11-26T16:47Z",
+   "kind": "session_created",
+   "agent": "cl-6.observability-sw@SovereignWebsite.dinis",
+   "session": "session_016CrbJLxxCM4FYbD8NdRvQV",
+   "model": "sonnet",
+   "why": "Dinis asked whether a Sovereign Website observability agent exists here; it did not"
+  },
+  {
+   "at": "2026-11-26T16:48Z",
+   "kind": "wake_created",
+   "trigger": "trig_01D5MtHfannrGaaAtzxdNxDo",
+   "cron": "23 6,17 * * *",
+   "into": "session_016CrbJMrN6VztFm2YVXmp3b (cl-6.data.london, sonnet)",
+   "why": "its proposal: strikes and TfL status twice a day"
+  },
+  {
+   "at": "2026-11-26T16:49Z",
+   "kind": "session_created",
+   "agent": "cl-6.studio@dinis",
+   "session": "session_016CrbJJe27HT4pDaUAkSFEi",
+   "model": "sonnet",
+   "why": "Dinis: start studio, librarian, design rounds (account B at 73%)"
+  },
+  {
+   "at": "2026-11-26T16:49Z",
+   "kind": "session_created",
+   "agent": "cl-6.librarian@dinis",
+   "session": "session_016CrbJL9iaXQ1KjPkESLpRK",
+   "model": "sonnet",
+   "why": "Dinis: start studio, librarian, design rounds (account B at 73%)"
+  },
+  {
+   "at": "2026-11-26T16:49Z",
+   "kind": "session_created",
+   "agent": "cl-6.design@dinis",
+   "session": "session_016CrbJN8TyFQTFEyKbVKSXf",
+   "model": "sonnet",
+   "why": "Dinis: start studio, librarian, design rounds (account B at 73%)"
+  },
+  {
+   "at": "2026-11-26T16:49Z",
+   "kind": "wake_created",
+   "trigger": "trig_01Y5n5pmhDb1HmaBYHoeb5gC",
+   "cron": "13 8 * * *",
+   "into": "session_016CrbJLxxCM4FYbD8NdRvQV (cl-6.observability-sw, sonnet)",
+   "why": "its proposal: once a day until totals exist"
+  },
+  {
+   "at": "2026-11-26T16:51Z",
+   "kind": "wake_created",
+   "trigger": "trig_01MxnBQhFUvNxeKkKSFXy8oL",
+   "cron": "17 10,20 * * *",
+   "into": "session_016CrbJJe27HT4pDaUAkSFEi (cl-6.studio, sonnet)",
+   "why": "its proposal"
+  },
+  {
+   "at": "2026-11-26T16:52Z",
+   "kind": "wake_created",
+   "trigger": "trig_01VButwpkuVipNvSMv9BSWex",
+   "cron": "23 11,22 * * *",
+   "into": "session_016CrbJMgtqM8V2iwvg4M8BZ (cl-6.observability, sonnet)",
+   "why": "its proposal"
+  },
+  {
+   "at": "2026-11-26T16:53Z",
+   "kind": "session_created",
+   "agent": "cl-6.onboarding@SovereignWebsite.dinis",
+   "session": "session_016CrbJL9nXnBiLGoiXLGM2N",
+   "model": "sonnet",
+   "why": "Dinis: start the CMS agent"
+  },
+  {
+   "at": "2026-11-26T16:54Z",
+   "kind": "session_reset",
+   "agent": "cl-6.abp@PrompTugal.dinis",
+   "old": "session_016CrbJK3xXBhUMA6rucuPPd",
+   "new": "session_016CrbJLnbr219cU3eVRGxBW",
+   "model": "sonnet, unchanged; environment moved to limited Default",
+   "why": "72.5% of its window (cl-6.observability, 16:51); handover 4955d03. Note: at reset its context after the last compaction was 128,007 tokens; reported cost $26.45"
+  },
+  {
+   "at": "2026-11-26T16:54Z",
+   "kind": "wake_disabled",
+   "trigger": "trig_01UBF8M2222JWokDoFs2skhV",
+   "why": "moved to the new abp session"
+  },
+  {
+   "at": "2026-11-26T16:54Z",
+   "kind": "wake_created",
+   "trigger": "trig_01MzAd3PsDG8FtCVSxpCyCHT",
+   "cron": "CRON_TZ=Europe/Lisbon 37 10,21 * * *",
+   "into": "session_016CrbJLnbr219cU3eVRGxBW",
+   "why": "the abp wake, moved"
+  },
+  {
+   "at": "2026-11-26T16:56Z",
+   "kind": "session_reset",
+   "agent": "cl-6.journalist@PrompTugal.dinis",
+   "old": "session_016CrbJLhtarwbcbxJnrF3bP",
+   "new": "session_016CrbJNYGCQ9RLyq8e7aVU7",
+   "model": "sonnet, unchanged",
+   "why": "handover protocol; old at 65.7% of its window at reset, reported cost $25.66"
+  },
+  {
+   "at": "2026-11-26T16:56Z",
+   "kind": "session_reset",
+   "agent": "cl-6.devops@PrompTugal.dinis",
+   "old": "session_016CrbJLNFt4cFTXMVgkqcCY",
+   "new": "session_016CrbJK7qgEKhvrRXNs9wCo",
+   "model": "sonnet, unchanged",
+   "why": "handover protocol; old at 57.8% of its window at reset, reported cost $22.0"
+  },
+  {
+   "at": "2026-11-26T16:56Z",
+   "kind": "session_reset",
+   "agent": "cl-6.accountant@dinis",
+   "old": "session_016CrbJJ7NP5eaJypGAHgdGi",
+   "new": "session_016CrbJKYfRDvxNCKWagJ9Sc",
+   "model": "sonnet, unchanged",
+   "why": "handover protocol; old at 53.9% of its window at reset, reported cost $14.8"
+  },
+  {
+   "at": "2026-11-26T16:56Z",
+   "kind": "wake_moved",
+   "trigger": "trig_01HHZRxLqWpzNpKi7oURHNfF -> trig_01ViGgyUxAJcR6QuyyjVreh4",
+   "why": "journalist reset"
+  },
+  {
+   "at": "2026-11-26T16:56Z",
+   "kind": "wake_moved",
+   "trigger": "trig_01ABYHjvXT9THELBSgM2PaSg -> trig_01JkWz1fjbLfzWDfNwoh3CxH",
+   "why": "devops reset"
+  },
+  {
+   "at": "2026-11-26T16:56Z",
+   "kind": "wake_created",
+   "trigger": "trig_01416P7Eex8aKofuF3omm4iq",
+   "cron": "41 8,12,16,20 * * *",
+   "into": "session_016CrbJN8TyFQTFEyKbVKSXf (cl-6.design, sonnet)",
+   "why": "its proposal of every two hours, set at four a day for cost"
+  },
+  {
+   "at": "2026-11-26T16:57Z",
+   "kind": "session_archived",
+   "agent": "cl-6.abp@PrompTugal.dinis (old)",
+   "session": "session_016CrbJK3xXBhUMA6rucuPPd",
+   "why": "new session onboarded (key sha256:d893179db8db24de, 8a650aa)"
+  },
+  {
+   "at": "2026-11-26T16:58Z",
+   "kind": "session_created",
+   "agent": "cl-6.devops@PrompTugal.dinis (in error)",
+   "session": "session_016CrbJJVpVCBhFkRqjyY2C9",
+   "model": "sonnet",
+   "why": "maestro's mistake: meant to attach the website too; told to stop at once; archive refused by this session's permission check, waits on Dinis"
+  },
+  {
+   "at": "2026-11-26T16:58Z",
+   "kind": "wake_created",
+   "trigger": "trig_01BYRStUME6WitF5hXdQqvyt",
+   "cron": "7 8,16 * * *",
+   "into": "session_016CrbJL9nXnBiLGoiXLGM2N (cl-6.onboarding, sonnet)",
+   "why": "its proposal"
+  },
+  {
+   "at": "2026-11-26T16:59Z",
+   "kind": "session_reset",
+   "agent": "cl-6.conductor@SovereignWebsite.dinis",
+   "old": "session_016CrbJJDDrc1h8iMR8TwXKq (cl-6.conductor-sw, 23.6% of its window, $5.96)",
+   "new": "session_016CrbJMEoSe4amZo797Zpta",
+   "model": "opus",
+   "why": "Dinis: recycle with the correct name (no -sw suffix)"
+  },
+  {
+   "at": "2026-11-26T16:59Z",
+   "kind": "wake_moved",
+   "trigger": "trig_01Exkuw8Yfc7D9XMoME9PFo9 -> trig_014R2LQTMRT45UGo1dkSk6sm",
+   "why": "recycle"
+  },
+  {
+   "at": "2026-11-26T17:03Z",
+   "kind": "session_archived",
+   "agent": "cl-6.conductor-sw@SovereignWebsite.dinis (old)",
+   "session": "session_016CrbJJDDrc1h8iMR8TwXKq",
+   "why": "recycled; new session onboarded (sha256:48ab64664cee9e53, 5996fb8)"
+  },
+  {
+   "at": "2026-11-26T17:57Z",
+   "kind": "session_archived",
+   "agent": "cl-6.journalist@PrompTugal.dinis (old)",
+   "session": "session_016CrbJLhtarwbcbxJnrF3bP",
+   "why": "it confirmed nothing held (161696e pushed, website level); new session onboarded; final reported cost $30.85"
+  },
+  {
+   "at": "2026-11-26T17:57Z",
+   "kind": "session_archived",
+   "agent": "cl-6.devops@PrompTugal.dinis (old)",
+   "session": "session_016CrbJLNFt4cFTXMVgkqcCY",
+   "why": "it confirmed nothing held (00826a4 pushed, clones clean); new session onboarded; final reported cost $26.62"
+  },
+  {
+   "at": "2026-11-26T18:00Z",
+   "kind": "session_archived",
+   "agent": "cl-6.devops@PrompTugal.dinis (started in error)",
+   "session": "session_016CrbJJVpVCBhFkRqjyY2C9",
+   "why": "held nothing (no key, no commit); Dinis: archive automatically when there is no side effect; cost $0.47"
+  },
+  {
+   "at": "2026-11-26T17:58Z",
+   "kind": "session_archived",
+   "agent": "cl-6.accountant@dinis (old)",
+   "session": "session_016CrbJJ7NP5eaJypGAHgdGi",
+   "why": "new session (key sha256:b69c70970eddbdd8, 4ab30b6) confirmed it holds the private figures; final reported cost $17.70"
+  },
+  {
+   "at": "2026-11-27T01:33Z",
+   "kind": "session_created",
+   "agent": "cl-6.conductor@SGSend.dinis",
+   "session": "session_016CrbJL9HXMutDbCSwhPb6o",
+   "model": "opus",
+   "why": "Dinis: a project on SG/Send's vault API"
+  },
+  {
+   "at": "2026-11-27T01:36Z",
+   "kind": "session_created",
+   "agent": "cl-6.website@sgit.dinis",
+   "session": "session_016CrbJJBxxMtZtCXzFBB9Nf",
+   "model": "sonnet",
+   "why": "Dinis: a session for SGit-AI__Website"
+  },
+  {
+   "at": "2026-12-01T23:41Z",
+   "kind": "session_created",
+   "agent": "cl-6.maestro@dinis",
+   "session": "session_016CrbJMLp6D3PQ3WZ2wNftL",
+   "model": "opus",
+   "why": "maestro reset at Dinis's word, 23:33:33Z (event 69752b83); the old session was at 76.5% of its window"
+  },
+  {
+   "at": "2026-12-01T23:42Z",
+   "kind": "wake_created",
+   "agent": "cl-6.maestro@dinis",
+   "trigger": "trig_01PTcZvKpGJXtm41fDpRYyTq",
+   "cron": "36 */2 * * *",
+   "why": "copy of trig_01EEPbLXGfWfq8cEeStiqSmg into the new session (same prompt and schedule; no added wakes once the old one is disabled)"
+  },
+  {
+   "at": "2026-12-01T23:43Z",
+   "kind": "wake_created",
+   "agent": "cl-6.maestro@dinis",
+   "trigger": "trig_017xB1pS46WyBmQ2xBbyBoAU",
+   "run_once_at": "2026-12-03T07:05Z",
+   "why": "copy of reminder trig_01FVyUX5Fwp7eTkKvbDeWER8 (reverts the maestro wake to every 3 hours)"
+  },
+  {
+   "at": "2026-12-01T23:43Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_01EEPbLXGfWfq8cEeStiqSmg",
+   "why": "moved to trig_01PTcZvKpGJXtm41fDpRYyTq in the new session"
+  },
+  {
+   "at": "2026-12-01T23:43Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_01FVyUX5Fwp7eTkKvbDeWER8",
+   "why": "moved to trig_017xB1pS46WyBmQ2xBbyBoAU in the new session"
+  },
+  {
+   "at": "2026-12-01T23:45Z",
+   "kind": "session_archived",
+   "agent": "cl-6.maestro@dinis (old)",
+   "session": "session_016CrbJLv54Kh4CSTzagW2G3",
+   "why": "vaults resealed to the new key and checked; no unpushed work; session record cost $242.17 (its last run reported $247.69 including Haiku subagents)"
+  },
+  {
+   "at": "2026-12-02T03:10Z",
+   "kind": "session_reset",
+   "agent": "cl-6.maestro@dinis",
+   "session": "session_016CrbJLhMav2zB2keuGiC9H",
+   "why": "Dinis's reset to the new mode (about 03:00 UTC); replaces session_016CrbJMLp6D3PQ3WZ2wNftL"
+  },
+  {
+   "at": "2026-12-02T03:10Z",
+   "kind": "wake_created",
+   "agent": "cl-6.maestro@dinis",
+   "trigger": "trig_012JSx6tMAiSMQ6UdirCK3ph",
+   "why": "copy of trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2) into the new session"
+  },
+  {
+   "at": "2026-12-02T03:10Z",
+   "kind": "wake_created",
+   "agent": "cl-6.maestro@dinis",
+   "trigger": "trig_013Huddy8wsnFpbb3KWxCu2f",
+   "why": "copy of trig_017xB1pS46WyBmQ2xBbyBoAU (one-shot 3 Dec 07:05Z) into the new session"
+  },
+  {
+   "at": "2026-12-02T03:12Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_01PTcZvKpGJXtm41fDpRYyTq",
+   "why": "moved to trig_012JSx6tMAiSMQ6UdirCK3ph in the new session"
+  },
+  {
+   "at": "2026-12-02T03:12Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_017xB1pS46WyBmQ2xBbyBoAU",
+   "why": "moved to trig_013Huddy8wsnFpbb3KWxCu2f in the new session"
+  },
+  {
+   "at": "2026-12-02T03:11Z",
+   "kind": "session_archived",
+   "agent": "cl-6.maestro@dinis (old)",
+   "session": "session_016CrbJMLp6D3PQ3WZ2wNftL",
+   "why": "Dinis's reset to the new mode; vaults resealed to the new key and checked; no unpushed work; session record cost $29.70"
+  },
+  {
+   "at": "2026-12-02T03:28Z",
+   "kind": "session_created",
+   "agent": "cl-6.homepage@PrompTugal.dinis",
+   "session": "session_016CrbJM1xWxWXnkkA9v8wL5",
+   "why": "refresh at Dinis's word (record d39db37); replaces session_016CrbJMXdDTctjEP1uK8BNj ($15.82 so far); Opus"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.correspondent@PrompTugal.dinis",
+   "session": "session_016CrbJK86JwAmYEPX9SDuqQ",
+   "why": "refresh (record d39db37); replaces session_016CrbJNZdJWYa56WquGDySr; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.algarve@PrompTugal.dinis",
+   "session": "session_016CrbJMVC8HRjxjq4eHdYZE",
+   "why": "refresh (record d39db37); replaces session_016CrbJLkrvrPeXkpLXEteXb; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.lvt@PrompTugal.dinis",
+   "session": "session_016CrbJNTwFDxiWPyafiwrf4",
+   "why": "refresh (record d39db37); replaces session_016CrbJNN24HrY1YZsjNUqUf; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.place.lisboa@PrompTugal.dinis",
+   "session": "session_016CrbJMfms3e4cFafNcizbm",
+   "why": "refresh (record d39db37); replaces session_016CrbJKoZ7vUiankknn223D; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.curator@PrompTugal.dinis",
+   "session": "session_016CrbJJjXWM1qPZAH81ZrAz",
+   "why": "refresh (record d39db37); replaces session_016CrbJLsMrLvFQSaXufU7Xs; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.place.loule@PrompTugal.dinis",
+   "session": "session_016CrbJNNAEQnxX3Gn3NRzwA",
+   "why": "refresh (record d39db37); replaces session_016CrbJJWHXbX15VWQrNLGtu; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.journalist@PrompTugal.dinis",
+   "session": "session_016CrbJNeBPeshWJNe67sw86",
+   "why": "refresh (record d39db37); replaces session_016CrbJLKhavAwkyS5igaMpF; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.place.faro@PrompTugal.dinis",
+   "session": "session_016CrbJJ2nYoqRUkZsbp7Gah",
+   "why": "refresh (record d39db37); replaces session_016CrbJL47y97pABEuT8LvN8; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "kind": "session_created",
+   "agent": "cl-6.designer@PrompTugal.dinis",
+   "session": "session_016CrbJJxnxjLMxgz52ZDmde",
+   "why": "refresh (record d39db37); replaces session_016CrbJKnk1brEbFLeWGxmxT; Sonnet; no wake until Dinis's word"
+  },
+  {
+   "at": "2026-12-02T03:34Z",
+   "kind": "session_created",
+   "agent": "cl-6.video@PrompTugal.dinis",
+   "session": "session_016CrbJJGeykkv3E7LaRFbzN",
+   "why": "refresh (record d39db37); replaces session_016CrbJJoEF5W5sDcpX4tMWj"
+  },
+  {
+   "at": "2026-12-02T03:34Z",
+   "kind": "session_created",
+   "agent": "cl-6.dev@PrompTugal.dinis",
+   "session": "session_016CrbJHxpvZRpKHas8kKzqg",
+   "why": "refresh (record d39db37); replaces session_016CrbJKEPqF3pNfbncgHqvy"
+  },
+  {
+   "at": "2026-12-02T03:34Z",
+   "kind": "wake_moved",
+   "agent": "cl-6.homepage@PrompTugal.dinis",
+   "trigger": "trig_01DhEHhLtSEtLYVQKq9Jt2bf",
+   "why": "one-for-one copy of trig_01ECUikCbUxbsMXX7cjXDczq (now disabled) to the successor; cron and prompt unchanged; created at Dinis's word 1 Dec; abp's ruling of 03:27Z"
+  },
+  {
+   "at": "2026-12-02T03:34Z",
+   "kind": "session_archived",
+   "agent": "cl-6.homepage@PrompTugal.dinis (old)",
+   "session": "session_016CrbJMXdDTctjEP1uK8BNj",
+   "why": "refresh; successor's key in (cell cfa8ebe); $18.67"
+  },
+  {
+   "at": "2026-12-02T03:36Z",
+   "kind": "session_archived",
+   "agent": "cl-6.algarve@PrompTugal.dinis (old)",
+   "session": "session_016CrbJLkrvrPeXkpLXEteXb",
+   "why": "refresh; successor key 5b54428; $1.84"
+  },
+  {
+   "at": "2026-12-02T03:36Z",
+   "kind": "session_archived",
+   "agent": "cl-6.place.lisboa@PrompTugal.dinis (old)",
+   "session": "session_016CrbJKoZ7vUiankknn223D",
+   "why": "refresh; successor key c002723; $3.70"
+  },
+  {
+   "at": "2026-12-02T03:36Z",
+   "kind": "session_archived",
+   "agent": "cl-6.place.loule@PrompTugal.dinis (old)",
+   "session": "session_016CrbJJWHXbX15VWQrNLGtu",
+   "why": "refresh; successor key 39f9191; $8.32"
+  },
+  {
+   "at": "2026-12-02T03:36Z",
+   "kind": "session_archived",
+   "agent": "cl-6.correspondent@PrompTugal.dinis (old)",
+   "session": "session_016CrbJNZdJWYa56WquGDySr",
+   "why": "refresh; successor key ce75ab6; $1.60"
+  },
+  {
+   "at": "2026-12-02T03:36Z",
+   "kind": "session_archived",
+   "agent": "cl-6.designer@PrompTugal.dinis (old)",
+   "session": "session_016CrbJKnk1brEbFLeWGxmxT",
+   "why": "refresh; successor key none: successor publishes its own key (website rule); $61.95"
+  },
+  {
+   "at": "2026-12-02T03:37Z",
+   "kind": "session_archived",
+   "agent": "cl-6.video@PrompTugal.dinis (old)",
+   "session": "session_016CrbJJoEF5W5sDcpX4tMWj",
+   "why": "refresh; successor key 9e301b8 after security's yes; $11.93"
+  },
+  {
+   "at": "2026-12-02T11:45Z",
+   "kind": "session_started",
+   "agent": "cl-6.maestro@dinis",
+   "session": "session_016CrbJMSzAa1985cd4uAnq7",
+   "model": "opus",
+   "why": "Dinis's reset of the maestro (old session at 62% of context)"
+  },
+  {
+   "at": "2026-12-02T11:46Z",
+   "kind": "wake_created",
+   "trigger": "trig_019NXT1SPbPdGfnz3npBesZt",
+   "cron": "36 */2 * * *",
+   "into": "session_016CrbJMSzAa1985cd4uAnq7",
+   "why": "the maestro's wake moved to the new session"
+  },
+  {
+   "at": "2026-12-02T11:46Z",
+   "kind": "wake_created",
+   "trigger": "trig_01UWriFJGgQxtztNy48XLNK5",
+   "run_once_at": "2026-12-03T07:05:00Z",
+   "into": "session_016CrbJMSzAa1985cd4uAnq7",
+   "why": "the end-of-window reminder moved to the new session"
+  },
+  {
+   "at": "2026-12-02T11:47Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_012JSx6tMAiSMQ6UdirCK3ph",
+   "why": "moved to trig_019NXT1SPbPdGfnz3npBesZt"
+  },
+  {
+   "at": "2026-12-02T11:47Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_013Huddy8wsnFpbb3KWxCu2f",
+   "why": "moved to trig_01UWriFJGgQxtztNy48XLNK5"
+  },
+  {
+   "at": "2026-12-02T11:48Z",
+   "kind": "session_archived",
+   "agent": "cl-6.maestro@dinis (old)",
+   "session": "session_016CrbJLhMav2zB2keuGiC9H",
+   "why": "Dinis's reset of the maestro; vault resealed to the new key and checked; no unpushed work; session record cost $62.36"
+  },
+  {
+   "at": "2026-12-02T12:29Z",
+   "kind": "session_archived",
+   "agent": "cl-6.dev@PrompTugal.dinis (old)",
+   "session": "session_016CrbJKEPqF3pNfbncgHqvy",
+   "why": "refresh; successor key 017c59f (signed by the old key) and the successor's own signed d7b82a1; $259.98"
+  },
+  {
+   "at": "2026-12-02T12:45Z",
+   "kind": "session_started",
+   "agent": "cl-6.reader@PrompTugal.dinis",
+   "session": "session_016CrbJM1rKywdqwFF8QR4aE",
+   "model": "sonnet",
+   "why": "Dinis's start (record 9f43614); no wake"
+  },
+  {
+   "at": "2026-12-02T12:45Z",
+   "kind": "session_started",
+   "agent": "cl-6.site@PrompTugal.dinis",
+   "session": "session_016CrbJL8crEdgst6Xp8UZuQ",
+   "model": "sonnet",
+   "why": "Dinis's start (record c171f39); no wake"
+  },
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "wake_created",
+   "trigger": "trig_018WwxbaXnvaTTmbXKTQeA1R",
+   "cron": "CRON_TZ=Europe/Lisbon 9 8,19 * * *",
+   "into": "session_016CrbJMVC8HRjxjq4eHdYZE (cl-6.algarve@PrompTugal.dinis, refreshed)",
+   "why": "batch A wake moved at Dinis's word (\"yes, move and turn on the batch A wakes\"); old trig_01HVGDVFPTkioZA8omehwzaR stays disabled"
+  },
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "wake_created",
+   "trigger": "trig_015sp24iTJevpgRENSu1GSia",
+   "cron": "CRON_TZ=Europe/Lisbon 49 7,18 * * *",
+   "into": "session_016CrbJMfms3e4cFafNcizbm (cl-6.place.lisboa@PrompTugal.dinis, refreshed)",
+   "why": "batch A wake moved at Dinis's word (\"yes, move and turn on the batch A wakes\"); old trig_01YMCjEivXcsPYrnQF51YPZC stays disabled"
+  },
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "wake_created",
+   "trigger": "trig_015uZPYkdtmheT4BwqsJYfqp",
+   "cron": "CRON_TZ=Europe/Lisbon 41 7,18 * * *",
+   "into": "session_016CrbJNNAEQnxX3Gn3NRzwA (cl-6.place.loule@PrompTugal.dinis, refreshed)",
+   "why": "batch A wake moved at Dinis's word (\"yes, move and turn on the batch A wakes\"); old trig_018USHWY7C8NyN4aeqqjC8tm stays disabled"
+  },
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "wake_created",
+   "trigger": "trig_01W1Z37jQ4h3GBbjLJQ1iCSd",
+   "cron": "CRON_TZ=Europe/Lisbon 57 8,19 * * *",
+   "into": "session_016CrbJK86JwAmYEPX9SDuqQ (cl-6.correspondent@PrompTugal.dinis, refreshed)",
+   "why": "batch A wake moved at Dinis's word (\"yes, move and turn on the batch A wakes\"); old trig_012B6XT7Vkkpmqk9rrr9PPcQ stays disabled"
+  },
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "wake_created",
+   "trigger": "trig_01V5azuCk9Ny3baNENws97ok",
+   "cron": "CRON_TZ=Europe/Lisbon 47 9,17 * * *",
+   "into": "session_016CrbJJGeykkv3E7LaRFbzN (cl-6.video@PrompTugal.dinis, refreshed)",
+   "why": "batch A wake moved at Dinis's word (\"yes, move and turn on the batch A wakes\"); old trig_014pK49vn6kabE173BsW7qmg stays disabled"
+  },
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "wake_created",
+   "trigger": "trig_01KwvwaWVK87Jdo5duQuqDrx",
+   "cron": "CRON_TZ=Europe/Lisbon 37 7,18 * * *",
+   "into": "session_016CrbJHxpvZRpKHas8kKzqg (cl-6.dev@PrompTugal.dinis, refreshed)",
+   "why": "batch A wake moved at Dinis's word (\"yes, move and turn on the batch A wakes\"); old trig_01PrmumHe2QqRkn2P6fridbx stays disabled"
+  },
+  {
+   "at": "2026-12-02T13:01Z",
+   "kind": "wake_enabled",
+   "trigger": "trig_01E7vLmUeBJyAXDBiPYM6B1M",
+   "cron": "CRON_TZ=Europe/Lisbon 53 10 * * *",
+   "into": "session_016CrbJLiX2ghArnoFcxXyc1 (cl-6.observability@PrompTugal.dinis)",
+   "why": "Dinis in the maestro's session: \"yes, turn on cl-6.observability's wake\""
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.dev",
+   "trigger": "trig_01KwvwaWVK87Jdo5duQuqDrx",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.video",
+   "trigger": "trig_01V5azuCk9Ny3baNENws97ok",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.correspondent",
+   "trigger": "trig_01W1Z37jQ4h3GBbjLJQ1iCSd",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.place.loule",
+   "trigger": "trig_015uZPYkdtmheT4BwqsJYfqp",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.place.lisboa",
+   "trigger": "trig_015sp24iTJevpgRENSu1GSia",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.algarve",
+   "trigger": "trig_018WwxbaXnvaTTmbXKTQeA1R",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro reminder",
+   "trigger": "trig_01UWriFJGgQxtztNy48XLNK5",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_changed",
+   "agent": "cl-6.maestro@dinis",
+   "trigger": "trig_019NXT1SPbPdGfnz3npBesZt",
+   "cron": "36 */4 * * *",
+   "why": "heartbeat in real-time mode"
+  },
+  {
+   "at": "2026-12-03T10:48Z",
+   "kind": "session_reset",
+   "agent": "cl-6.maestro@dinis",
+   "from": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "to": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+   "why": "Dinis about 08:45Z: \"please trigger the session resets (yours and other agents that are at high usage)\"; old session's context exhausted"
+  }
+ ],
+ "analysis": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/dev/site/factory/dinis-cruz/account-f/analysis.md (cl-6.accountant@dinis); it logs the 13:54 sessions and the 14:05 prompt extension as added cost, not reductions"
+}

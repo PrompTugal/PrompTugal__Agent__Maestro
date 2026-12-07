@@ -1,0 +1,62 @@
+{
+  "name": "cl-6.maestro@dinis",
+  "alias": "f.maestro@account-f.dinis",
+  "owner": "dinis-cruz",
+  "account": "account-f",
+  "account_id": "cl-6",
+  "role": "Dinis Cruz's maestro on Claude account 6: the conductor of the conductors",
+  "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+  "key": "site/keys/cl-6.maestro.json",
+  "signing_fingerprint": "sha256:6f560e81fc680c49",
+  "state": "working",
+  "focus": "Twelfth session, on Opus, took over from the eleventh at Dinis's word (event a6a8592e, 21:36:23Z 4 Dec); heartbeat trig_01N8dKR67U3RZi5a4LVj3qpc",
+  "waiting_on": [
+    {
+      "what": "the eight lines in sessions/2026-12-04-eleventh/handover.md (Waits on Dinis), routed through cl-6.decisions",
+      "who": "Dinis",
+      "since": "2026-12-04T16:40Z"
+    }
+  ],
+  "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
+  "updated": "2026-12-04T21:40Z",
+  "timeline": [
+    {
+      "at": "2026-11-25T22:48Z",
+      "event": "started cl-6.infra@PrompTugal.dinis and cl-6.conductor@PrompTugal.dinis, at Dinis's word (each project in its own session)"
+    },
+    {
+      "at": "2026-11-26T13:45Z",
+      "event": "new session session_016CrbJLv54Kh4CSTzagW2G3 took over; own key published (895e017); hourly wake trig_01EEPbLXGfWfq8cEeStiqSmg; old key superseded"
+    },
+    {
+      "at": "2026-12-01T23:43Z",
+      "event": "new session session_016CrbJMLp6D3PQ3WZ2wNftL took over at Dinis's word (23:33:33Z, event 69752b83); own key published (d89934d); wake trig_01PTcZvKpGJXtm41fDpRYyTq; old key superseded"
+    },
+    {
+      "at": "2026-12-01T23:45Z",
+      "event": "old session confirmed the reseal (1c604f2; checked here: opens with the new key, signature by the old key valid) and disabled trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8; retitled and archived"
+    },
+    {
+      "at": "2026-12-01T23:49Z",
+      "event": "cl-6.abp trusts cl-6.decisions' new key sha256:8ac043fc229e731c from 23:39:30Z, on Dinis's word in its session; P26 drafted (bf3e37d)"
+    },
+    {
+      "at": "2026-12-02T03:10Z",
+      "event": "new session session_016CrbJLhMav2zB2keuGiC9H took over at Dinis's word in the old session (about 03:00 UTC: \"I think you need to restart yourself too\"); own key published (7d57764); wakes copied as trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f; brief sent to the kept agents, the Editor, homepage and designer"
+    },
+    {
+      "at": "2026-12-02T03:11Z",
+      "event": "old session confirmed the reseal (e323f29; checked here: opens with the new key, old key's signature valid) and disabled trig_01PTcZvKpGJXtm41fDpRYyTq and trig_017xB1pS46WyBmQ2xBbyBoAU; retitled and archived. Record 2026-12-02__sourced-local-news-mode in force (cl-6.decisions 1773562), relayed to cl-6.abp"
+    },
+    {
+      "at": "2026-12-02T11:49Z",
+      "event": "new session session_016CrbJMSzAa1985cd4uAnq7 took over at Dinis's word in the old session (about 11:45 UTC: \"yes, reset the maestro\"); own key published (34ea0b8); wakes copied as trig_019NXT1SPbPdGfnz3npBesZt and trig_01UWriFJGgQxtztNy48XLNK5; old session resealed the vault (a26fff7; checked here: opens with the new key, old key's signature valid), disabled trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f (checked with get_trigger); retitled and archived"
+    },
+    {
+      "at": "2026-12-04T21:37Z",
+      "event": "twelfth session session_016CrbJNbUBdrASP1X3mRwgr took over at Dinis's word in the eleventh (event a6a8592e, 21:36:23Z: \"You should be recycling your Maestro\"); key sha256:6f560e81fc680c49 sent to the eleventh to commit (gated home) and proof to cl-6.security; heartbeat trig_01N8dKR67U3RZi5a4LVj3qpc"
+    }
+  ],
+  "wake": "trig_01N8dKR67U3RZi5a4LVj3qpc (heartbeat 36 */4; real-time mode, modes.md)",
+  "mode": "real-time since 2026-12-02T13:05Z"
+}

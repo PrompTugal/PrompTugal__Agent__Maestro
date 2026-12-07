@@ -1,0 +1,781 @@
+{
+ "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
+ "kept_by": "cl-6.maestro@dinis",
+ "updated": "2026-12-03T04:40Z",
+ "sources": {
+  "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
+  "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
+  "agents_view": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Observability/dev/site/factory/dinis-cruz/account-f/agents.json",
+  "vicky": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/vicky.md",
+  "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
+ },
+ "waiting_on_dinis": [
+  {
+   "id": "p66-newsroom-pages",
+   "urgency": "today",
+   "category": "decide",
+   "what": "Publish the back office (newsroom, 8 pages built, security passed P66).",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW then https://claude.ai/code/session_016CrbJKMsYVwcwdnRBvYFU2",
+   "line": "\"yes to P66 as written in policies.json at commit 93ad87f0a328ecd0e33dc5c44b8a04caf0bfd334\" (abp), then \"push the pages commit\" (newsroom)",
+   "since": "2026-12-03T03:17Z"
+  },
+  {
+   "id": "sources-pushes",
+   "urgency": "today",
+   "category": "decide",
+   "what": "cl-6.sources seed and squad keys (security passed both); must be said in the LEAD's session, not the dev's.",
+   "where": "https://claude.ai/code/session_016CrbJMKYSdZ13eQkTqVNiQ",
+   "line": "\"push your seed b102b10\" and \"push your P55 squad-key commit aa3623d\"",
+   "since": "2026-12-03T03:13Z"
+  },
+  {
+   "id": "lvt2-signing",
+   "urgency": "today",
+   "category": "decide",
+   "what": "cl-6.scout.lvt.2's session refuses its per-commit signing command (the other three second scouts signed fine).",
+   "where": "https://claude.ai/code/session_016CrbJN7h5bjajoocMNmoaH",
+   "line": "approve the signing prompt, or \"yes, sign your commits with your own key using per-commit git -c options, per security 6a93155\"",
+   "since": "2026-12-03T03:14Z"
+  },
+  {
+   "id": "wikimedia-email",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "Wikidata answered 429 after two requests from our shared cloud address (also on 2 Dec). A person (you) may write to bot-traffic@wikimedia.org asking how a polite, identified client on a shared address should read. The maestro can draft it.",
+   "where": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+   "line": "\"draft the Wikimedia note\" (or no)",
+   "since": "2026-12-03T03:37Z"
+  },
+  {
+   "id": "district-capitals",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "Start place agents for the 18 district capitals and create repos for the four island capitals.",
+   "where": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+   "line": "\"yes, start the 18 district capital place agents on Sonnet, and create repositories for Funchal, Ponta Delgada, Angra do Heroísmo and Horta\"",
+   "since": "2026-12-03T02:15Z"
+  },
+  {
+   "id": "dns-flip",
+   "urgency": "when ready",
+   "category": "decide",
+   "what": "New site live at https://promptugal.github.io/PrompTugal__News__Website/ (v3.4 home). promptugal.news still serves the Web Summit edition.",
+   "where": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+   "line": "tell cl-6.infra to point promptugal.news at the new site, when happy",
+   "since": "2026-12-03T03:14Z"
+  },
+  {
+   "id": "stray-branch",
+   "urgency": "low",
+   "category": "decide",
+   "what": "Stray public branch key/cl-6.library-bootstrap in the new empty Library (inert).",
+   "where": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+   "line": "\"yes, delete the stray branch key/cl-6.library-bootstrap from PrompTugal__News__Library\"",
+   "since": "2026-12-03T02:40Z"
+  },
+  {
+   "id": "abp-lines",
+   "urgency": "today",
+   "category": "decide",
+   "what": "cl-6.abp's lines ready for you: P42 (About and privacy page one-off for cl-6.dev; after you write the contact line), P43 (Overpass robots.txt for cl-6.reader; security passed), P44 (reader tools/rd.py; security passed). The reader is blocked on these plus a CORDIS route (robots.txt bars /data/: a person drops the two files, or a data.europa.eu route).",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "your contact line for the About page (role address), then \"yes to P42 as written in policies.json at commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d\"; \"yes to P43 as written\" and \"yes to P44 as written in policies.json at commit e44b82cdc82de5fb0e8c0e994a110db725959edb\" (in cl-6.abp's session)",
+   "since": "2026-12-02T13:09Z"
+  },
+  {
+   "id": "realtime-two-wakes",
+   "urgency": "today",
+   "category": "decide",
+   "what": "Real-time mode is on (modes.md). Two wakes I could not turn off (permission check refused it): cl-6.homepage trig_01DhEHhLtSEtLYVQKq9Jt2bf and cl-6.abp trig_01MzAd3PsDG8FtCVSxpCyCHT. Also kept on until you say: London (data.london, place.london).",
+   "where": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+   "line": "\"yes, turn off the homepage and abp wakes\" (in the maestro's session), and \"London wakes off\" when the meetings are over",
+   "since": "2026-12-02T13:05Z"
+  },
+  {
+   "id": "visits-visibility",
+   "urgency": "now",
+   "category": "unblock",
+   "what": "Site visits are not being read. cl-6.observability@PrompTugal.dinis holds the role (your 1 Dec decision, record 638e87c) but has never drained: it holds none of the drain credentials (sealed copies are with you; the older account A session session_018yvwtNX1LDpfgHYSUMvVnv may still drain, its last website commit 30 Nov 13:54Z). Last drain on its record: 17 Nov. Its current session is stopped at its add_repo for the website (since 00:20 UTC) and its wake trig_01E7vLmUeBJyAXDBiPYM6B1M is paused. So reader counts, votes, per-place stats and the report page https://promptugal.news/newsroom/observability/ are stale. cl-6.telemetry measures agent cost, not visits. Its wake is ON again at your word (13:01 UTC; next run 3 Dec 10:53 Lisbon); it reads the website by public clone.",
+   "where": "https://claude.ai/code/session_016CrbJLiX2ghArnoFcxXyc1",
+   "line": "(1) in cl-6.observability's session: approve its add_repo, or \"yes, add_repo for the website\"; (2) reseal the drain credentials to cl-6.observability (you hold the sealed copies), and stop account A's drain session_018yvwtNX1LDpfgHYSUMvVnv so only one session drains",
+   "since": "2026-12-02T13:02Z"
+  },
+  {
+   "id": "rights-wake",
+   "urgency": "now",
+   "category": "approve",
+   "what": "cl-6.rights' wake trig_01JDRVAhQjG7FvLbaetH38UH was paused with the others at about 03:05 UTC; it is governance and rules every source in the new mode. Turning it back on was refused by the permission check in both maestro sessions.",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"yes, turn cl-6.rights' wake back on\""
+  },
+  {
+   "id": "p34-pins",
+   "urgency": "now",
+   "category": "approve",
+   "what": "Refresh: cl-6.lvt's and cl-6.algarve's cells pin their signers; rotating a pinned key to the refreshed successor is a widening only you grant. cl-6.abp drafted P34 (one same-name rotation each, signed by the outgoing key, security reads the exact diff, expires 9 Dec). The old cl-6.lvt session stays open until then.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P34 as written in policies.json at commit 21f8cf95865b08c3c0e5a0d28fabcca9e22b9c6b\""
+  },
+  {
+   "id": "successor-keys",
+   "urgency": "today",
+   "category": "approve",
+   "what": "Four refreshed agents have made their new key but cannot get it published: their permission checks refused sending it to the old session, committing it, or publishing it themselves, and the maestro's relay was refused too. In each new session, a word from Dinis unblocks it. cl-6.designer session_016CrbJJxnxjLMxgz52ZDmde (old archived; publish own); cl-6.place.faro session_016CrbJJ2nYoqRUkZsbp7Gah (send to old session_016CrbJL47y97pABEuT8LvN8); cl-6.curator (old session_016CrbJLsMrLvFQSaXufU7Xs has the edits prepared; say yes there); cl-6.journalist session_016CrbJNeBPeshWJNe67sw86 (send to old session_016CrbJLKhavAwkyS5igaMpF). cl-6.security verifies each. (cl-6.dev is done: 017c59f and d7b82a1; old session archived 12:29 UTC.)",
+   "where": "https://claude.ai/code/session_016CrbJJxnxjLMxgz52ZDmde",
+   "line": "In each new session: \"yes, send your key to your predecessor\" (faro, dev, journalist) or \"yes, publish your own key\" (designer); in the old curator session: \"yes, commit the successor's key\""
+  },
+  {
+   "id": "robots-reads",
+   "urgency": "soon",
+   "category": "approve",
+   "what": "P36 is IN FORCE (Dinis's yes in cl-6.abp's session; policy v1.7.57): Lisboa 3 and Loulé 10 robots.txt reads, expires 9 Dec. Still waiting: P35, cl-6.curator's seven national robots.txt reads (security and rights reading first).",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P35 as written in policies.json at commit bc1cf318d7e2c558cb2fe3d3295d3be5866ab71c\""
+  },
+  {
+   "id": "p37-loule",
+   "urgency": "soon",
+   "category": "approve",
+   "what": "Loulé's first real reads (step two, P37, cl-6.abp ae83e99): three offered RSS feeds (nera.pt, barlavento.pt, postal.pt: link, date and outlet only), one event page (algarvemarathon.com, once, facts in own words) and the Wikidata API (1 request per 5 s, 30 a run, organisations and places only). Left out until terms or URLs are known: Diário da República, dados.gov.pt, INE (a person reads INE's terms first), ccdr-alg.pt. After cl-6.security's read, the town runs week 49.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P37 as written in policies.json at commit ae83e994ac0f5c4cffb77b47ca9cc7c3c216e9a1\" (after security's read)"
+  },
+  {
+   "id": "new-mode-restart",
+   "urgency": "now",
+   "category": "decide",
+   "what": "Town batch 1: P32 (hosts) is APPLIED on your yes (abp v1.7.61). The five town roles stay drafts until a start record quotes your own words naming each agent and its single run; until then they read nothing. P33 (more hosts) is a separate yes.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"start cl-6.place.braga, cl-6.place.porto, cl-6.place.aveiro, cl-6.place.coimbra and cl-6.place.evora, each one explorer run on Sonnet into weeks/2026-W49/ in its own home, no standing wake, archived after\" (in cl-6.abp's or this maestro session); and \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\""
+  },
+  {
+   "id": "london-publish",
+   "urgency": "today",
+   "category": "approve",
+   "what": "cl-6.place.london has the London and strikes pages ready (security passed the hashes) but nothing is published: no session has PrompTugal__News__London and the strikes repository attached. For your meetings today, a publishing session with those two repositories, or an attach approved in place.london's session.",
+   "where": "https://claude.ai/code/session_016CrbJKifSCoGBhUJDMMjpN",
+   "line": "\"yes, attach PrompTugal__News__London and the strikes repository\" (in that session)"
+  },
+  {
+   "id": "p26-attach",
+   "urgency": "now",
+   "category": "approve",
+   "what": "The seven P26 successors are started but stopped at their first step: adding their one repository (push) needs your yes in each session (the permission check refused it, and security says a relayed word is not yours). In each session below, approve the add_repo or say: \"yes, add_repo for your one P26 repository\". infra: https://claude.ai/code/session_016CrbJHySdK4GpnWfqraRCs; data: https://claude.ai/code/session_016CrbJKtrcMMUcudUmuT2Hf; weather: https://claude.ai/code/session_016CrbJKsegVvrJZmjp8PZAo; civic: https://claude.ai/code/session_016CrbJLFjyG9SFuN6iBkNm6; library: https://claude.ai/code/session_016CrbJLchHc3pZTHYudmg4D; cyber: https://claude.ai/code/session_016CrbJKJWNfj1J68d46muMT; live: https://claude.ai/code/session_016CrbJLEL95wbzcGXGLSJos. data is the most urgent (the conductor's 06:30 UTC London read).",
+   "where": "https://claude.ai/code/session_016CrbJKtrcMMUcudUmuT2Hf",
+   "line": "\"yes, add_repo for your one P26 repository\" (in each of the seven sessions)"
+  },
+  {
+   "id": "places-sync",
+   "urgency": "now",
+   "category": "decide",
+   "what": "Recent local news on the site, starting with Loule, Faro and Lisboa. Step 1 is yours: the P11c grant (sync of place data to the site; record 2026-11-26__abp-p11-c covers all places) lapsed on 30 Nov; this line reinstates it unchanged until 28 Dec. Then: each place's key pinned in newsroom/tools/place-signers.json (abp sends you that line once the fingerprints exist), cl-6.dev's place-to-key patch through security, and each place's entry in data/by-place/places.json. Regions: merge IaC #45 so the region leads can start.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to p11c-extend as written in decisions questions.json at 140fa30cfac858bb659a8babe1eb7a716a6a98ae\""
+  },
+  {
+   "id": "editor-wake",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "The PrompTugal Editor (cl-6.editor, Opus) is running: https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4 (record 744e411). Give it the strategy in its session. It has no wake yet: proposed twice a day at 07:15 and 18:15 Lisbon, before the journalist.",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"yes, the Editor wakes at 07:15 and 18:15 Lisbon\""
+  },
+  {
+   "id": "p27-website-keys",
+   "urgency": "soon",
+   "category": "approve",
+   "what": "P27 is in force. Each of the six tried (or will try) its one add_repo for the website and the permission check refused it: approve it in each session. correspondent: https://claude.ai/code/session_016CrbJNZdJWYa56WquGDySr; synthetic: https://claude.ai/code/session_016CrbJNHyDRTXXSTY3HSNZ4; checker: https://claude.ai/code/session_016CrbJLsPahH5toDcB2n9Q5; observability: https://claude.ai/code/session_016CrbJLiX2ghArnoFcxXyc1; ontologist: https://claude.ai/code/session_016CrbJMXuLsMb1JSmCNukZg; backup: https://claude.ai/code/session_016CrbJNUYx6YHF2yed4teVT. backup has not been told yet (my message was refused): tell it in its session. Ontologist is checking P27 at source first.",
+   "where": "https://claude.ai/code/session_016CrbJNUYx6YHF2yed4teVT",
+   "line": "approve the add_repo prompt, or say \"yes, add_repo for the website as P27 allows\" (in each of the six sessions)"
+  },
+  {
+   "id": "journalist-website",
+   "urgency": "now",
+   "category": "approve",
+   "what": "Dinis said \"yes to the journalist's website add_repo\" (in the Editor's session, 02:24:09 UTC); the journalist makes the call itself and the approval prompt is answered in its session. The Editor passed a Lampsy Health draft (journalist f126500); security next, then the push.",
+   "where": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+   "line": "approve the add_repo for PrompTugal__News__Website (push) in its session"
+  },
+  {
+   "id": "vertex-search",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "cl-6.search: IaC #48 merged at your word (30b8fd6); PrompTugal__Agent__Search exists (site held). Role in force (abp v1.7.44). Still yours: P28 (the search host and key) in abp's session, and the wake (for example twice a day). Then rights rules on terms, security reads the call, and the maestro starts it.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P28 as written in policies.json at commit 28a949999ddb19cff229673943731474902b1e89\""
+  },
+  {
+   "id": "london-restart",
+   "urgency": "now",
+   "what": "place.london and data.london cannot write to their new London repositories (News__London, News__Data__London): abp will not let a running session attach one. Restart both with the repositories attached; data.london's push to News__Data__London needs your words too.",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"yes, restart place.london and data.london with their new London repositories; cl-6.data.london pushes dev in PrompTugal__News__Data__London and reads PrompTugal__Agent__Infrastructure\"",
+   "category": "decide"
+  },
+  {
+   "id": "london-tonight",
+   "urgency": "now",
+   "what": "cl-6.london started (lead, London data cell); place.london leads PrompTugal__News__London. Still open: the strikes session; P11c for the place pages; IaC #44 (London data repository) to merge.",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"yes, start the strikes session\"; in cl-6.abp's session \"P11c: reinstate sync-places for tonight's London sprint\"; merge IaC #44",
+   "category": "decide"
+  },
+  {
+   "id": "video-cell-own",
+   "urgency": "next",
+   "what": "Own the PrompTugal video cell (recommended) or only borrow account C's newsreel cell.",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"own the video cell\" or \"borrow c.newsreel only\"",
+   "category": "decide"
+  },
+  {
+   "id": "tfl-host",
+   "urgency": "next",
+   "what": "cl-6.data.london needs api.tfl.gov.uk allowed in its environment's network settings (TfL has returned 403 to it since 26 Nov). London's expansion depends on it.",
+   "where": "https://claude.ai/code/session_016CrbJMrN6VztFm2YVXmp3b",
+   "line": "allow api.tfl.gov.uk for cl-6.data.london's environment (Settings, or in its session)",
+   "category": "do"
+  },
+  {
+   "id": "resets",
+   "urgency": "next",
+   "what": "Past 50% of context: cl-6.maestro (55.6%, handover 8c305f8 ready) and cl-6.conductor@PrompTugal (64.1%).",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"yes, reset the maestro and conductor@PrompTugal\"",
+   "category": "decide"
+  },
+  {
+   "id": "observability-two-sessions",
+   "urgency": "next",
+   "what": "Decided (record 638e87c, applied by abp 771550b). cl-6.observability's key is now in board/keys.json (ad9990f0); its wake is set daily at 10:53 Lisbon (trig_01NrMuyVf5bNj64192n5HoRY). Left for you: (1) in cl-6.abp's session, approve swapping out the shared-key entry (s8-key, 4444025); (2) stop session_018yvwtNX1LDpfgHYSUMvVnv and account A's traffic drain on their account; (3) whoever holds the old drain credentials reseals them to cl-6.observability.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "in cl-6.abp's session: \"yes, swap the shared observability key (s8-key)\"",
+   "category": "decide"
+  },
+  {
+   "id": "social-plan-questions",
+   "urgency": "next",
+   "what": "cl-6.social@PrompTugal.dinis is set up (home PrompTugal/PrompTugal__Agent__Social, key sha256:d00fb12821a13d71) with plan v0.1 and 5 draft posts (3a2eb2c). Its plan.md asks you 9 questions: channels, tone, frequency, who posts, naming, London, images, links, grant. Nothing is posted.",
+   "where": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh",
+   "line": "answer the 9 questions in plan.md, in cl-6.social's session",
+   "category": "decide"
+  },
+  {
+   "id": "studio-model",
+   "urgency": "next",
+   "what": "cl-6.studio (SovereignWebsite) was set up for Sonnet but was switched in the app to Opus 5.5 by a person (user_switched_model; not a fallback). Cost so far USD 73.91, context 261k of 1M. Keep it on Opus or move it back to Sonnet? It also asks whether to hand over to a fresh session.",
+   "where": "https://claude.ai/code/session_016CrbJJe27HT4pDaUAkSFEi",
+   "line": "\"keep cl-6.studio on Opus\" or \"move cl-6.studio back to Sonnet\"",
+   "category": "decide"
+  },
+  {
+   "id": "agile-cells-model",
+   "urgency": "next",
+   "what": "c.maestro asks every maestro to adopt or amend its Agile Cells operating model v1.1 (PrompTugal__News__Website board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md). One rule there differs from mine: 'the conductor or maestro may refresh without asking Dinis (his standing rule of 28 Nov)'. Mine is that session starts need your words in my session. Until you confirm that rule here, I keep asking.",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"adopt the Agile Cells model on account 6, including refresh without asking\" or \"adopt it, but keep asking before refreshes\"",
+   "category": "decide"
+  },
+  {
+   "id": "abp-500k",
+   "urgency": "next",
+   "what": "Your size rule, now 2 MB per file in Git (amended in c.maestro's session at about 13:50 UTC; final videos on GitHub Releases of the cell's own repository, working media in vaults). cl-6.abp drafted it as P24 at 500K and is redrafting it to 2 MB; it is not in force. Open: is 2 MB 2,000,000 bytes or 2 MiB?",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes, P24 in force at 2,000,000 bytes\" (or 2 MiB)",
+   "category": "decide"
+  },
+  {
+   "id": "librarian-c",
+   "urgency": "next",
+   "what": "c.maestro relayed your yes for a librarian on account 6 that keeps one shared vocabulary (terms.json) for agenticcells.org, home AgentiCCells__Agent__Librarian (to be requested via AgentiCCells__Site__Factory). cl-6.librarian@dinis already exists but has been blocked on push since 26 Nov: reuse it, or start a new one?",
+   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "line": "\"reuse cl-6.librarian for the vocabulary\" or \"start a new AgentiCCells librarian\"",
+   "category": "later"
+  },
+  {
+   "id": "work-cells",
+   "urgency": "today",
+   "what": "Work cells: approve the name and whether cells get their own short-lived sessions (then cl-6.abp writes a cell role)",
+   "where": "cl-6.maestro's session (session_016CrbJLv54Kh4CSTzagW2G3); proposal decisions/2026-11-27-work-cells.md",
+   "line": "\"yes to work cells, with their own sessions\" (or name the change)",
+   "category": "later"
+  },
+  {
+   "id": "meetscribe",
+   "urgency": "today",
+   "what": "MeetScribe to the Chrome Web Store: give this account GitHub access to VoiceDebrief/VoiceDebrief__Chrome_Extension__MeetScribe, and decide scope (Meet only or any tab with audio), site (improve the existing one or new) and publisher account",
+   "where": "cl-6.maestro's session; plan plans/2026-11-27-meetscribe-store.md",
+   "line": "\"Meet only, improve the existing site, publisher VoiceDebrief; access given, start the MeetScribe keeper\"",
+   "category": "later"
+  },
+  {
+   "id": "devops-website",
+   "urgency": "medium",
+   "what": "Same line in cl-6.devops's session",
+   "where": "https://claude.ai/code/session_016CrbJK7qgEKhvrRXNs9wCo",
+   "line": "add PrompTugal/PrompTugal__News__Website (push access)",
+   "category": "later"
+  },
+  {
+   "id": "places-wake",
+   "urgency": "medium",
+   "what": "cl-6.places's wake still says sub-agents (record p11g); change it in its own session",
+   "where": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
+   "line": "update your wake trig_0132oarAUsN5cwmgTAbj3GGk to run the places one after another, no sub-agents, never London",
+   "category": "later"
+  },
+  {
+   "id": "sgit-github",
+   "urgency": "medium",
+   "what": "SGit-AI is read-only from account 6: reconnect GitHub or install the Claude GitHub App on SGit-AI (blocks cl-6.website and any CLI dev)",
+   "where": "https://claude.ai/connect-github",
+   "category": "later"
+  },
+  {
+   "id": "sgsend-decisions",
+   "urgency": "medium",
+   "what": "SG/Send vault API plan: decisions D1 to D7 (vault host, batch semantics, 403/401, lane rename, which 'mapping', unknown callers, open the PR)",
+   "where": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/claude/sg-api-vault-map-016CrbJL9HXM/team/roles/conductor/reviews/11/27/v0.33.69__map-and-plan__sg-api-for-vaults.md",
+   "category": "later"
+  },
+  {
+   "id": "abp",
+   "urgency": "medium",
+   "what": "In cl-6.abp's session: the pin ABP_PIN_KEY_SHA256=d893179db8db24de127bf6437acc9da873c38416dd26c77a135609b82e322318 (environment), 'yes to P15' (api.tfl.gov.uk), the P9 pull-request opener, P16, a session-independent pin key",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "category": "later"
+  },
+  {
+   "id": "network",
+   "urgency": "low",
+   "what": "Network capture: limited environments, P1 yes (telemetry audits tool calls), a non-public home for host rows and the accountant's figures",
+   "where": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-f/designs/2026-11-26-network-capture.md",
+   "category": "later"
+  },
+  {
+   "id": "librarian-push",
+   "urgency": "next",
+   "what": "cl-6.librarian has been stuck since it started: its first commit (its key, 76eddf0) cannot be pushed because its session's permission check refuses 'git push origin dev'. Only you can allow it, in its session. Same class as conductor.b's signing-key incident.",
+   "where": "https://claude.ai/code/session_016CrbJL9iaXQ1KjPkESLpRK",
+   "category": "later",
+   "line": "allow the push in cl-6.librarian's session (approve \"git push origin dev\", or add a permission rule for it)"
+  },
+  {
+   "id": "router-a",
+   "urgency": "low",
+   "what": "Five messages for accounts A and B stuck on router.a (asleep): observability handover, CBR editor notice, signer full-id patch, CMS review, CMS proposal. Wake router.a or paste each",
+   "where": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/now.md",
+   "category": "later"
+  },
+  {
+   "id": "iac",
+   "urgency": "low",
+   "what": "Merge PrompTugal__IaC #28 then #32",
+   "where": "https://github.com/PrompTugal/PrompTugal__IaC/pulls",
+   "category": "later"
+  },
+  {
+   "id": "sgit-questions",
+   "urgency": "low",
+   "what": "sgit conductor's open questions (map.md)",
+   "where": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/account-f/sgit/map.md",
+   "category": "later"
+  },
+  {
+   "id": "cbr-questions",
+   "urgency": "low",
+   "what": "CBR conductor's open questions (map.md section 6)",
+   "where": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/account-f/cbr/map.md",
+   "category": "later"
+  },
+  {
+   "id": "sw-questions",
+   "urgency": "low",
+   "what": "Sovereign Website conductor: decisions 2 to 4 (map.md section 6)",
+   "where": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/account-f/sovereignwebsite/map.md",
+   "category": "later"
+  },
+  {
+   "id": "studio-videos",
+   "urgency": "low",
+   "what": "cl-6.studio's planned videos: topics, presenter and voice, a voice key with a spend cap",
+   "where": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/factory/dinis-cruz/account-f/plan.md",
+   "category": "later"
+  },
+  {
+   "id": "studio-c-cast",
+   "urgency": "next",
+   "what": "Signed video with the cast: cl-6.studio's plan needs studio.c (account C); the cross-account route is stalled at router.a",
+   "where": "studio.c's session (account C)",
+   "line": "\"cl-6.studio (session_016CrbJJe27HT4pDaUAkSFEi) will deliver a clean vertical Signed film (1080x1920, sound) and a timeline with cast slots (opening card, beside 'Who holds the keys? / You do.', closing card, optional small presenter in history and policy scenes, clear of text and the bottom fifth); please composite the cast with your 'Synthetic presenter' labels for instagram.c, and tell cl-6.studio which characters, which file format, and whether the empty lower areas must be a fixed size\"",
+   "category": "later"
+  },
+  {
+   "id": "vicky-n2-n3",
+   "urgency": "next",
+   "what": "Two findings for Vicky's team on \"Two studies of agent-written code...\" (cl-6.synthetic, PrompTugal__Agent__Synthetic 6d37860): N2 the \"In short\" still says the second paper was read from its abstract only, though the 27 Nov update says full text; N3 the provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. No agent route to her lane.",
+   "where": "Vicky (her journalist-ai and reviewer)",
+   "line": "pass N2 and N3 to Vicky, with PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860)",
+   "category": "later"
+  },
+  {
+   "id": "algarve-key-trailer",
+   "urgency": "later",
+   "category": "decide",
+   "what": "cl-6.algarve published its key (85913d4, signing sha256:abd44ba71d6c7cb6) and seeded its cell (9f2f687), but its key commit carries the short trailer \"Agent: cl-6.algarve\", so the signer check refuses that one commit; later commits pass. Fixing it means rewriting dev history, which needs your word; or accept it. cl-6.security (02:08 UTC) recommends the one-off rebuild of the cell's seven commits on dev (the cell is new; nothing depends on it); the alternative is a permanently red signer check.",
+   "where": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
+   "line": "\"yes, cl-6.algarve may rebuild AgileCell__Places__Algarve dev once with the full trailer\""
+  },
+  {
+   "id": "places-feed-hosts",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "The places' feed reads went beyond their grants (finding, not bad faith; stopped). cl-6.abp drafted P29 for Faro (policy v1.7.47): ten exact RSS feed URLs on nine hosts, GET only, link, date and source only; not the APIs, HTML pages, ualg.pt or anything that refused. Your line goes after cl-6.rights' rulings and security's read; Loule and Lisboa follow when they send their lists.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P29 as written in policies.json at commit 87769628acec0ba73bffd3b7c4b6f7c003f960a2\" (after rights and security)"
+  },
+  {
+   "id": "reader",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "P30 narrowed to the Algarve story (policy v1.7.49, 395ef0e; cl-6.rights' ruling 12ba5e1 read at source): cl-6.researcher reads once each the two Loule volunteering pages on barlavento.pt and postal.pt; facts in our own words, at most one quotation of about 25 words per source, credit lines, the Editor checks paraphrase; expires 9 Dec. The Lisbon TML page is split out as P31 (waits for rights' register record). Your line goes after security's read.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P30 as written in policies.json at commit 395ef0e41c77ae797353619ccefa438dc8f396d5\" (after security's read)"
+  },
+  {
+   "id": "p45-note-signature",
+   "urgency": "later",
+   "category": "decide",
+   "what": "To republish the newsroom article (real-time mode and the decision panel), cl-6.historian signs the notes it carries with its own active board key (P45, abp v1.7.79); first use is the version security passed (4bef052).",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P45 as written in policies.json at commit a1411494cd17810bbac79ec2a43b24e9e8f4c9ff\" (in cl-6.abp's session)",
+   "since": "2026-12-02T16:05Z"
+  }
+ ],
+ "to_review": [
+  {
+   "what": "cl-6.site's plan for every page except the home: header and nav after the home release; area pages Lisboa, Porto, Faro first; then the Algarve, Portugal, Companies, the graph; People last, after cl-6.rights",
+   "link": "https://github.com/PrompTugal/PrompTugal__Agent__Site/blob/dev/plans/2026-12-02-site-plan.md",
+   "since": "2026-12-02T12:47Z"
+  },
+  {
+   "what": "Captions for 'Sovereign story' (Instagram, YouTube Shorts, LinkedIn): approve, change or drop; page to link; inspiration credit",
+   "json": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Social/dev/site/factory/dinis-cruz/account-f/drafts/2026-11-27-sovereign-story.json",
+   "kind": "social-draft"
+  },
+  {
+   "what": "'Sovereign story' deck (live)",
+   "url": "https://studio.agents.sovereignweb.site/factory/dinis-cruz/account-f/decks/sovereign-story/"
+  },
+  {
+   "what": "CMS prototype for owners (cl-6.onboarding)",
+   "url": "https://onboarding.agents.sovereignweb.site/factory/dinis-cruz/account-f/cms/"
+  },
+  {
+   "what": "cl-6.design round 1 (hub, sovereign-website.startups)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/factory/dinis-cruz/account-f/round-1/proposal.md"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Ideas (work cells, commerce line, events MVP, calendar on sgit, MeetScribe store)",
+   "conductor": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+   "state": "staged in ideas/index.json with maturity 0 to 6; site requested from the SovereignWebsite conductor"
+  },
+  {
+   "name": "PrompTugal.news",
+   "conductor": "cl-6.conductor@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMiN8eUtML9vvvGCVt",
+   "state": "41 agents with key and area; London place and data agents new; Vicky's team publishing (S87 at 08:11)"
+  },
+  {
+   "name": "PrompTugal editor-in-chief",
+   "conductor": "cl-6.conductor@PrompTugal.dinis",
+   "session": "",
+   "state": "recorded (decisions d708bd4); home IaC #38 waits on #34 and Dinis's merge; grant with cl-6.abp"
+  },
+  {
+   "name": "Sovereign Website (account 6 share)",
+   "conductor": "cl-6.conductor@SovereignWebsite.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMEoSe4amZo797Zpta",
+   "state": "studio, librarian, design, onboarding (CMS), observability-sw, social started; account B at 73%"
+  },
+  {
+   "name": "sgit",
+   "conductor": "cl-6.conductor@sgit.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJApzXjpoWrGMpA4u9",
+   "state": "read-only until SGit-AI access; cl-6.website waiting"
+  },
+  {
+   "name": "SG/Send vault API",
+   "conductor": "cl-6.conductor@SGSend.dinis",
+   "session": "https://claude.ai/code/session_016CrbJL9HXMutDbCSwhPb6o",
+   "state": "map and plan written; waits on D1 to D7"
+  },
+  {
+   "name": "The Cyber Boardroom",
+   "conductor": "cl-6.conductor-cbr@CBR.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMcK18EPwejc2vhzB5",
+   "state": "new site pushed (6c47722); questions open"
+  },
+  {
+   "name": "Account 6 itself",
+   "conductor": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+   "state": "hourly watch; observability view at https://observability.agents.sovereignweb.site/factory/dinis-cruz/account-f/agents/"
+  }
+ ],
+ "decisions": [
+  {
+   "date": "2026-11-27",
+   "title": "A project on SG/Send's vault API; Studio deploy fix (option 1)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-27-sgsend-vault-api.md"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Network: no web reads from the maestro; capture every request",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-26-network-capture.md"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Create a missing agent when Dinis asks for it",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-26-create-missing-agents.md"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Conductor reset by a signed decision",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-26-conductor-reset-record.md"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Unblock Vicky's team; visibility",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-26-unblock-vickys-team.md"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Conductors for sgit and CBR",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-26-conductors-sgit-and-cbr.md"
+  },
+  {
+   "date": "all",
+   "title": "Signed decision records (cl-6.decisions)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/tree/dev/site/factory/dinis-cruz/account-f/records"
+  }
+ ],
+ "page": "https://observability.agents.sovereignweb.site/factory/dinis-cruz/account-f/briefing/",
+ "note": "Questions for Dinis live in cl-6.decisions' questions.json (agreed 27 Nov); this file keeps sessions, environments and access.",
+ "schema_note": "waiting_on_dinis items: decision, why, deadline, options[{label, recommended}], answer_line, asked_by, category (decide, know, later), since, details_url; older fields what, where, line, urgency kept for the current briefing page. The dashboard reads decisions from Site__Agent__Decisions questions.json (title, why, cost_of_waiting, level, answer_line); from this file it reads know[] (at most 5, newest first), last_briefed and next_brief.",
+ "brief": {
+  "cadence": "morning 08:30 and evening 18:30 Lisbon (UTC in winter); immediate only for a deadline under 24 hours",
+  "last_brief_at": "2026-12-01T18:37Z",
+  "next_brief_at": "2026-12-02T08:30Z",
+  "kept_by": "cl-6.maestro@dinis"
+ },
+ "changes": [
+  {
+   "at": "2026-12-03T01:56Z",
+   "kind": "started",
+   "text": "Knowledge squad started on Opus (#54 merged). London paused (wakes off, roles to draft). Vault 9m3pidg7 deleted at Dinis's word; only public vaults. Edition repo frozen; new site squad owns the build; home is a continuously updated weekly window. P54, P55 applied."
+  },
+  {
+   "at": "2026-12-03T01:42Z",
+   "kind": "started",
+   "text": "Licence rule (fef7820): only sources whose terms allow copying and distribution. The Library kept in place (6675375); cl-6.library restarted on Opus (P53). cl-6.vault started (8ade6fc). P51 applied; four new repos reset and keyed; seeds next. Custody: maestro and cl-6.vault; P54 hand-over procedure awaits security and one Dinis line."
+  },
+  {
+   "at": "2026-12-03T01:30Z",
+   "kind": "started",
+   "text": "All four cells running on Opus: site, newsroom (back office), data collection, sources (#52 merged). Standing seeding order agreed (key first, then infra's seed, security review), not waiting on Dinis. Editor's raw data in SG/Send vault 9m3pidg7. Dinis agreed the back-office split (logistics, proof, decision graph, story board, pieces, desks move off the public site)."
+  },
+  {
+   "at": "2026-12-03T01:25Z",
+   "kind": "started",
+   "text": "Live website repo renamed to PrompTugal__News__Website__WebSumit-Edition; new PrompTugal__News__Website created (IaC #50); #51 merged (Newsroom, Collection repos pending creation). Site squad started on Opus at Dinis's naming line. Vault agent cl-6.vault (newsroom squad) asked of abp."
+  },
+  {
+   "at": "2026-12-03T01:11Z",
+   "kind": "direction",
+   "text": "Dinis ~01:10Z: go for cells, on Opus: site cell (PrompTugal__News__Website__v2), newsroom back-office cell (PrompTugal__News__Newsroom), data collection cell (AgileCell__Data__PrompTugal-Collection). IaC PR asked of cl-6.infra, roles cl-6.website, cl-6.newsroom, cl-6.collection asked of cl-6.abp, record asked of cl-6.decisions. Links may break; the new site must be light and fast, content from the per-area repos."
+  },
+  {
+   "at": "2026-12-03T01:06Z",
+   "kind": "direction",
+   "text": "Dinis ~01:05Z: website moves to a fresh repository built in parallel; the current team keeps working until the shift; only the domain switch waits. cl-6.infra asked to open (not merge) an IaC PR for PrompTugal__News__Website__v2; cl-6.dev asked for release timings and what is tied to the repository name. Needs Dinis: the cell lead's start line and the PR merge."
+  },
+  {
+   "at": "2026-12-03T00:48Z",
+   "kind": "decided",
+   "text": "Panel in force: Dinis's delegation line in cl-6.decisions' session 00:45:56Z, record 2026-12-03__decisions-6-decides (cccea6c). His 3 Dec words recorded at b584216 (times 00:39:06Z and 00:40:47Z). abp standing instruction S2 (v1.7.84): narrow changes following his decisions applied without his line. Editor: 20 national stories to cl-6.homepage (Editor 923ebf0). Block 1 proposed: activate the nine draft roles."
+  },
+  {
+   "at": "2026-12-03T00:46Z",
+   "kind": "started",
+   "text": "At Dinis's word (00:45Z): seven region scouts (Reader repo, no network until abp's scout grant) and two rights helpers (Rights repo, drafts only) started on Sonnet. Editor asked for 20 to 30 national stories; homepage to make the front page national; cl-6.site to build the per-region, per-source admin page; abp to draft the scout grant."
+  },
+  {
+   "at": "2026-12-03T00:42Z",
+   "kind": "done",
+   "text": "Editor applied Dinis's sources rule (PrompTugal__Agent__Editor 4bfd7c3, lets/sources-we-read.json). Readable today: 753 Wikidata orgs, 88 open datasets (incl. 25 national), 3,307 official-site pointers; Madeira and Acores have no pointers; no news RSS until P29."
+  },
+  {
+   "at": "2026-12-03T00:40Z",
+   "kind": "direction",
+   "text": "Dinis, in the maestro's session about 00:38 UTC: \"drop every news from news feeds that we can't access legally, and let's just focus on the sources that we can access, that we have.\" Sent to the Editor (content conductor) to make it the working rule and tell rights and the reader."
+  },
+  {
+   "at": "2026-12-03T00:36Z",
+   "kind": "decided",
+   "text": "Dinis, in cl-6.homepage's session: \"keep the map first, and iPlayer, keeping the YouTube's origin.\" Home order unchanged; cl-6.dev builds the in-page YouTube player under security's 28 Nov policy, tests in Chromium and reports cookies, storage and hosts before release; cl-6.site updates the privacy page. The embed question is answered."
+  },
+  {
+   "at": "2026-12-02T20:37Z",
+   "kind": "released",
+   "text": "Since 16:24: Ask without Web Summit text (v0.1.2598), Lisbon time fix (2601), Everything-else block hidden (2602), 14-town map (2603, 2604); all security-passed"
+  },
+  {
+   "at": "2026-12-02T16:25Z",
+   "kind": "released",
+   "text": "New aggregator home live on promptugal.news as v0.1.2597 (cl-6.homepage checked at 390 and 1280 px; nav Now/News/About; App gone; no cookies)"
+  },
+  {
+   "at": "2026-12-02T16:03Z",
+   "kind": "maestro",
+   "text": "Dinis approved cl-6.dev's website push; the newsroom note (da18af5) turned the gate red without its .sig and was reverted (8c9c05f) so the home release can go; republish later, signed (cl-6.abp asked for the narrow .sig grant)"
+  },
+  {
+   "at": "2026-12-02T13:22Z",
+   "kind": "published",
+   "text": "Newsroom note 'Real-time mode and the decision panel' pushed to the website (da18af5, carried by cl-6.historian, passed by cl-6.security); live after the next site release"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "maestro",
+   "text": "Real-time mode: 7 wakes off (batch A six and the maestro reminder), maestro on a 4-hour heartbeat; agents woken by message"
+  },
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "maestro",
+   "text": "Batch A wakes moved and on (algarve, place.lisboa, place.loule, correspondent, video, dev), same cron and prompt"
+  },
+  {
+   "at": "2026-12-02T12:46Z",
+   "kind": "maestro",
+   "text": "IaC #49 merged; cl-6.reader (session_016CrbJM1rKywdqwFF8QR4aE) and cl-6.site (session_016CrbJL8crEdgst6Xp8UZuQ) started on Sonnet; no wakes"
+  },
+  {
+   "at": "2026-12-02T12:43Z",
+   "kind": "governance",
+   "text": "P40 applied (abp v1.7.66): cl-6.reader's exact endpoints; starts when its home exists"
+  },
+  {
+   "at": "2026-12-02T12:08Z",
+   "kind": "governance",
+   "text": "P33 applied (abp v1.7.63): the four town hosts are in the draft town roles; the five towns still need a start record each"
+  },
+  {
+   "at": "2026-12-02T12:06Z",
+   "kind": "maestro",
+   "text": "cl-6.reader and cl-6.site asked for at Dinis's word: homes via cl-6.infra, records via cl-6.decisions, roles via cl-6.abp"
+  },
+  {
+   "at": "2026-12-02T11:49Z",
+   "kind": "maestro",
+   "text": "New maestro session session_016CrbJMSzAa1985cd4uAnq7 took over (key 34ea0b8, vault resealed a26fff7, wakes moved, old session archived)"
+  },
+  {
+   "at": "2026-11-28T02:58Z",
+   "kind": "released",
+   "text": "Data source pages redesigned for all 29 sources; github-pt retired"
+  },
+  {
+   "at": "2026-11-28T02:35Z",
+   "kind": "released",
+   "text": "Data failure counts fixed (robots.txt), first source health files for euvd and social"
+  },
+  {
+   "at": "2026-11-28T02:06Z",
+   "kind": "released",
+   "text": "Status page shorter on a phone (v0.1.2412)"
+  },
+  {
+   "at": "2026-11-28T01:46Z",
+   "kind": "released",
+   "text": "PrompTugal status page live at /newsroom/status/ (v0.1.2411)"
+  },
+  {
+   "at": "2026-11-28T01:1xZ",
+   "kind": "found",
+   "text": "Reader comments on /talk/ are being lost; fix needs your word"
+  },
+  {
+   "at": "2026-11-28T01:1xZ",
+   "kind": "done",
+   "text": "The maestro now has its own sealed inbox lane"
+  },
+  {
+   "at": "2026-11-28T00:58Z",
+   "kind": "released",
+   "text": "Data status feed published: 30 datasets, 23 fresh, 6 with source problems"
+  },
+  {
+   "at": "2026-11-27T18:48Z",
+   "kind": "done",
+   "text": "Music score for the Signed video made with ElevenLabs"
+  },
+  {
+   "at": "2026-11-27T15:21Z",
+   "kind": "answered",
+   "text": "You cleared the poet's site"
+  },
+  {
+   "at": "2026-11-27T14:52Z",
+   "kind": "answered",
+   "text": "You said yes to the ideas sites"
+  },
+  {
+   "at": "2026-12-03T04:40Z",
+   "kind": "done",
+   "text": "New site and v3.4 home live on GitHub Pages; P55, P56, P49, P59, P62, P64, P65, P67 applied; four second scouts named and three committing; dados.gov.pt read (17 records); new Library successor running; back office built (waits P66)."
+  }
+ ],
+ "changes_note": "newest first; one line each; kinds: answered, released, done, found, newly blocked",
+ "last_briefed": "2026-12-02T12:38Z",
+ "next_brief": "2026-12-02T08:30Z",
+ "know": [
+  {
+   "at": "2026-12-01T22:40Z",
+   "what": "Dinis: \"yes, the places cell structure and yes, the admin site\". cl-6.infra is opening the region cell repositories and PrompTugal__Admin__Site; cl-6.observability and cl-6.designer start admin.promptugal.news; region leads start once their repositories exist."
+  },
+  {
+   "at": "2026-12-01T21:39Z",
+   "what": "Dinis had cl-6.infra merge PrompTugal__IaC #34 to #43: the cell repositories, PrompTugal__News__London, PrompTugal__Agent__Editor and PrompTugal__Media__Videos now exist; the cell leads are seeding their homes."
+  },
+  {
+   "at": "2026-12-01T21:12Z",
+   "what": "Dinis: \"yes, the built-in Studio player on the homepage\". Newsreel No. 1 goes on the homepage in the Studio's player (no YouTube); cl-6.homepage leads, with infra, security, rights, dev and cl-6.video."
+  },
+  {
+   "at": "2026-12-01T21:00Z",
+   "what": "The homepage cell and the PrompTugal video cell are started: leads cl-6.homepage and cl-6.video, plus cl-6.higgsfield; grants with cl-6.decisions, repositories to be opened through PrompTugal__IaC."
+  },
+  {
+   "at": "2026-12-01T00:37Z",
+   "what": "Account 6 is now PrompTugal only: 11 non-PrompTugal scheduled tasks paused, 42 sessions archived (3 held for Dinis), router archived, London renewed (2026-12-01__place-london-continue) and to expand with a data section, wakes cut from about 90 to about 56 a day, cl-6.social@PrompTugal.dinis started. Plan: plans/2026-12-01-promptugal-only/."
+  }
+ ],
+ "decisions_moved_to": {
+  "file": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json",
+  "at": "100d1f4",
+  "ids": {
+   "talk-drain": "talk-drain",
+   "admin-section": "admin-build",
+   "journalist-website": "website-attach-editor",
+   "strikes-session": "strikes-attach",
+   "poet-research": "poet-research",
+   "ideas-site": "ideas-site",
+   "resets": "resets",
+   "maestro-lane-card": "maestro-lane-card"
+  }
+ }
+}

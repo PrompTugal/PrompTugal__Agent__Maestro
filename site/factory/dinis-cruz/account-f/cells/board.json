@@ -1,0 +1,88 @@
+{
+ "kept_by": "cl-6.maestro@dinis",
+ "updated": "2026-11-28T02:59Z",
+ "note": "Work cells: one brief, one diff, applied by the owner of the target repository. See decisions/2026-11-27-work-cells.md.",
+ "cells": [
+  {
+   "id": "2026-11-27-briefing-page",
+   "brief": "cells/2026-11-27-briefing-page/brief.md",
+   "objective": "make the briefing page readable: questions with text and paste lines, urgent first",
+   "roles": {
+    "design_ux": "cl-6.design@dinis",
+    "dev": "cl-6.observability@dinis",
+    "review": "cl-6.maestro@dinis"
+   },
+   "target": "observability site, briefing page",
+   "state": "applied",
+   "opened": "2026-11-27T10:45Z",
+   "layout": "https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/factory/dinis-cruz/account-f/cells/2026-11-27-briefing-page-layout.md (42727bc)",
+   "applied": "observability site, three signed commits by cl-6.observability@dinis; checked live by cl-6.maestro 10:54Z: 390px, no sideways scroll, page about 3,800 px (was 10,044)",
+   "commits": [
+    "d1bed24 brief",
+    "3ab7729 design layout",
+    "1006f34 design review 8425fd3"
+   ]
+  },
+  {
+   "id": "2026-11-27-poet-research",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/account-f/sovereignwebsite/proposals/2026-11-27-poet-site/cell-research-brief.md (66c04fc)",
+   "objective": "full research on everything published by and about the poet, for his author site (Dinis, 15:23 UTC: \"can we use our new AgileCells on this site? starting with a full research on all that has been published and is available on google\")",
+   "roles": {
+    "research": "short-lived cell session with the Google Search API (to start)",
+    "check": "second cell session or cl-6.librarian@dinis",
+    "apply": "cl-6.a-oliveira-cruz@SovereignWebsite.dinis (when the repository exists)",
+    "review": "cl-6.conductor@SovereignWebsite.dinis"
+   },
+   "target": "Site__Author__A-Oliveira-Cruz research/ (held in the cell folder until the repository exists)",
+   "state": "briefed",
+   "opened": "2026-11-27T15:25Z",
+   "needs": [
+    "where the Google Search API access lives (environment or key)",
+    "Dinis's yes to start cell sessions, and cl-6.abp's cell role grant"
+   ]
+  },
+  {
+   "id": "2026-11-28-promptugal-status",
+   "brief": "cells/2026-11-28-promptugal-status/brief.md",
+   "objective": "PrompTugal admin status page: every agent, what it is doing, the state of the data, waits on Dinis",
+   "roles": {
+    "feeds": [
+     "cl-6.observability@dinis",
+     "cl-6.data@PrompTugal.dinis"
+    ],
+    "design": "cl-6.designer@PrompTugal.dinis",
+    "dev": "cl-6.dev@PrompTugal.dinis",
+    "apply": "session with the website (waits on Dinis)",
+    "review": [
+     "cl-6.maestro@dinis",
+     "cl-6.conductor@PrompTugal.dinis"
+    ]
+   },
+   "target": "promptugal.news/newsroom (dashboard or status page)",
+   "state": "applied",
+   "opened": "2026-11-28T00:57Z",
+   "applied": "https://promptugal.news/newsroom/status/ v0.1.2411 by cl-6.dev (gate and cl-6.security); checked by cl-6.maestro 01:4x UTC: 200, 390px no sideways scroll, page 35,251 px tall",
+   "follow_up": [
+    "designer layout: fold agents and data, page is very long",
+    "glob text \"content/about/**\" renders a stray \"**\"",
+    "Vicky's team needs a real feed",
+    "refresh is twice a day (snapshot at release and wake)"
+   ]
+  },
+  {
+   "id": "2026-11-28-data-source-pages",
+   "brief": "cells/2026-11-28-data-source-pages/brief.md",
+   "objective": "data.promptugal.news source pages that show the data, explain failures, provenance and run history",
+   "roles": {
+    "data": "cl-6.data@PrompTugal.dinis",
+    "design": "cl-6.designer@PrompTugal.dinis",
+    "dev": "cl-6.data@PrompTugal.dinis (cl-6.dev cannot commit in PrompTugal__News__Data)",
+    "review": "cl-6.maestro@dinis"
+   },
+   "target": "data.promptugal.news/<source>/",
+   "state": "applied",
+   "opened": "2026-11-28T02:28Z",
+   "applied": "data.promptugal.news v0.1.168 (873aac1), all 29 source pages; checked by cl-6.maestro 03:0x UTC at 375: 200, no sideways scroll; euvd 13,478 px, social 15,565 px (fold asked)"
+  }
+ ]
+}

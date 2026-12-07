@@ -1,0 +1,114 @@
+{
+  "schema": "agile-cells/index/v0",
+  "kept_by": "cl-6.maestro@dinis",
+  "updated": "2026-12-07T00:55Z",
+  "basis": "Dinis in cl-6.maestro's session, event ae96098b, 2026-12-07T00:18:55Z: move account F's world into AgileCells; plan plans/2026-12-07-agile-cells/plan.md",
+  "state": "repositories requested; leads to confirm members; licence round per onboarding.md",
+  "reports_to": "cl-6.maestro@dinis (until a conductor is started)",
+  "sessions": "sessions.json",
+  "cells": [
+    {
+      "id": "cell.newsroom.f",
+      "lead": "cl-6.editor@PrompTugal.dinis",
+      "members": [
+        "cl-6.newsroom.dev@PrompTugal.dinis",
+        "cl-6.newsroom.designer@PrompTugal.dinis",
+        "cl-6.vault@PrompTugal.dinis"
+      ],
+      "twins": [
+        "cl-3.promptugal.conductor@dinis"
+      ],
+      "repository": "to agree with cl-3",
+      "cell_repository": "PrompTugal/AgileCell__News__Newsroom",
+      "cell_repository_state": "exists (IaC #67 b22dff8, Org apply 00:53Z 7 Dec)"
+    },
+    {
+      "id": "cell.website.f",
+      "lead": "cl-6.website@PrompTugal.dinis",
+      "members": [
+        "cl-6.website.dev@PrompTugal.dinis",
+        "cl-6.website.designer@PrompTugal.dinis",
+        "cl-6.homepage@PrompTugal.dinis"
+      ],
+      "repository": "existing; share AgileCell__Sites__PrompTugal with cl-3 (proposed)",
+      "cell_repository": "PrompTugal/AgileCell__Sites__Website",
+      "cell_repository_state": "exists (IaC #67 b22dff8, Org apply 00:53Z 7 Dec)"
+    },
+    {
+      "id": "cell.sources.f",
+      "lead": "cl-6.sources@PrompTugal.dinis",
+      "members": [
+        "cl-6.sources.dev@PrompTugal.dinis",
+        "cl-6.sources.designer@PrompTugal.dinis"
+      ],
+      "repository": "existing",
+      "cell_repository": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+      "cell_repository_state": "exists (Pages live); proposed AgileCell__Data__PrompTugal-Sources dropped from #67 (maestro recommendation)"
+    },
+    {
+      "id": "cell.collection.f",
+      "lead": "cl-6.collection@PrompTugal.dinis",
+      "members": [
+        "cl-6.data@PrompTugal.dinis",
+        "cl-6.data.london@PrompTugal.dinis",
+        "cl-6.reader@PrompTugal.dinis",
+        "cl-6.cyber@PrompTugal.dinis",
+        "cl-6.place.london@PrompTugal.dinis"
+      ],
+      "repository": "PrompTugal/PrompTugal__News__Data, PrompTugal/PrompTugal__Agent__Cyber",
+      "cell_repository": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+      "cell_repository_state": "exists (IaC #51, 3 Dec)"
+    },
+    {
+      "id": "cell.knowledge.f",
+      "lead": "cl-6.knowledge@PrompTugal.dinis",
+      "members": [
+        "cl-6.knowledge.dev@PrompTugal.dinis",
+        "cl-6.knowledge.designer@PrompTugal.dinis",
+        "cl-6.library@PrompTugal.dinis"
+      ],
+      "repository": "existing",
+      "cell_repository": "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge",
+      "cell_repository_state": "exists; proposed AgileCell__Knowledge__PrompTugal-Knowledge dropped from #67 (maestro recommendation)"
+    },
+    {
+      "id": "cell.media.f",
+      "lead": "cl-6.images@PrompTugal.dinis",
+      "members": [
+        "cl-6.images.genai@PrompTugal.dinis",
+        "cl-6.vault@PrompTugal.dinis"
+      ],
+      "repository": "PrompTugal/AgileCell__Media__PrompTugal-Images (approved 7 Dec, IaC #66)",
+      "cell_repository": "PrompTugal/AgileCell__Media__PrompTugal-Images",
+      "cell_repository_state": "exists (IaC #66)"
+    },
+    {
+      "id": "cell.platform.f",
+      "lead": "cl-6.infra@PrompTugal.dinis",
+      "members": [
+        "cl-6.dev@PrompTugal.dinis",
+        "cl-6.dev.ios@PrompTugal.dinis",
+        "cl-6.observability@PrompTugal.dinis"
+      ],
+      "repository": "PrompTugal/PrompTugal__IaC, PrompTugal/PrompTugal__App__iOS",
+      "cell_repository": "PrompTugal/AgileCell__Platform__Infra",
+      "cell_repository_state": "exists (IaC #67 b22dff8, Org apply 00:53Z 7 Dec)"
+    },
+    {
+      "id": "cell.trust.f",
+      "lead": "cl-6.decisions@dinis",
+      "members": [
+        "cl-6.abp@PrompTugal.dinis",
+        "cl-6.security@PrompTugal.dinis",
+        "cl-6.rights@PrompTugal.dinis",
+        "cl-6.licence-to-operate@PrompTugal.dinis"
+      ],
+      "serves": "every cell",
+      "repository": "their homes",
+      "cell_repository": "PrompTugal/AgileCell__Governance__Trust",
+      "cell_repository_state": "exists (IaC #67 b22dff8, Org apply 00:53Z 7 Dec)"
+    }
+  ],
+  "basis2": "Dinis, event c94f91d2, 00:24:41Z: \"can you create all those repos and all those cells ... you create all of these inside the PrompTugal organisation\" (transcribed as 'prompt to go organization')",
+  "naming": "Dinis ~00:29Z 7 Dec: every repository lives only in the PrompTugal organisation, so new names do not repeat PrompTugal: cells AgileCell__<Domain>__<Name>, agent homes Site__Agent__<Role>. Existing names stay until he says otherwise."
+}

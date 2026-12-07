@@ -1,0 +1,497 @@
+{
+ "schema": "snapshot-manifest/0.1",
+ "made_by": "cl-6.maestro@dinis",
+ "source_repository": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
+ "source_commit": "f646357",
+ "note": "snapshot, no history; plus one local change (cells/index.json: #67 repositories exist); vicky.md left out (another team's tracker naming a person)",
+ "files": [
+  {
+   "path": "CLAUDE.md",
+   "sha256": "c99683cd0704aacf22b6584271364b565a79aa8d27c70aa890c08ec267c61b83"
+  },
+  {
+   "path": "README.md",
+   "sha256": "891f36200da77d252df2f1deb7d1d98dc4e5d3181cf52339a1e6d36b2b547bc8"
+  },
+  {
+   "path": "START.md",
+   "sha256": "a0227d17a3fd06fe15a44f25d2fef33be69bde86c62c5485939f705a9ab83fb2"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/admin-feed.json",
+   "sha256": "769088b464a0736e911378af06412dce738627aeea920c2eef0a846e63a5c972"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/agent.json",
+   "sha256": "6c823f19cd5b31156c250645b7dd189a3aec13c64901befd26183a55337df037"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/articles/2026-12-02-real-time-mode-and-the-decision-panel.md",
+   "sha256": "6cb199595046b4720cca1a6d6329468508277571b26996ff4d4a6323711915fb"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/briefing.json",
+   "sha256": "717edca86721d8f86694dc126d6b0bb00e6c1e6d1ae88aab4b6ace156398be38"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/cells/2026-11-27-briefing-page/brief.md",
+   "sha256": "b27a0a6a5a7b1ae920231d15dab7e2e6a0da4dc53a5a9dc42d61781eeecb40c2"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/cells/2026-11-28-data-source-pages/brief.md",
+   "sha256": "a9b5d7dfe847751790c3b8130f0ab7cd628790ee4b0125ebf23a9b570c3fb8d3"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/cells/2026-11-28-promptugal-status/brief.md",
+   "sha256": "574c80657fca9a3097fd017d50dad284f5f43a9a6393505119841389ed0cbd37"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/cells/board.json",
+   "sha256": "2612c1e3bee3b261c916bc2bdd807e4e7e3f0c5e3ca800398216b694a84cd958"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/cells/index.json",
+   "sha256": "771fdc0da871cb781ccd77a845b019d66d97d6e67143e53c8dbc92f573fc364f"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/cost-events.json",
+   "sha256": "0799aa0dec0d1cc793b2141edb4c405f4c1c37da6df0571c64d1ae36cc0c9e51"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-25-dev-default-branch.md",
+   "sha256": "70fa7b5577e7bd6918e552471fc21a40592a0729d98b1932cab74c4ce262c704"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-25-the-router.md",
+   "sha256": "f9cea93d6c727ccea2df510a17680c434e04c54aaf52fe51a2374b7fd7616177"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-conductor-reset-record.md",
+   "sha256": "3b3850e471985a798d58441e499c813a0b6517b9aabd11650c5c578d3c03d44f"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-conductors-sgit-and-cbr.md",
+   "sha256": "f1b0825e247c6262bfa6a27934977c1ff62426af5facc52abc3dfd7c37219be2"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-create-missing-agents.md",
+   "sha256": "cda8f45a4bc178fe9e04f3b932c2f95cb9c498fb3419f4ecb2cdc5eac84f6b4b"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-network-capture.md",
+   "sha256": "e43dac0d673e22dccd3309adaea9c71b103198efbc4f98b837e323d180a6bd9f"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-promptugal-up-to-date.md",
+   "sha256": "4d4645ae2c2d661351d578a6e28360fe860911eaefbe8f767fd5564363a46868"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-26-unblock-vickys-team.md",
+   "sha256": "00d915f99bc47f329d5996837376a7c69ca82570e68d1950c4dc23d88ebf436c"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-27-sgsend-vault-api.md",
+   "sha256": "31b78b7b42990dcc3870b202447bc51b095d25c4326a52f2115beb65b05e0545"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/decisions/2026-11-27-work-cells.md",
+   "sha256": "1a70ae8cdd0737ee4c5829590c5147f946fce0d2224c43b1ba9fcd9884f21d77"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/guidance/session-reset-and-start.md",
+   "sha256": "be5bbf76f13f1deda19cc8320eee2545754b0e383d65dd0dfb7d5322913a5739"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/iac-requests/2026-12-03__maestro-claude-6-pages.md",
+   "sha256": "29145477e2ec8d416cca9f91527fbbcd49ba9e4729654aa12cbabe816e549309"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/iac-requests/README.md",
+   "sha256": "1523d65cf878d354524d651ed1c80b872bd620444bd7bc4b63d26e2b83d82851"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/ideas/index.json",
+   "sha256": "2506aba56c7451fa4c41fc8e1d5a86b1ac5cb7ead168eafe49c238d5da348f9b"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-11-27__from-c-maestro__start-a-librarian.md",
+   "sha256": "54d85fe3231cf2c16b9f3e712d44ad6f2e980ec4adb10f2ef842a4502b6e7473"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-01__from-b-maestro__bulletins-first-script.md",
+   "sha256": "b6e567b822b33a886ca394a3f242932a6fff9957224f47e6fd3146f20f7931c1"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-01__from-b-maestro__news-bulletins.md",
+   "sha256": "cacf3b0b078bfe68be6d0fa1814535446f4278e5a059c4755b6e064a69a1c0fd"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-02__from-b-maestro__ask-page-fix.md",
+   "sha256": "834008401dd01010f0c6dd6ce6da892efe7af0747c0fac7b59fc5303444ba86a"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-02__from-b-maestro__bulletins-script-chase.md",
+   "sha256": "a58f7098a7e22cb023ef3a30b25363c5e3eedf55073557edf2508ad9249d2353"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-02__from-b-maestro__showreel-pinned-paths.md",
+   "sha256": "d9f1fb9adcb9536ce91e75af6456abc056b422dd2214e0784980384f6b3fa033"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-03__from-b-maestro__for-cl-6-dev-ios-credit-code-map.md",
+   "sha256": "114dcaf6240d5372977c55770ed8bba43129d691bdaa195067557aafc5871408"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-03__from-b-maestro__ios-debrief.md",
+   "sha256": "74a08bf77a3344e9360e710f53ad1680b56f8d3daacde4851a4f56efa44760df"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-03__from-b-maestro__ios-developer-and-web-archive.md",
+   "sha256": "68fe684035f85e94c119180d167910ca2d9e92cf842ca6e00c18033fca8d703f"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-03__from-b-maestro__pages-live.md",
+   "sha256": "de426847eca4aa2fc99071484103cfea1f52659da667631c43c6e9866d554098"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-03__from-b-maestro__pages-request-and-blackhat.md",
+   "sha256": "edbcb01c8dc3c05326d680792c2cbc8e986707e3a287f77ca0b98236529c34bf"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-04__from-b-maestro__estate-observability.md",
+   "sha256": "9976515b14118a54e31205069e2503b0bd03839498fb98b9f7b47d16d655cafc"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inbox/2026-12-04__from-b-maestro__promptugal-stories-404.md",
+   "sha256": "268a10e83f23fa9307079e786f7329ca685bbba49cd794dfeb8cb799b7662e61"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/inventory-2026-12-07.json",
+   "sha256": "111517e63c748811916e276da69a92daf2d6016c86fa0b828eed7706d78406b2"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/keys-roster-2026-12-05.json",
+   "sha256": "0665c27691cd92a53be68b3ba96f2c80202b936f413def02fab0f8c3b32154b3"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/keys-shape-check-2026-12-06.json",
+   "sha256": "8f745753752008c9eadd20adc43f00d8626bc0302ebcfb93ff848a472d7d510f"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/learnings.md",
+   "sha256": "397af76e941d93950daca133914ec664904806d26b1ca789983328417df698d7"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/map-2026-12-07.md",
+   "sha256": "2a62093ff957ad44a886d0751608dcb85071c3ae7e6a39d310f97adb34408b76"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/messages.md",
+   "sha256": "9498978f3e337472d25e0f180bb81ee0cffcc8779531eb05589bab40bd96b6a3"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/modes.md",
+   "sha256": "023f5c9e417703d4e3519f32048fbf0015479a3d7faaba680aa678ad5e23dd60"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/notes/2026-11-26-decisions-on-account-6.md",
+   "sha256": "4cc7fb60b7207bc8b348a35d876b5fe2b7a1ba379091b9be5b365364c46a46fc"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/notes/2026-12-02-vertex-ai-search-shared-access.md",
+   "sha256": "c23c8f10077d8ff27b9fa9a4dd5f019de3f235348b2ba0cedee98e8e26b1411f"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/notes/2026-12-02-video-techniques.md",
+   "sha256": "c4d0e3829d4bd46b5bedbc4b85f11e820cae249fe865766930a805a38eeffa16"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/now.md",
+   "sha256": "91b22634d5e04d281f8c5a5e6bc3ff5cf2e46375a4ff3f22a8d2fdb217467efd"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/onboarding.md",
+   "sha256": "72eb6b9c8da1beb6d94d6ec3ee23f62f02521f1b62571f68c5e2c5874c8f6698"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-11-28__to-all-maestros__google-search-api.md",
+   "sha256": "f32e73c13ab34366723d080e4f192fd58582df311093bb0bb311fa68dbe90f7c"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-11-28__to-c-maestro__feedback-lane.md",
+   "sha256": "910ae549fd5c3eebd37f4414c7d567c84ebe449320f2a55ca0f89e785cf6b00e"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-11-29__to-c-maestro__newsreel-agents.md",
+   "sha256": "2ae0202326d5db5882bf6b9471c49efad1092213a27f9691374631cdf8fc7b9f"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-01__to-all-maestros__cell-template-security.md",
+   "sha256": "411a079017822903ebc793ec9a5d923c4443d2fe3483b292aae630f952751ea0"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-01__to-all-maestros__shared-signing-key.md",
+   "sha256": "01152b7eaea1e7fb91bd2217d0cb4383fc7c9a2641676b7afe30e480e68cd2fb"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-01__to-c-maestro__cell-reel-tree-scene.md",
+   "sha256": "0047ce312221717cf4bdfe7ccc48d563089cb971ee6b62a4aaa733f4a1a2200c"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-01__to-c-maestro__newsreel-no1-credits.md",
+   "sha256": "42150ba766e12855a2a2f7c93b75bee325718989bbae119016b1f2a8b1fcdbf5"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-01__to-c-maestro__plate-t1-2-reference.md",
+   "sha256": "e60895ec50af3a2c596eff3001c4fbd90e25c07d8d48f0a1e7d9c2614d672f49"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-01__to-d-maestro__data-d-unpublished-key.md",
+   "sha256": "15bd65aeab20a6bf8cbad646baa5d71d186a5094046d1ea916e234dbbe787fcd"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-02__to-b-maestro__showreel-weather-snapshot.md",
+   "sha256": "b9768fe640558a2d9c857dfaeb283b3c40b04ef048bebfb976794ef2e806e1c1"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-03__to-all-maestros__claude-6-pages-site.md",
+   "sha256": "3744251322f178d0b3cc43a3a251211075ebc90fb8fe503cdcdf168d95743ecd"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-03__to-b-maestro__blackhat-map-for-london.md",
+   "sha256": "9fb91b339200f72d92b81d31b28072fde2d895d8d90222a97a002a4c99d9a94c"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-03__to-b-maestro__ios-developer-started.md",
+   "sha256": "21971f2f2e5bd7a8020239566dc72def72b09ecd2d2021eb9c384d3efd19e070"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-04__to-all-maestros__debrief-decks-and-escalation.md",
+   "sha256": "29c4981a5e821f9c6ac415770614017d88ebe80fde83d4dbe4069362a0976217"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-04__to-b-maestro__signing-and-404s.md",
+   "sha256": "7e67afbbf4dacff98f8e3471868a082125072b3719162679bd9e52032edb55e5"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/outbox/2026-12-07__to-all-maestros__promptugal-organisation-homes.md",
+   "sha256": "bcba52e2f09d7db997c6410e620c7dd245a3e0cec0cf1a7f6c55e8bdd390ffe3"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/pending-wakes.md",
+   "sha256": "f88d22e4084c3b226cf212fe4c31662dffcf1edad989bef26af8caea5da8955a"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-11-26-vickys-team-upgrade.md",
+   "sha256": "4ffd5a96797585e24eabd375d873bfbe666e8530f6620c487869fd940e146cc1"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-11-27-commerce/report.md",
+   "sha256": "c22004fc45a94de80709e022fc1c0a86c7bfbba774aaa1a704ff46f260f7636c"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-11-27-events/calendar-on-sgit.md",
+   "sha256": "667ead5385eb2efda9fc13ef51e9c2918c7fa2c4bca60f231c6cc1ae39090295"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-11-27-events/events-mvp.md",
+   "sha256": "fa43f2f5b62d661cf2bc83299f5c5f41e0f354b39f637d6b3bcfba6ded1ef4d6"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-11-27-meetscribe-store.md",
+   "sha256": "d2f5a2120bf688a12215cb81fbc46cc7e6d5b55f6fd760ff667dd7b4fa9653ed"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-01-promptugal-only/capture.md",
+   "sha256": "f59a878d6f9d0fb77d1544a2622dbd61912da6fb30335c15474779c9703dcaee"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-01-promptugal-only/cells-and-videos-research.md",
+   "sha256": "d72252c444731719958e3d348567f75c15b411e44f5b3a5da4cef93635068eff"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-01-promptugal-only/cells-proposal.md",
+   "sha256": "42f547d6b19c14ecc2d966cdc8e128103d30cea8ac56b41e57260c4cb95bcfb4"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-01-promptugal-only/inventory.md",
+   "sha256": "b7e0b8fe23b22e693f4d97e8fbb172ab8bd4e352cd8f6b0af0a92978da2d45d4"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-01-promptugal-only/places-cells-and-admin.md",
+   "sha256": "e6a991471659f7e2c83993941d9468faa4396645fc4a08fa6544d8f55328a3ff"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-01-promptugal-only/plan.md",
+   "sha256": "c60c373835cb1ba6e81b13c70d7b962c8df68a7a0b24e4b5313dee07cde59b30"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-01-promptugal-only/social-debrief.md",
+   "sha256": "36f9eba4f5aa319f43bbc77089b04b95af77a4b5b4e78d96f67bcd1f11e818ab"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-02-sourced-local-news/brief.md",
+   "sha256": "36a8f72abd6db39d5affd2b477627f22a5836efe2b6677a03811858da731caa4"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-02-sourced-local-news/paused-wakes.md",
+   "sha256": "5a6d052a6aceda32f3dd96388db00f37fdd6a85597a527993e962091d865d0d3"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-02-sourced-local-news/refresh.md",
+   "sha256": "1f84e803a7f443f9bc1cca8d7eb7b785516d4da52ddc218fb402d6dd66e59672"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-03-blackhat-eu/task.md",
+   "sha256": "42c13ea75e69d993df7dc7eb29f32bbed92b18c05e996ca860071ec3c551c819"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-03-cyber-angle/task.md",
+   "sha256": "71db2e40c7dd45c10f939185b090f21e9fde42a68b19be36e20dfaffd2fe315d"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-04-source-of-data/README.md",
+   "sha256": "8c642777fed78d576cee267f03d30af9288dc870bbf9b8e2fbd2f77232158237"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/plans/2026-12-07-agile-cells/plan.md",
+   "sha256": "533cafc0a2be5576f0f7d5a3f8cde7bb1231ea19cfc940174d445e7c8cf4d1cc"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/restart.md",
+   "sha256": "7e4b9b903273c8f0e3da04a75b8a51bddc6bc3ff7effc902a89a588326264e33"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/reviews/2026-12-07-chatgpt-review-brief.md",
+   "sha256": "61813aa446e9c2bc3b59cfe1f763614ef3c883c2201a4d06f6e9c893fb5b5f97"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/role.md",
+   "sha256": "2f8be20d636be351d0d6169a5150474efd7e914238dfc0a588841cec82147116"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions.json",
+   "sha256": "a03069dd79ba64672233f78a3cd77e8698c51c736d1983a48f79582a53e00fcf"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-11-26-first/handover.md",
+   "sha256": "c784fb19f6a5b5afba63e7fcaf76b929d4e33c1bacdf46271ea71f1b46735b22"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-11-26-second/handover.md",
+   "sha256": "6ef3ceeec51ed3faa5f477c738efafabaf506c56ac156a5ab2869fb111fd5a80"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-11-27-third/handover.md",
+   "sha256": "75b8cebd2fe3dbe5947fcd5875abe629e01d99bc878623522946cb90797cebeb"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-01-fourth/handover.md",
+   "sha256": "dbfe2b31c7c26ce47eddcda83f9d6614b41463c29225ffd54ef4266f3997b8d5"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-01-rotation.md",
+   "sha256": "9318ed240a9601451d274f9cf38b4953567abbb1b4fba65d245f196ec215816e"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-02-fifth/handover.md",
+   "sha256": "8b3d732f4bd4ba26b516733185684118bacea31a99e03f3cceb561f92a6e4135"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-02-seventh/handover.md",
+   "sha256": "892b51a9422f45d6685491b999feeca7ddd56cf9c5b9dfbe327b62f4750057b3"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-02-sixth/handover.md",
+   "sha256": "f97044c7ad28ceec39e7b5006e5abf01aaed0d18015f0c02971103bfd8369357"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-03-eighth/handover.md",
+   "sha256": "7ee125e3d19fa7268f792956faf783454586af4ae79a2d235f723c21639574ea"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-03-ninth/handover.md",
+   "sha256": "e41805a1278f80b6d28bda83b820cfd15fa6cd8f30b4c8d37990ed558319e8f5"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-03-rotation.md",
+   "sha256": "bdad98aaf6aa9c8eacdd24d9ab4597644e673263fef6628de660e99a4b68118e"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-03-tenth/handover.md",
+   "sha256": "a2273a1e0156097db7810959a60af242dc8251e1adfbadc3ccb8b41f0b23c5ef"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-04-eleventh/handover.md",
+   "sha256": "2c892e8102a37ab441f9df9ae58cf606ea6730793d8b84e1f8012d5a6203ccab"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/sessions/2026-12-05-twelfth/handover.md",
+   "sha256": "20550cfba3777427db477c0d830bdde855200f11851ae4ba1cb66f586f5a2855"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/start-prompts/2026-12-07-cl-6.licence-to-operate-gen1.md",
+   "sha256": "ed35928405e990740bd607a473f402801194eb182574e0460b05a017c636bdbc"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/start-prompts/cl-6.conductor-sgit-cbr.md",
+   "sha256": "398d60f0848e99a90399eed76b556fd13396d9f63deed785be4bf86785c10150"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/start-prompts/cl-6.helm.md",
+   "sha256": "fadaaef111fcdcccd0677e0361c1102a648865bf1577da2d16b06f2e25c5491b"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/start-prompts/cl-6.panel.md",
+   "sha256": "f0d45f2c05da2d941912a34b302204b68fb3d086ba1b2183a52b8029f2e73045"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/start-prompts/cl-6.site-pending.md",
+   "sha256": "d6b3556f73e23c5b51d42d0d203e928a01499d6ab464195bc0bdeecc029e9fd6"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/start-prompts/vicky-conductor.md",
+   "sha256": "78eef105fe579525c86971542597ad66a18aec27c5ec2bb21ccc9cfc2b39c0af"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/tools/admin_feed_check.py",
+   "sha256": "c74a4ce73e5617b741dc3a3179e67a1b7d92e74ae7a89b0d1fac44be90a3ac86"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/tools/vicky.py",
+   "sha256": "d6f5b52a3c34b501f52eaa50c58191530064e774009352f5f8d8bb3eb36ce1fc"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/tools/waves.py",
+   "sha256": "c828f9548395c88a88f8be063241e5d2fa0ba0b8610a45ed754058a843ba0caa"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/vaults/2026-12-01__newsroom-wires.sealed",
+   "sha256": "c556f81764ec4e552b17230ed4d1026088e36d9bd74db0ba99392809fed91678"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/vaults/README.md",
+   "sha256": "8594895ca63cbdcca56fcd6c55dda6eee46b8c319b18c28d028890d8bfc3c8ae"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/waves.json",
+   "sha256": "d0de3cd2b6753972fd758d9cf142400ffaaff7fdfc5fbf81c2d4bc7747922baa"
+  },
+  {
+   "path": "site/keys/cl-6.maestro.json",
+   "sha256": "6d79c888a7874cf5fe02507601de6c53ed2dd57a8250a97f0be28714b18bfacb"
+  },
+  {
+   "path": "tools/check.sh",
+   "sha256": "9c318fb3e72aef1d0677bc251f0a28d14febef445ab3878114bda85f88f3e04b"
+  },
+  {
+   "path": "tools/setup-signing.sh",
+   "sha256": "c314a3ac676ee1b67dcb004e03ebfa29581163f830a0024a4140a63074e21808"
+  },
+  {
+   "path": "tools/ssh-sign.mjs",
+   "sha256": "a1d2814251ef062015153beeca202320cc26b40b67108b85c27229b0f1e32e08"
+  }
+ ]
+}

@@ -1,0 +1,1085 @@
+{
+ "generated_at": "2026-12-05T16:24Z",
+ "by": "cl-6.maestro@dinis (subagent)",
+ "method": "current agents from sessions.json (newest entry per name, archived/superseded/replaced/recycled dropped; homes from waves.json, home fields and repo names in sessions.json, else probed); key read from raw.githubusercontent.com dev branch; sha256 of raw bytes, checked against the git blob; commit from git log on a blobless clone of dev",
+ "agents": [
+  {
+   "agent": "cl-6.images.genai@PrompTugal.dinis",
+   "home_repo": null,
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.images.genai.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; no home recorded in sessions.json; probed PrompTugal/AgileCell__Media__PrompTugal-Images (not readable: private or not yet created) and PrompTugal/AgileCell__Sites__PrompTugal-Homepage (no such key on dev)"
+  },
+  {
+   "agent": "cl-6.images@PrompTugal.dinis",
+   "home_repo": null,
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.images.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; home pending per sessions.json (IaC #66, AgileCell__Media__PrompTugal-Images, not readable: private or not yet created); no key at PrompTugal/AgileCell__Sites__PrompTugal-Homepage dev either"
+  },
+  {
+   "agent": "cl-6.decisions@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Decisions",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.decisions.json",
+   "commit": "94f152975d9744011501751f3174b92d54506046",
+   "sha256": "6fd0889ecd3e3b4d1b80c875e1b73c221a2a2722b45d9e3fed1cb0637d7776ea",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.maestro@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.maestro.json",
+   "commit": "af243f0acf2212f68163105db8f8e9bf7611b11d",
+   "sha256": "6d79c888a7874cf5fe02507601de6c53ed2dd57a8250a97f0be28714b18bfacb",
+   "note": "agent field in key matches; this repository"
+  },
+  {
+   "agent": "cl-6.dev.ios@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__App__iOS",
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.dev.ios.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; repo readable, dev branch exists but has no site/keys/ directory"
+  },
+  {
+   "agent": "cl-6.website@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Website",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.website.json",
+   "commit": "c7692e8a81b175931ff7a7ab988df8d5701611d1",
+   "sha256": "546a3199eeff6a1a77b96bfc3226ecb46d0b70aa3d82b5dc718035ad2c3128fd",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.cyber@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Cyber",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.cyber.json",
+   "commit": "55c4c1d8b2994aa407bf11a2576adda564a19012",
+   "sha256": "721d364315e6ee7350761774e2925c3be09cf14088a8a138f420045c289a7b38",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.editor@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Editor",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.editor.json",
+   "commit": "979f3e3203e2dd646974c5b6a54d57de2e47a8f9",
+   "sha256": "e71bb8a2866b62a9c7df3327f04e278e9e33ddb721e27b58a234436f75eacb49",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.security@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Security",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.security.json",
+   "commit": "cecbcbbd231864d5b84d704ef56caad2f22db722",
+   "sha256": "0f6bde08b90841fc85428ab5527f5586c9f530bd368a0929d53ebf4f16c7f578",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.sources@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.sources.json",
+   "commit": "29232f1442f8bb87e0e89b138975b473fb6c3970",
+   "sha256": "3b8121efeb2ca6333b27838ae63a850157bc12ee26cfc0c4d6f0e88313178c47",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.collection@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.collection.json",
+   "commit": "fc392b58f01eec23505cfb120ac40b364db2083f",
+   "sha256": "d6f12e0f1521d8b3d64051eb3dd577bde1a85b04ecc9fbdb018af56701f1ac7f",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.reader@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.reader.json",
+   "commit": "b417974710a395e7e736d470d89b21de32e020c5",
+   "sha256": "a59a6c4a26ff00af11ae3161c251d2d859b08f86da02900461900f4ae6644ca4",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.infra@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Infrastructure",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.infra.json",
+   "commit": "afb686bb611c00875394c1ec659cff66d0a1341a",
+   "sha256": "3d62c6d1ba1322cd867be3f13a353eb6a329972a0c990c6b9025c7d0b429db06",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.vault@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.vault.json",
+   "commit": "146ed4527dea1f30a59e6e05c89bc2090678d706",
+   "sha256": "b64fdbd0b5431d3b1e8bd673e7c7b64d3b0928306c0b1716cfc7476a2a870bdf",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.homepage@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.homepage.json",
+   "commit": "09986260ecfb8e25a26c9d5777836b4176818056",
+   "sha256": "e714644f78d6c20b380bbaf256db722c068a3743995753ede260170d890a51be",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.abp@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__ABP",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.abp.json",
+   "commit": "57b0663830ec10a39726572b9f886e0b0a0c24ac",
+   "sha256": "1889513dfa39b3eaaeda73a2ef1e4e198a1983edcb5ded5b82de8c4fff4de1d1",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.rights@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.rights.json",
+   "commit": "1ab77c8aa30353184b6b97aeaa1964075f5c5d57",
+   "sha256": "0bf56d53bfff37beb6ded4888493a0cd2808d8fb30daa0fe7ffe6fcdbcafea6f",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.site@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Site",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.site.json",
+   "commit": "37ad914e5e5bcf754e0e4e4e311f8b95a93de700",
+   "sha256": "7cdbc86bfd33def7eaa3e7c65b180c8e9be3ebb6494462046b6b1521cdc2e0dd",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.dev@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Dev",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.dev.json",
+   "commit": "d7b82a1196ba72b1b9702218ed04ea00e2bbf27e",
+   "sha256": "42cfeaafa8ded2aa835e38a8114a23bbab08bffd3e6f307a044284cf942bfb05",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.video@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Video__PrompTugal-News",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.video.json",
+   "commit": "9e301b8b7b8dc0efe0ac37ae551a3f6033e89af9",
+   "sha256": "c7faa8bda52f057b2a339b8b057a4af38f3303ca476dbd325f64a7178dd31dcf",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.designer@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Designer",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.designer.json",
+   "commit": "cfd934b36be002640e50dbba6c3d95f2f0952020",
+   "sha256": "c8c1c4e4fc2db9f6cb6e421659dd07e0518f2ae7b8f567973ed5ef0a15619e30",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.place.faro@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Place__Faro",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.place.faro.json",
+   "commit": "033471062bd8b9340d0b8489d355793adafbaf4d",
+   "sha256": "0cb8d7b859ca1ff086a6249628d96392d575b939290b802d94f6eca60cbc949a",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.journalist@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Journalist",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.journalist.json",
+   "commit": "bada142ced266c6aacc245fe94f1c381ae521252",
+   "sha256": "ef44be799101b44e68956bfe643d0e1394432b15b85042193b99f931610a2668",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.place.loule@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Place__Loule",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.place.loule.json",
+   "commit": "39f91916cb4e5ece353afdc28775c1d0b2619736",
+   "sha256": "748aca4551b7cd30f9e7637d0e85d5ba1f98ea4873b2a37a6c744e041cc33e29",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.curator@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Curator",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.curator.json",
+   "commit": "264e6c19782985c04e457b66d4599403154740cb",
+   "sha256": "c0b5a40c8e535eb89247d1096af4c3916d0e835449cb005ff58804aeaea6ebc3",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.place.lisboa@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Place__Lisboa",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.place.lisboa.json",
+   "commit": "c002723280ea491687059161298d5c1a88a4c290",
+   "sha256": "3718ed54785256b7ad776227475552896972c11219d76d508f84017593b195fb",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.lvt@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.lvt.json",
+   "commit": "e5252d5b6e2dc35af447362623eec2f6e1b5723b",
+   "sha256": "232ee445fca15ed924eac2a0e29b53b7840e02b97f6028f3cc303bb07c711f71",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.algarve@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Places__Algarve",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.algarve.json",
+   "commit": "418adbae25205974a56adf1bb7fae0e02db5c020",
+   "sha256": "6745cd160f5cbd1d19d0c97abbe001752e7985e0b2ab5bce7725c58ac78287ba",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.correspondent@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Correspondent",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.correspondent.json",
+   "commit": "ce75ab6ef713ec94a636903c3a60f28640ffc103",
+   "sha256": "01505ff742b6db2f53ff99c0d2a908d29fa822331a5f0b6ebd91333891ac517e",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.website@sgit.dinis",
+   "home_repo": null,
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.website.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; no home recorded; sessions.json names SGit-AI/SGit-AI__Website as the site it keeps; that repo is readable but has no site/keys/ on dev"
+  },
+  {
+   "agent": "cl-6.conductor@SGSend.dinis",
+   "home_repo": null,
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.conductor.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; no home recorded; SovereignWebsite/Site__Agent__Conductor dev holds cl-6.conductor.json but it names cl-6.conductor@sgit.dinis, and there is no cl-6.conductor@SGSend.dinis.json; the-cyber-boardroom/SGraph-AI__App__Send dev has no site/keys/"
+  },
+  {
+   "agent": "cl-6.conductor@SovereignWebsite.dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.conductor@SovereignWebsite.dinis.json",
+   "commit": "5996fb86f09b50f7c9bb36b4151b25a3cb0ebc96",
+   "sha256": "d9129611601a3975084bb65b0fc8d46b5b239d9848069b5c2c0d70b37a0db810",
+   "note": "short-name file site/keys/cl-6.conductor.json names cl-6.conductor@sgit.dinis, so the full-name file is used; its agent field matches"
+  },
+  {
+   "agent": "cl-6.accountant@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Accountant",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.accountant.json",
+   "commit": "4ab30b6aa5325d285ef9615182885a5542924147",
+   "sha256": "a8fd5ef314844e7c5e0ce48cd77d86c48a2553384735ccdb8c00a9ced791ab80",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.devops@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__DevOps",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.devops.json",
+   "commit": "43520359dadd27560fec87c3393150f16edba6e7",
+   "sha256": "3777bd986a77f82de61f1a7792f4782f3219d460830c0024485920cd8505f6a1",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.onboarding@SovereignWebsite.dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Onboarding",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.onboarding.json",
+   "commit": "41fe3b258157e2a4fc060201285ed50e1ab98458",
+   "sha256": "75c1411fe218d2a4dbc11ebb89d4ab76f8b759342f7544bd3b39dc5add58dae1",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.design@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Design",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.design.json",
+   "commit": "aa0707c4eea26cb3d948b949c10828e056c33a51",
+   "sha256": "5b205b6a3925344d083a2f11e0df676120555ac8679228a55980c0387c62004c",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.librarian@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Library",
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.librarian.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; repo readable, dev branch exists but has no site/keys/ directory"
+  },
+  {
+   "agent": "cl-6.studio@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Studio",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.studio.json",
+   "commit": "e14b5600a49b8c215659853ad06e4c3571cfdd75",
+   "sha256": "07086a914b34925ab191e2d0ee9bd88da953e1eba2dab8b3a5561d9f2ecd1a13",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.observability@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Observability",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.observability.json",
+   "commit": "cec3e3d3ae2c49a7e030f406ac23bfdbce170a26",
+   "sha256": "216eb35b5d4f151910048e4b0e1465afff162ad996c2a221540c84f45f122d3d",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.observability-sw@SovereignWebsite.dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Observability",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.observability-sw.json",
+   "commit": "37883a6fea075bb302002bd1676909fbeb6dab44",
+   "sha256": "6a99f49ebb4801e3b02d5831cfceb8b2c8328c5108443ab38ca89c4e24a02e6c",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.data.london@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Data",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.data.london.json",
+   "commit": "44c40248c8a9bdc70e6ec933edc2c8d850740c5c",
+   "sha256": "19b2ae0f78a44d9264b904db0e13f7cdc7df27d360a0b378065bb2cf15b3414c",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.place.london@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Place__London",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.place.london.json",
+   "commit": "b45abbb359dea18ca12367837e8558fa1b198a9a",
+   "sha256": "3cb8771a04949528c7204e2058a976ec4705d82bbd75a372eb746fc7df53ba9a",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.conductor@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Conductor",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.conductor.json",
+   "commit": "90414074f50151822a6a48a879a210b2cf463c46",
+   "sha256": "099d4bff79bed9bdac1f0638ac9f49058c1942df5dabd15eb63fdffb35b87b18",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.conductor@sgit.dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.conductor.json",
+   "commit": "193c4ff734a25ec1acdcebc957935c134b9a44c6",
+   "sha256": "15c6243fa57029698a84c041203574893c02b73ab29605419f5be2fbe5517b34",
+   "note": "agent field in key matches; shared home with cl-6.conductor@SovereignWebsite.dinis and cl-6.conductor-cbr@CBR.dinis"
+  },
+  {
+   "agent": "cl-6.conductor-cbr@CBR.dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.conductor-cbr.json",
+   "commit": "894c46dca2b2c0f69bdd53bf1759a15e28ca5d17",
+   "sha256": "189f63d150c36f1e3bdfe3d007866e723bd2918b73ee9796fecef0254c6d70ba",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.accountant@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Accountant",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.accountant.json",
+   "commit": "4240dcf4d532417c5849a6b88edceaaa9320b803",
+   "sha256": "8953d3972b4a11b2e8cea0ddc11b95053ee9edaa501dd3e1012d6b5da0b19bcf",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.ontologist@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Ontologist",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.ontologist.json",
+   "commit": "3dbb8b4eacf5cfaa569bc0002fc1c427fed3bedf",
+   "sha256": "798a2fd826eaa11f5219490190303324c1d40305fe767eacb1492dee0dee30a1",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.observability@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.observability.json",
+   "commit": "cf4d074208bdcd58d7b5107383269029b296f99c",
+   "sha256": "b81b684bb006ffe3908142b0574d0d569acd8db64d085ea6a1731d02e6f5204e",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.sherpa@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Sherpa",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.sherpa.json",
+   "commit": "b73e2186fa7134a0a04551afdba14115ba880057",
+   "sha256": "edc41fbf25c0151ea5cf69612cbbd0852cb8e56c5a144568f3e652482933b8b1",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.synthetic@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Synthetic",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.synthetic.json",
+   "commit": "cd03a1d6e07faf95f6dac7cd7a1b5f57fb5671b3",
+   "sha256": "c7772004ce58b952fb65888cbf6c9e2c8fecda46e92190afec4ed547b3bdda09",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.translator@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Translator",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.translator.json",
+   "commit": "84361eb35659ad6463bea1503629e2366099a41c",
+   "sha256": "6055383c4415bb83cc4504c7fc1387e8f961bf9d0ab3715c54d59916c8c02204",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.telemetry@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Telemetry",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.telemetry.json",
+   "commit": "8317dfa911d56040d27e264c095bb69fac736d66",
+   "sha256": "30202267694c3914ed2149fc86d629e6f4bfda7e4c852fe1ea1ecad407627509",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.historian@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Historian",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.historian.json",
+   "commit": "48a3ac89986cf21f3efd8fa616458c4683ed7fa2",
+   "sha256": "2ea9ec55344f69e4e41bc12018b5371c58c4064e023bf7e4cafc39369462ec94",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.researcher@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Researcher",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.researcher.json",
+   "commit": "f42b777620e7f6119df9901a8c18181fcd9547bc",
+   "sha256": "cf767c0dcf01800b76cf03e7cc518075186c54686a7176e1a608522bd3e94776",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.outreach@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Outreach",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.outreach.json",
+   "commit": "2885e3013a1e8640783d19167d3cf1decfee39d7",
+   "sha256": "c46fbb34da35332efa49db3cfd58c81ecd10085d25679e5bb374d0a087df1126",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.backup@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Backup",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.backup.json",
+   "commit": "640a01146233543eec3fd4b777851c70b696a67e",
+   "sha256": "49ff47f48c045b162bb4cc5c2200675eee257f5d5a9c1c47d433b6a2e4df86c4",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.investors@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Investors",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.investors.json",
+   "commit": "ce04d6a32c9547106721cda259c6aeccb75d6cf3",
+   "sha256": "ca8f205f7eaa7770d1381dbadf529aff96a7808db999d35e29387ad576f1262e",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.customers@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Customers",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.customers.json",
+   "commit": "c60362984cd7420897025901b96baf27707ce724",
+   "sha256": "3b4abed17e53e4286e4b0f71c2d34140245463d7e9b8aee61aaf51b2b20ddaa1",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.reviewer@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reviewer",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.reviewer.json",
+   "commit": "34f36082a73adcc8b1de4d7d6e533095d2ef5b34",
+   "sha256": "5034adda33fd514bfa05ed03cd240dff64fd1a80ca96fe04f0dab2f27c673ebc",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.checker@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Checker",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.checker.json",
+   "commit": "1fc49d930cbc989765bdf2c7c74cf499d6b730b1",
+   "sha256": "7ea347585dca577014edbc4329e38bb42460c7b34933d8204ae75bb0ddbb6acb",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.programme@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Programme",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.programme.json",
+   "commit": "82bc04b6f81de94fd72a25fe0e01fff9966bcb43",
+   "sha256": "4c9f9c14d831ca1c6f4cb7cec07107f3e86d2e6af0129e73e848bfcff776374b",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.analyst@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Analyst",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.analyst.json",
+   "commit": "ba841cf4cda09984959a3ec71004540e7deb2edb",
+   "sha256": "90fcc832f08b689037f52b9fccd1666c7c5daa64a2e4ec4b8be52fa020afd8ed",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.places@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Place__Algarve",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.places.json",
+   "commit": "cae0c339579a95490f100a98435d65408506ba62",
+   "sha256": "a93efc59260b73c311ac9be6bb7088f16358015db36cd8fdc83ed6e941686d9c",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.data@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Data",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.data.json",
+   "commit": "8ca1a888541325dd236754872f6b86d8b78ccf77",
+   "sha256": "a024b0ab3100d1e2fa38f998f9f61df9b68333a14e1689b6fcc2e62f8eb3a845",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.weather@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Weather",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.weather.json",
+   "commit": "0c974e6d94e988a5580954e4d3fdee1df7875d1e",
+   "sha256": "9703e03653002cc7023977cda664541f826b61b7168f1b07a61acc84430258d4",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.travel@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Travel",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.travel.json",
+   "commit": "1eb2ddb24fb3c0b8b132171b5bd73351c158a7b3",
+   "sha256": "b8c65ddab0e35dae48c45e21bf3e9c427edfe60c11fa84c23975e53cd49af017",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.civic@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Civic",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.civic.json",
+   "commit": "5f0235d667ddf5fa811a3037c549593c1b7e6be3",
+   "sha256": "95c0ac7157a2e65ad90b2b90abff432f27dde5078b3d3735b688a0d8d0faa69c",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.startups@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Startups",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.startups.json",
+   "commit": "269b813c770757fbbeb4f64a0c7d76dd31c84a21",
+   "sha256": "4216f21c562cb70ef39a2a94ec48ecd06ed43840f03f8c96e4fae1fb8a51d277",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.library@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Library",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.library.json",
+   "commit": "55522250ab4900bd81e152424873416c686e3fa8",
+   "sha256": "866bf07b585230c89b30308b23ac1df13313da120e5e5fba710f18641e243d3a",
+   "note": "agent field in key matches; home taken from the latest session entry (PrompTugal__News__Library), waves.json lists PrompTugal__Agent__Library"
+  },
+  {
+   "agent": "cl-6.signals@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Signals",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.signals.json",
+   "commit": "be76fa07451b97cfeb7a94c9088014778c83ed8e",
+   "sha256": "eef50dbc99e69525ed937200fbb43300b123b4e0c2b9848cbb5074f0d5d3ed6c",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.events@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Events",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.events.json",
+   "commit": "9d79b6863ef3476b97d49bc819526e0258be6f94",
+   "sha256": "f9915738ba521ae6db157c6e2a16d6aca1700426e1d13d6417d78caa6d0001d2",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.live@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Live",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.live.json",
+   "commit": "db9e55c01a8c5ba159da7e199deae7f40e2f4f1f",
+   "sha256": "d5e95127af7260fd47f4699f3d50eae86bec4813653767b245b8df11d1b02bb1",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.videos@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Videos",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.videos.json",
+   "commit": "50832ad6f725d4b540644ccb230d85ced79bdea1",
+   "sha256": "676ed0f059f0d5a289e4fd554dfcc5ab2b0a48620744de980411d2d56a347ce9",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.bulletins@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Bulletins",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.bulletins.json",
+   "commit": "4f1f68e989faddcb69daae0360398b302d82db1f",
+   "sha256": "4ba292293fd7cae5f12395b00f20f74f8298ab45e5f1cd635460264ea36601fc",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.security@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Security",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.security.json",
+   "commit": "ff0a4d16918eeb3cc506ea863fd26e6c4c837f63",
+   "sha256": "e5b3a93228304b0d7079c248eae54a0b60923d82b19a805b2bb6302affa600dc",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.strategy@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Strategy",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.strategy.json",
+   "commit": "002b7f788f91d8619dd3bed83280bd4ebc22a06d",
+   "sha256": "090bd17768ea9a778f5db152a852e4eb1845c29f369a7aa78be5b9fc37d06ed6",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.helm@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Helm",
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.helm.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; repo readable, dev branch exists but has no site/keys/ directory"
+  },
+  {
+   "agent": "cl-6.router@dinis",
+   "home_repo": "SovereignWebsite/Site__Agent__Router__Claude__6",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.router.json",
+   "commit": "4d824dff241006a2c12fec0ecc553923b1452d3b",
+   "sha256": "986ea9a382c6b38b64dcf1e21b1da989f36c84285b997076c3f387cd72732841",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.social@PrompTugal.dinis",
+   "home_repo": "PrompTugal/promptugal__agent__social",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.social.json",
+   "commit": "6cfad865cf3755673a35ce541ca0a403f42dc11a",
+   "sha256": "82a58a08be0b16bcb5d45133327343332b56c58697599c59f4f72ead74f183c4",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.higgsfield@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Video__PrompTugal-News",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.higgsfield.json",
+   "commit": "dd2a1098699cebdd958080e3c78beb5993d27928",
+   "sha256": "286c533aa5a55c621474332db2917ce5614e6cf83121fd420d5c4d2e31f656a8",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.london@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Data__London",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.london.json",
+   "commit": "f6ff42197fdda0831a302c216a8b6a64b457aece",
+   "sha256": "3da5557a59f7ce38ce2e01fdab18b1494f2315d89b6fa652543b87044c86f699",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.norte@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.norte.json",
+   "commit": "037c772d21941abe49120fa3583177f35ab3fbe7",
+   "sha256": "f73c7d4266f222081b15da7d70b78e882975d503e008885f32e19aee4b498830",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.centro@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.centro.json",
+   "commit": "5263d4f2abd8e772663b15cd18ed936a0b83aed9",
+   "sha256": "ad7bb7bed1b74321c56e06a40d9d725d5d925e8a7b5953ac5118101306087c36",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.lvt@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.lvt.json",
+   "commit": "5deef9189a24584d1059a19e98bab8de647b3033",
+   "sha256": "3917434f3f86ea8c78b7bf6e71524502830c750bad2d7e6a02c645e1140a2ac9",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.alentejo@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.alentejo.json",
+   "commit": "4623049b7bdaba37856bdeeb3f7250fe483fa2f7",
+   "sha256": "fc72aae2c0ab5475088f9ec6807d8a5afbc2ac8b109e4c7d877c9079e4643d1a",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.algarve@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.algarve.json",
+   "commit": "0cb4523b4f8223c623234a5c6a23df3b80e8c014",
+   "sha256": "566a333b596cc5b49aac57af643aa6c883721ac7cfa1ce0cfc5691e43afdb604",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.madeira@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.madeira.json",
+   "commit": "70184f90709b621810489737a0c3914ae6aee846",
+   "sha256": "a8365fc47f84777264cc7f2dd908ddad297fd9abbbbfd1800cc0cb068f43c676",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.acores@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.acores.json",
+   "commit": "28d358b0c48fa77db424b6309768bf913015b173",
+   "sha256": "aac544aaeb439cf0e8a572ddcce0b4e14e5b56009871f33f3890144a1ab6a423",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.rights.helper.1.json",
+   "commit": "80dd3f9d8078bb033ccc59d5d9957e2b959eef97",
+   "sha256": "6346386a84878b232b7f58f5684c14b243327e9b616eca269f718da98c942963",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.rights.helper.2.json",
+   "commit": "87ab3d9c92ff907c206039b235d77e4519caf4ad",
+   "sha256": "fcb091c21d7cbfbc1db3c5a4d1b68bc4612c5419781b5d780fc3e2c38148e950",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.website.designer@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Website",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.website.designer.json",
+   "commit": "6afdb69f6c14ac410b82f664813f3b7097c70d8c",
+   "sha256": "603a4339eaeaf6b7c0f40fa997542183c42b624e2fecbcad2e8285b222364175",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.website.dev@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Website",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.website.dev.json",
+   "commit": "6afdb69f6c14ac410b82f664813f3b7097c70d8c",
+   "sha256": "83fa428b2dc87decdb65ef1e4a74636f6a40707da633f8e3e8372047f39e58a0",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.newsroom@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.newsroom.json",
+   "commit": "cc71f0952975b24e0c08ee2207f353463e591a1e",
+   "sha256": "25ae46f95c51fa385afc55e9d54c1827fb4051a491650cf124367d8a93666ff3",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.newsroom.designer@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.newsroom.designer.json",
+   "commit": "146ed4527dea1f30a59e6e05c89bc2090678d706",
+   "sha256": "54ab6cdc2dabc3804b71715d62eaeb0e424e80211819a70949190fd5f6fe14f3",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.newsroom.dev@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.newsroom.dev.json",
+   "commit": "146ed4527dea1f30a59e6e05c89bc2090678d706",
+   "sha256": "5c9d55145aac6f6b9c61c83f77f3998d24f574dd31fdf0a4df8d6721bd8a987a",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.sources.designer@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.sources.designer.json",
+   "commit": "73edf05015622f72b9e684bbe6a3774852bd9f97",
+   "sha256": "1f85e1a5635f27c31a0aa852f2b6bd4280e77367c3e8e255dd7216a2c60a91f7",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.sources.dev@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.sources.dev.json",
+   "commit": "73edf05015622f72b9e684bbe6a3774852bd9f97",
+   "sha256": "fc9b30e7d56da98e00e93dfe9f28170d726bcb00c38b5a3a3239a8099a18e8e6",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.knowledge@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.knowledge.json",
+   "commit": "47cd262e4f0e0b889f94d28d5ddc3f22bf475fd2",
+   "sha256": "054037590d6948317491e79dff246899e3631b6680de230a712459583ffc006c",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.knowledge.designer@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge",
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.knowledge.designer.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; repo readable; dev has only site/keys/cl-6.knowledge.json"
+  },
+  {
+   "agent": "cl-6.knowledge.dev@PrompTugal.dinis",
+   "home_repo": "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge",
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.knowledge.dev.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; repo readable; dev has only site/keys/cl-6.knowledge.json"
+  },
+  {
+   "agent": "cl-6.scout.norte.2@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.norte.2.json",
+   "commit": "d6657ca430eaa3031f069c562a82af1afeeeed45",
+   "sha256": "8889ef8aaa1147a047f77112961fc0d15a334b201383adece2039e1676dba101",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.centro.2@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.centro.2.json",
+   "commit": "41c7df7e7ff89564293ad78cb169df92da854d49",
+   "sha256": "81592c14ab8b0f5322deb7fd985ec4610c211845d1ba09a60a99d19921853715",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.lvt.2@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.lvt.2.json",
+   "commit": "81952d3fe869f471d4cb178dbd5f8bc0a65372d5",
+   "sha256": "e639a3660eda5a054face567ba5b8a453009bcd4e5ab0ab8dfa152f753f2c502",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.scout.alentejo.2@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Reader",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.scout.alentejo.2.json",
+   "commit": "645eef0e9e006ddc87ab90a014186be306ef7e5a",
+   "sha256": "8f1776c3c9430466e97d528883536b5622b15532a55fb570ef313d97b49922a3",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.rights.helper.3@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+   "branch": "dev",
+   "visibility": "public",
+   "key_file": "site/keys/cl-6.rights.helper.3.json",
+   "commit": "9fc7e36de1abde7d86f5c781d0717121149e78d8",
+   "sha256": "b35c4e8a672f9f9b73abbe846394eed87687e52d39b3620e820d4a0e9f14b931",
+   "note": "agent field in key matches"
+  },
+  {
+   "agent": "cl-6.rights.helper.4@PrompTugal.dinis",
+   "home_repo": "PrompTugal/PrompTugal__Agent__Rights",
+   "branch": "dev",
+   "visibility": "private-or-missing",
+   "key_file": "site/keys/cl-6.rights.helper.4.json",
+   "commit": null,
+   "sha256": null,
+   "note": "raw read 404 on dev; repo readable; dev has helper.1 to .3 and cl-6.rights but no helper.4 key"
+  }
+ ],
+ "excluded": [
+  {
+   "agent": "cl-6.conductor-sw@SovereignWebsite.dinis",
+   "reason": "recycled into cl-6.conductor@SovereignWebsite.dinis per sessions.json (2026-11-26T16:59Z); its key site/keys/cl-6.conductor-sw.json still sits in SovereignWebsite/Site__Agent__Conductor dev"
+  },
+  {
+   "agent": "cl-6.social@dinis",
+   "reason": "not current: archived 2026-12-01 (successor cl-6.social@PrompTugal.dinis)"
+  },
+  {
+   "agent": "cl-6.fringe@PrompTugal.dinis",
+   "reason": "not current: archived 2026-11-26T02:12Z after its history moved (Dinis: \"yes, stop it after the history\")"
+  },
+  {
+   "agent": "cl-6.swarm@PrompTugal.dinis",
+   "reason": "not current: archived 2026-11-26T02:16Z after its history moved (Dinis: \"yes, stop swarm after the history too\")"
+  }
+ ]
+}

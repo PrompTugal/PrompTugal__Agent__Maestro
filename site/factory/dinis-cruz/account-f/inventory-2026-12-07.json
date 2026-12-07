@@ -1,0 +1,1798 @@
+{
+ "made": "2026-12-07T00:34Z",
+ "by": "cl-6.maestro@dinis (sub-agent)",
+ "source": "list_sessions + sessions.json",
+ "notes": "ACTIVE: not archived, updated within 48h of 'made'. DORMANT: not archived, idle over 48h. DUPLICATE: two or more non-archived sessions with no recorded replacement; live_session is the newest. Older sessions whose title, own summary or sessions.json 'replaces' record a successor count as replaced even if not archived. Model from sessions.json where recorded, else unknown. Cell from cells/index.json only. working_on and waits_on summarise post_turn_summary, task_summary or title as data.",
+ "counts": {
+  "ACTIVE": 23,
+  "DORMANT": 70,
+  "DUPLICATE": 2,
+  "ARCHIVED/REPLACED": 17,
+  "agents": 112,
+  "sessions": 170
+ },
+ "agents": [
+  {
+   "agent": "cl-6.abp@PrompTugal.dinis",
+   "cell": "cell.trust.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJKpf6kzukiBSJjC1ZK",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLnbr219cU3eVRGxBW",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:53:31Z"
+    },
+    {
+     "id": "session_016CrbJK3xXBhUMA6rucuPPd",
+     "state": "archived",
+     "updated_at": "2026-11-26T16:56:57Z"
+    }
+   ],
+   "status_bucket": "WORKING",
+   "updated_at": "2026-12-07T00:30:12Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "S4 and status titles applied; joining the shared ABP repository",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.cyber@PrompTugal.dinis",
+   "cell": "cell.collection.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJNBhSPBgzoVUbFCASU",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLwU9iQ41Xv3q2VZwk",
+     "state": "archived",
+     "updated_at": "2026-12-03T12:02:13Z"
+    },
+    {
+     "id": "session_016CrbJKJWNfj1J68d46muMT",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:58:20Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-05T15:51:56Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "London cyber feed reader; NCSC (20) and CERT-EU (10) advisory feeds committed to Agent__Cyber dev",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.data@PrompTugal.dinis",
+   "cell": "cell.collection.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJJKUtCUXi5dhrb3Ahs",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKtrcMMUcudUmuT2Hf",
+     "state": "title marks it archived or not live (session not archived)",
+     "updated_at": "2026-12-05T01:48:09Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-07T00:23:39Z",
+   "model": "sonnet",
+   "working_on": "twice-daily data wakes; 5 Dec 07:03 wake released (5e3d48e)",
+   "waits_on": "P85 vault push, P86 seed, Dinis on BASE history"
+  },
+  {
+   "agent": "cl-6.decisions@dinis",
+   "cell": "cell.trust.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJJHiyZ6968bS1Y93CJ",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJrtksvQEMgWN86g4X",
+     "state": "title marks it archived or not live (session not archived)",
+     "updated_at": "2026-12-06T18:15:03Z"
+    },
+    {
+     "id": "session_016CrbJLZR6mP6QgFcCjnV5a",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:51:56Z"
+    },
+    {
+     "id": "session_016CrbJMwTgwKXwaYUTEopQk",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:37:22Z"
+    }
+   ],
+   "status_bucket": "WORKING",
+   "updated_at": "2026-12-07T00:29:59Z",
+   "model": "sonnet",
+   "working_on": "onboarded, key live, working the handover",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.dev@PrompTugal.dinis",
+   "cell": "cell.platform.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJHxpvZRpKHas8kKzqg",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKEPqF3pNfbncgHqvy",
+     "state": "archived",
+     "updated_at": "2026-12-02T12:18:25Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-06T10:54:41Z",
+   "model": "sonnet",
+   "working_on": "archive patch (#63) held by the Edition freeze",
+   "waits_on": "Dinis: lift the Edition freeze"
+  },
+  {
+   "agent": "cl-6.editor@PrompTugal.dinis",
+   "cell": "cell.newsroom.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJNbuUZZbhasEjY94H6",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMggC4y2hshcvCKav4",
+     "state": "archived",
+     "updated_at": "2026-12-03T11:12:59Z"
+    },
+    {
+     "id": "session_016CrbJM11iWHwucgxAj9ARc",
+     "state": "archived",
+     "updated_at": "2026-12-03T11:10:55Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-06T18:21:17Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "30 stories live; s32 update live (website 98d22c1); next, stories on government data feeds",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.homepage@PrompTugal.dinis",
+   "cell": "cell.website.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJLfLJ3ki1qjwkD7KFR",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJM1xWxWXnkkA9v8wL5",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:54:27Z"
+    },
+    {
+     "id": "session_016CrbJMXdDTctjEP1uK8BNj",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:30:13Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-06T17:17:44Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "images cell started; data band with cl-6.website; IPMA and Tavira answers for Dinis",
+   "waits_on": "Dinis: images cell repository name, quote option, infographic pick"
+  },
+  {
+   "agent": "cl-6.images.genai@PrompTugal.dinis",
+   "cell": "cell.media.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJL8rV5n3gcnEWMwqKL",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-07T00:27:59Z",
+   "model": "sonnet",
+   "working_on": "s27 PNG hashes and job id sent; sidecars written, nothing committed or pushed",
+   "waits_on": "lead's go-ahead for key and repository access"
+  },
+  {
+   "agent": "cl-6.images@PrompTugal.dinis",
+   "cell": "cell.media.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJNJxWDBYpPj5shdZVE",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-07T00:28:12Z",
+   "model": "sonnet",
+   "working_on": "decision pages to go on newsroom admin with a vault; signing word still needed",
+   "waits_on": "Dinis: admin B or C, signing option, vault name, Request 2 quote, infographic pick"
+  },
+  {
+   "agent": "cl-6.library@PrompTugal.dinis",
+   "cell": "cell.knowledge.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJJUE14YL1LNKZprwAQ",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKCRkuuw98m2Eifzbd",
+     "state": "handed over per its own summary (session not archived)",
+     "updated_at": "2026-12-03T02:53:54Z"
+    },
+    {
+     "id": "session_016CrbJLchHc3pZTHYudmg4D",
+     "state": "replaced per sessions.json (session not archived)",
+     "updated_at": "2026-12-01T23:58:17Z"
+    },
+    {
+     "id": "session_016CrbJNfPpkijB4Czf4L2DD",
+     "state": "handed over per its own summary (session not archived)",
+     "updated_at": "2026-12-01T23:55:39Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-05T01:39:04Z",
+   "model": "opus",
+   "working_on": "P61 part 2 applied; push of seed c234f7d blocked by session permission check",
+   "waits_on": "Dinis to type \"push c234f7d to dev\" in its session"
+  },
+  {
+   "agent": "cl-6.licence-to-operate@PrompTugal.dinis",
+   "cell": "cell.trust.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJLamCiQ3uPgm3HvAQn",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-07T00:29:48Z",
+   "model": "sonnet",
+   "working_on": "gen 1, onboarding (started 00:27Z 7 Dec)",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.london@PrompTugal.dinis",
+   "cell": "none",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJMNFfcsmVDwZ6aRHjv",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-05T01:44:36Z",
+   "model": "unknown",
+   "working_on": "lead, London data cell; london.live.promptugal.news live",
+   "waits_on": "Dinis: may cl-6.cyber write to London data repo; Black Hat wording"
+  },
+  {
+   "agent": "cl-6.maestro@dinis",
+   "cell": "none",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJNbUBdrASP1X3mRwgr",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJK661QtBtfLBmMd5LP",
+     "state": "archived",
+     "updated_at": "2026-12-04T21:41:25Z"
+    },
+    {
+     "id": "session_016CrbJM3hT3m6mFttzyj9V1",
+     "state": "archived",
+     "updated_at": "2026-12-03T12:06:40Z"
+    },
+    {
+     "id": "session_016CrbJMSzAa1985cd4uAnq7",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:51:48Z"
+    },
+    {
+     "id": "session_016CrbJLhMav2zB2keuGiC9H",
+     "state": "archived",
+     "updated_at": "2026-12-02T11:47:29Z"
+    },
+    {
+     "id": "session_016CrbJMLp6D3PQ3WZ2wNftL",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:09:03Z"
+    },
+    {
+     "id": "session_016CrbJLv54Kh4CSTzagW2G3",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:43:45Z"
+    },
+    {
+     "id": "session_016CrbJJo93LZ9avM8raocz4",
+     "state": "archived",
+     "updated_at": "2026-11-26T13:45:36Z"
+    }
+   ],
+   "status_bucket": "WORKING",
+   "updated_at": "2026-12-07T00:30:17Z",
+   "model": "opus",
+   "working_on": "building clean account F inventory; cell repositories requested; starting licence-to-operate",
+   "waits_on": "Dinis on the open list in now.md (Fringe, obs.js, P84, P79/P77, D1 and others)"
+  },
+  {
+   "agent": "cl-6.newsroom@PrompTugal.dinis",
+   "cell": "none",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJKMsYVwcwdnRBvYFU2",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-05T01:40:05Z",
+   "model": "opus",
+   "working_on": "vault key swap (8a90768)",
+   "waits_on": "Dinis: \"push 8a90768 with cl-6.vault's key in the pin\""
+  },
+  {
+   "agent": "cl-6.observability@PrompTugal.dinis",
+   "cell": "cell.platform.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJLiX2ghArnoFcxXyc1",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJK6qQvXVy64vKPgEe1",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:52:56Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-06T10:55:43Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.observability@dinis",
+   "cell": "none",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJMgtqM8V2iwvg4M8BZ",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-06T11:24:20Z",
+   "model": "sonnet",
+   "working_on": "pushed e7e84ff; reports maestro context and sessions waiting on Dinis",
+   "waits_on": "none stated"
+  },
+  {
+   "agent": "cl-6.place.london@PrompTugal.dinis",
+   "cell": "cell.collection.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJKifSCoGBhUJDMMjpN",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-06T18:15:12Z",
+   "model": "sonnet",
+   "working_on": "London hourly feeds refreshed (News__Data 63563a7); London paused",
+   "waits_on": "next morning wake"
+  },
+  {
+   "agent": "cl-6.reader@PrompTugal.dinis",
+   "cell": "cell.collection.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJLNsbWUJ33ENLCCZcq",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJM1rKywdqwFF8QR4aE",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:52:37Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-05T01:24:52Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "Wikidata P62 list-4 attempt",
+   "waits_on": "Dinis to allow the list-4 attempt; cl-6.abp and cl-6.rights to grant two new hosts"
+  },
+  {
+   "agent": "cl-6.rights@PrompTugal.dinis",
+   "cell": "cell.trust.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJLqqKWfu7SqLs2AkRd",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJ4rKxNqiEKKhAaWAT",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:51:47Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-07T00:23:22Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "findings D28/D29, run report and now.md filed (f41d3b8)",
+   "waits_on": "SNIG URL, decisions block 1, Dinis's questions"
+  },
+  {
+   "agent": "cl-6.vault@PrompTugal.dinis",
+   "cell": "cell.newsroom.f, cell.media.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJMrTJZkw1QL3JafqyP",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLZW42vJPuxt5vpSS6",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:52:52Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-07T00:28:09Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "needs Dinis's word in newsroom's session to pin its key (cc12711)",
+   "waits_on": "Dinis's word in cl-6.newsroom's session"
+  },
+  {
+   "agent": "cl-6.website.designer@PrompTugal.dinis",
+   "cell": "cell.website.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJNAvoRCpkK6JH8Qqps",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-05T16:21:44Z",
+   "model": "opus",
+   "working_on": "home v5.1 delivered; C2PA raw-image rule recorded (d563d88)",
+   "waits_on": "none stated"
+  },
+  {
+   "agent": "cl-6.website.dev@PrompTugal.dinis",
+   "cell": "cell.website.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJNKnbndw5U5FoF2kYE",
+   "older_sessions": [],
+   "status_bucket": "WORKING",
+   "updated_at": "2026-12-07T00:28:35Z",
+   "model": "opus",
+   "working_on": "reading security's 7 conditions; next, decisions record format",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.website@PrompTugal.dinis",
+   "cell": "cell.website.f",
+   "class": "ACTIVE",
+   "live_session": "session_016CrbJKRU5wqBrm7tk5Rkkd",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJowezhkQWfpYgeZ8e",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:57:14Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-07T00:28:44Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "building home v2 (option A); strap wording pending",
+   "waits_on": "Dinis: vault name, key page, R1 (IPMA) and R19 (Tavira), \"go\" for Explore, admin section choice"
+  },
+  {
+   "agent": "cl-6.infra@PrompTugal.dinis",
+   "cell": "cell.platform.f",
+   "class": "DUPLICATE",
+   "live_session": "session_016CrbJN5mzzdoq8UwEEtW16",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJHySdK4GpnWfqraRCs",
+     "state": "not archived, older duplicate",
+     "updated_at": "2026-12-03T02:06:51Z"
+    },
+    {
+     "id": "session_016CrbJMTBpiuD87CmNWcUd6",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:53:39Z"
+    }
+   ],
+   "status_bucket": "WORKING",
+   "updated_at": "2026-12-07T00:30:18Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "recording the first wave in now.md and pushing; #63 archive waits on cl-6.dev's strip",
+   "waits_on": "cl-6.dev's strip (#63)",
+   "duplicate_sessions": [
+    "session_016CrbJN5mzzdoq8UwEEtW16",
+    "session_016CrbJHySdK4GpnWfqraRCs"
+   ]
+  },
+  {
+   "agent": "cl-6.security@PrompTugal.dinis",
+   "cell": "cell.trust.f",
+   "class": "DUPLICATE",
+   "live_session": "session_016CrbJNg1XgTNMAitqrwF7p",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKgXxEmneR8fKwoPhS",
+     "state": "not archived, older duplicate",
+     "updated_at": "2026-12-04T15:40:20Z"
+    }
+   ],
+   "status_bucket": "WORKING",
+   "updated_at": "2026-12-07T00:30:13Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "recording S4 word, IaC 68 pass and source, pushing",
+   "waits_on": "unknown",
+   "duplicate_sessions": [
+    "session_016CrbJNg1XgTNMAitqrwF7p",
+    "session_016CrbJKgXxEmneR8fKwoPhS"
+   ]
+  },
+  {
+   "agent": "cl-6.accountant@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLU6NN6yvcGyy3HEg3",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T10:49:00Z",
+   "model": "sonnet",
+   "working_on": "logged maestro reset to cost-events.json",
+   "waits_on": "none stated"
+  },
+  {
+   "agent": "cl-6.algarve@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMVC8HRjxjq4eHdYZE",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLkrvrPeXkpLXEteXb",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:33:25Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-02T13:05:11Z",
+   "model": "sonnet",
+   "working_on": "region lead (Algarve)",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.analyst@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKUGGAH6r8MhbuAxyV",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T07:54:09Z",
+   "model": "sonnet",
+   "working_on": "R10 run report pushed (61bd724)",
+   "waits_on": "none stated"
+  },
+  {
+   "agent": "cl-6.backup@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNUYx6YHF2yed4teVT",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLUcdAqJPbap3cW4nW",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:52:34Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T23:54:29Z",
+   "model": "sonnet",
+   "working_on": "rotated to new key (640a011)",
+   "waits_on": "maestro: wake move and keys update"
+  },
+  {
+   "agent": "cl-6.bulletins@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJN84epGHrjZ5CT51bY",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-29T12:38:35Z",
+   "model": "sonnet",
+   "working_on": "feed format stable; content 8 to 10 days old",
+   "waits_on": "signing key merge (IaC #34 to #36)"
+  },
+  {
+   "agent": "cl-6.checker@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLsPahH5toDcB2n9Q5",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKoRCCouKXS7AP8XFe",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:53:26Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-02T00:20:16Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.civic@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLFjyG9SFuN6iBkNm6",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMSWe1qtqBQrSeeHQf",
+     "state": "handed over per its own summary (session not archived)",
+     "updated_at": "2026-12-01T23:55:11Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-01T23:58:15Z",
+   "model": "sonnet",
+   "working_on": "1 Dec successor, stopped at first step (P26 add_repo per sessions.json)",
+   "waits_on": "Dinis's approval of P26 add_repo (per sessions.json)"
+  },
+  {
+   "agent": "cl-6.collection@PrompTugal.dinis",
+   "cell": "cell.collection.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLZejxx7GjiUctHBtr",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJjdhxiirNPsEUQsof",
+     "state": "archived",
+     "updated_at": "2026-12-03T10:56:09Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-04T15:19:14Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "collection fix authorised, waiting to reset Dev",
+   "waits_on": "Dinis's typed go-ahead in its session to reset Dev"
+  },
+  {
+   "agent": "cl-6.conductor@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMiN8eUtML9vvvGCVt",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKttr9TiHHDsuGnmF1",
+     "state": "archived",
+     "updated_at": "2026-11-26T16:37:49Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-04T21:41:08Z",
+   "model": "opus",
+   "working_on": "offers to manage sessions",
+   "waits_on": "Dinis: \"conductor manages the sessions\" or new maestro; obs.js; fresh data session"
+  },
+  {
+   "agent": "cl-6.correspondent@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJK86JwAmYEPX9SDuqQ",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJNZdJWYa56WquGDySr",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:33:09Z"
+    },
+    {
+     "id": "session_016CrbJKBK3KAiWXzESjt3zH",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:53:08Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-02T13:05:00Z",
+   "model": "sonnet",
+   "working_on": "P27 add_repo",
+   "waits_on": "approval of the P27 add_repo request"
+  },
+  {
+   "agent": "cl-6.curator@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJjXWM1qPZAH81ZrAz",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLsMrLvFQSaXufU7Xs",
+     "state": "replaced per sessions.json (session not archived)",
+     "updated_at": "2026-12-03T01:15:27Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-02T13:05:05Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.customers@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKeq1CbrSckUAYEf2f",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-01T08:43:52Z",
+   "model": "sonnet",
+   "working_on": "run report pushed (8f68acc)",
+   "waits_on": "Dinis: brief 7, key, proposals P5 and P11"
+  },
+  {
+   "agent": "cl-6.data.london@PrompTugal.dinis",
+   "cell": "cell.collection.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMrN6VztFm2YVXmp3b",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-03T11:47:04Z",
+   "model": "sonnet",
+   "working_on": "NCSC and CERT-EU hosts for London data environment",
+   "waits_on": "approval to add the hosts to the environment"
+  },
+  {
+   "agent": "cl-6.designer@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJxnxjLMxgz52ZDmde",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKnk1brEbFLeWGxmxT",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:34:18Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T00:53:18Z",
+   "model": "sonnet",
+   "working_on": "round 7.4 (dde6c26) pushed",
+   "waits_on": "Dinis (agent key unpublished)"
+  },
+  {
+   "agent": "cl-6.dev.ios@PrompTugal.dinis",
+   "cell": "cell.platform.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLabYaRPavZ26FmFHv",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-04T15:11:21Z",
+   "model": "sonnet",
+   "working_on": "push blocked on GitHub access",
+   "waits_on": "Dinis to accept the GitHub App permission request for PrompTugal__App__iOS"
+  },
+  {
+   "agent": "cl-6.devops@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJK7qgEKhvrRXNs9wCo",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLNFt4cFTXMVgkqcCY",
+     "state": "archived",
+     "updated_at": "2026-11-26T17:57:24Z"
+    },
+    {
+     "id": "session_016CrbJJVpVCBhFkRqjyY2C9",
+     "state": "archived",
+     "updated_at": "2026-11-26T16:59:15Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T21:46:39Z",
+   "model": "sonnet",
+   "working_on": "restart.md rule pushed; openssh-client install manual",
+   "waits_on": "setup script to carry openssh-client"
+  },
+  {
+   "agent": "cl-6.events@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNMHQRQmkvWGwFt7BL",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-01T21:45:37Z",
+   "model": "sonnet",
+   "working_on": "key PR on hold",
+   "waits_on": "Dinis to answer the conductor's line"
+  },
+  {
+   "agent": "cl-6.higgsfield@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJfRgyAeteFYZzUnwC",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-01T21:45:43Z",
+   "model": "unknown",
+   "working_on": "video cell, Higgsfield desk",
+   "waits_on": "Dinis's signing key, spend limit and account"
+  },
+  {
+   "agent": "cl-6.historian@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLLxVYAM8QwqHBV7aM",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-03T01:15:27Z",
+   "model": "sonnet",
+   "working_on": "website clone remote switch",
+   "waits_on": "git remote set-url grant; history/** path; hook kit"
+  },
+  {
+   "agent": "cl-6.investors@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJDSkkAQSxQ7VDxwzv",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T21:46:10Z",
+   "model": "sonnet",
+   "working_on": "own-key signing verified",
+   "waits_on": "two items for Dinis"
+  },
+  {
+   "agent": "cl-6.journalist@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNeBPeshWJNe67sw86",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLKhavAwkyS5igaMpF",
+     "state": "replaced per sessions.json (session not archived)",
+     "updated_at": "2026-12-03T10:51:20Z"
+    },
+    {
+     "id": "session_016CrbJNYGCQ9RLyq8e7aVU7",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:36:33Z"
+    },
+    {
+     "id": "session_016CrbJLhtarwbcbxJnrF3bP",
+     "state": "archived",
+     "updated_at": "2026-11-26T17:57:14Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-03T10:51:18Z",
+   "model": "sonnet",
+   "working_on": "key relay and website push",
+   "waits_on": "Dinis: approve key relay and website push; SCHEMA.md text; town-agent week folders"
+  },
+  {
+   "agent": "cl-6.knowledge.designer@PrompTugal.dinis",
+   "cell": "cell.knowledge.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJN4RduSWexBTHDJpaS",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T01:57:50Z",
+   "model": "opus",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.knowledge.dev@PrompTugal.dinis",
+   "cell": "cell.knowledge.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMJ1fxLdaGaNT4RPqe",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T01:57:48Z",
+   "model": "opus",
+   "working_on": "pin file and signed key proof staged, unsent and uncommitted",
+   "waits_on": "lead's ask to send to cl-6.security"
+  },
+  {
+   "agent": "cl-6.knowledge@PrompTugal.dinis",
+   "cell": "cell.knowledge.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLaTbduPtBP2sqP1aC",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T03:13:18Z",
+   "model": "opus",
+   "working_on": "revised Wikipedia fetch spec pushed (fec4b47)",
+   "waits_on": "seed grant P57 from cl-6.abp"
+  },
+  {
+   "agent": "cl-6.librarian@dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJL9iaXQ1KjPkESLpRK",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-11-28T02:31:19Z",
+   "model": "sonnet",
+   "working_on": "commit 76eddf0 unpushed",
+   "waits_on": "push permission on origin dev, or Dinis to push"
+  },
+  {
+   "agent": "cl-6.library home helper",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLwc5jHxX1N6XTvUNf",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T02:10:32Z",
+   "model": "sonnet",
+   "working_on": "pushed cl-6.library's signed commit 103811f; one-off helper",
+   "waits_on": "none stated"
+  },
+  {
+   "agent": "cl-6.live@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLEL95wbzcGXGLSJos",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMc7qc59eSmeqUAW6q",
+     "state": "handed over per its own summary (session not archived)",
+     "updated_at": "2026-12-01T23:55:19Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-01T23:58:19Z",
+   "model": "sonnet",
+   "working_on": "1 Dec successor, stopped at first step (P26 add_repo)",
+   "waits_on": "confirmation: attach PrompTugal__News__Live, key, fingerprints"
+  },
+  {
+   "agent": "cl-6.lvt@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNTwFDxiWPyafiwrf4",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJNN24HrY1YZsjNUqUf",
+     "state": "replaced per sessions.json (session not archived)",
+     "updated_at": "2026-12-02T03:33:26Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-02T13:05:01Z",
+   "model": "sonnet",
+   "working_on": "region lead (Lisboa and Tejo valley); key file and pin update",
+   "waits_on": "Dinis with cl-6.abp and cl-6.security on the grant; ruling on TML IDE request"
+  },
+  {
+   "agent": "cl-6.newsroom.designer@PrompTugal.dinis",
+   "cell": "cell.newsroom.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKybs44VJGvMcK35FT",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T12:06:24Z",
+   "model": "opus",
+   "working_on": "security verified a5d8e17 and f9ec669",
+   "waits_on": "lead's next brief"
+  },
+  {
+   "agent": "cl-6.newsroom.dev@PrompTugal.dinis",
+   "cell": "cell.newsroom.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKu2n6ZS5sYMThXRgi",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T12:07:10Z",
+   "model": "opus",
+   "working_on": "commits 97e30a4 and 1ed0e4d pushed; security passed (2f087a7)",
+   "waits_on": "lead (next push)"
+  },
+  {
+   "agent": "cl-6.ontologist@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMXuLsMb1JSmCNukZg",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKcMRN3j2H1qSP6eGy",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:53:31Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-03T10:51:13Z",
+   "model": "sonnet",
+   "working_on": "replied to journalist's proposal with conditions",
+   "waits_on": "approval of add_repo for PrompTugal__News__Website"
+  },
+  {
+   "agent": "cl-6.outreach@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKSAFT2v7Mkhpc4uJd",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-11-26T18:38:39Z",
+   "model": "sonnet",
+   "working_on": "website attach denied",
+   "waits_on": "Dinis: allow attaching PrompTugal__News__Website"
+  },
+  {
+   "agent": "cl-6.place.faro@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJ2nYoqRUkZsbp7Gah",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJL47y97pABEuT8LvN8",
+     "state": "replaced per sessions.json (session not archived)",
+     "updated_at": "2026-12-02T03:35:38Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-02T13:05:33Z",
+   "model": "sonnet",
+   "working_on": "signed key commit and ccdr-alg.pt feed",
+   "waits_on": "approval of send_message or key commit; cl-6.abp grant; Dinis's yes"
+  },
+  {
+   "agent": "cl-6.place.lisboa@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMfms3e4cFafNcizbm",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKoZ7vUiankknn223D",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:32:42Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-02T13:04:58Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.place.loule@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNNAEQnxX3Gn3NRzwA",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJWHXbX15VWQrNLGtu",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:32:47Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-02T13:05:01Z",
+   "model": "sonnet",
+   "working_on": "W49 data for Loule",
+   "waits_on": "cl-6.abp host grant, or Dinis"
+  },
+  {
+   "agent": "cl-6.places@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJcoCJnQM6GGY1xC5K",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-01T23:01:53Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.programme@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLwnkTq2kxfioHp6py",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-01T07:44:10Z",
+   "model": "sonnet",
+   "working_on": "run report filed (07493a7)",
+   "waits_on": "Dinis on the agenda; cl-6.abp to add history/** to its write grant"
+  },
+  {
+   "agent": "cl-6.researcher@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMo1RxSSek8dG1KAgr",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T18:34:31Z",
+   "model": "sonnet",
+   "working_on": "R10 run report filed (6de3895)",
+   "waits_on": "Dinis's P5 on history/**"
+  },
+  {
+   "agent": "cl-6.reviewer@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMGozMvJhLHPUTvy9j",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T19:04:54Z",
+   "model": "sonnet",
+   "working_on": "1 Dec wake found nothing to correct (e81b78e)",
+   "waits_on": "none stated"
+  },
+  {
+   "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJHuSXyvhGcVspAT99k",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T01:03:05Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKL5eBp15dLZev57Qm",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T01:02:32Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.rights.helper.3@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNKTWMeRRRpFavQXEm",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T03:19:51Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.rights.helper.4@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNQtSsZTTFvvsLiFfm",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-03T02:19:47Z",
+   "model": "sonnet",
+   "working_on": "robots.txt and terms check for lvt.2 and alentejo.2",
+   "waits_on": "robots.txt and terms lines or scout paths"
+  },
+  {
+   "agent": "cl-6.scout.acores@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJ7q9o28juHBzo4T3Q",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T03:19:46Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.scout.alentejo.2@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKHw9c7tVcm7xCu29H",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T03:19:40Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.scout.alentejo@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKFEvhmoC1ddoSNFTh",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T03:19:40Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.scout.algarve@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJN9GauHXw7hX837SSj",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-03T03:19:40Z",
+   "model": "sonnet",
+   "working_on": "waiting for a grant",
+   "waits_on": "a grant naming URLs to fetch"
+  },
+  {
+   "agent": "cl-6.scout.centro.2@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKJvS9rX4KzAdB2CxM",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-03T03:19:38Z",
+   "model": "sonnet",
+   "working_on": "waiting for URLs",
+   "waits_on": "URLs from the conductor"
+  },
+  {
+   "agent": "cl-6.scout.centro@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLHjGwfstDn9MPsref",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T03:19:39Z",
+   "model": "sonnet",
+   "working_on": "reader now sends PrompTugalReader/0.1 UA; no requests since",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.scout.lvt.2@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJN7h5bjajoocMNmoaH",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T11:41:10Z",
+   "model": "sonnet",
+   "working_on": "security passed 81952d3 and 979d9fb; signing pending abp role activation",
+   "waits_on": "cl-6.abp and cl-6.security"
+  },
+  {
+   "agent": "cl-6.scout.lvt@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJUXrih6DhPedPXcr4",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T03:19:37Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.scout.madeira@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJqGXj3TuUUoYmjsVd",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T03:19:47Z",
+   "model": "sonnet",
+   "working_on": "confirmed new PrompTugalReader UA; no requests planned",
+   "waits_on": "a message"
+  },
+  {
+   "agent": "cl-6.scout.norte.2@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJN1pN3tiTLZuzna9qN",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T03:19:35Z",
+   "model": "sonnet",
+   "working_on": "security passed 2e719a6; holding",
+   "waits_on": "cl-6.abp to grant further reads"
+  },
+  {
+   "agent": "cl-6.scout.norte@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJtbDDuZqWJU61JbfX",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T03:19:40Z",
+   "model": "sonnet",
+   "working_on": "holding with no further requests",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.security@dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJxnyWxSU86wM2iura",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJS2JEBgcWYnXZQGrE",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:36:02Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-02T13:08:26Z",
+   "model": "opus",
+   "working_on": "new key unpublished",
+   "waits_on": "Dinis's word (or security.b) to publish its key"
+  },
+  {
+   "agent": "cl-6.sherpa@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMWWVdEEuaqxoSn7QC",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-01T09:29:29Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.signals@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLzfdz51sDBekg8v8X",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-11-27T07:32:29Z",
+   "model": "sonnet",
+   "working_on": "two pinned key files",
+   "waits_on": "Dinis to allow the files, or devops/dev to commit them"
+  },
+  {
+   "agent": "cl-6.site@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJL8crEdgst6Xp8UZuQ",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-03T01:44:58Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.social@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKedr1BCfqRXVjqNjh",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-01T21:45:40Z",
+   "model": "unknown",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.sources.designer@PrompTugal.dinis",
+   "cell": "cell.sources.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKipNWp6GznyEuAnnt",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-04T15:13:51Z",
+   "model": "opus",
+   "working_on": "review of abcfc52 sent",
+   "waits_on": "the dev's fixes"
+  },
+  {
+   "agent": "cl-6.sources.dev@PrompTugal.dinis",
+   "cell": "cell.sources.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJLx8qcDVmmNFpbHEub",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-04T15:17:36Z",
+   "model": "opus",
+   "working_on": "sources site live at abcfc52; waiting on security and designer reviews",
+   "waits_on": "Dinis's go-ahead to push 9439645"
+  },
+  {
+   "agent": "cl-6.sources@PrompTugal.dinis",
+   "cell": "cell.sources.f",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMdLGQqFXceLRcq66z",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMKYSdZ13eQkTqVNiQ",
+     "state": "archived",
+     "updated_at": "2026-12-03T11:10:15Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-04T15:17:30Z",
+   "model": "unknown (sessions.json: sonnet or as listed there)",
+   "working_on": "sources site live (abcfc52)",
+   "waits_on": "security's live review, designer's notes; Dinis to send \"push 9439645 to origin dev\" in the dev's session"
+  },
+  {
+   "agent": "cl-6.startups@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJHzEkmE5jEdT2WpVzC",
+   "older_sessions": [],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-01T07:15:52Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.synthetic@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJNHyDRTXXSTY3HSNZ4",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMS4781bAVGCP7qfap",
+     "state": "archived",
+     "updated_at": "2026-12-01T23:54:08Z"
+    }
+   ],
+   "status_bucket": "REVIEW_READY",
+   "updated_at": "2026-12-02T00:20:13Z",
+   "model": "sonnet",
+   "working_on": "unknown",
+   "waits_on": "unknown"
+  },
+  {
+   "agent": "cl-6.telemetry@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKQ8xgNBKsWaaetm7x",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-02T13:07:33Z",
+   "model": "sonnet",
+   "working_on": "recorded maestro real-time-mode message (7c24d45)",
+   "waits_on": "a decisions block to give an opinion on"
+  },
+  {
+   "agent": "cl-6.translator@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJHy25niw9qrWwrVc9S",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-01T20:03:50Z",
+   "model": "sonnet",
+   "working_on": "paused after reset",
+   "waits_on": "Dinis: resume or confirm the reset"
+  },
+  {
+   "agent": "cl-6.travel@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMxEaAKd9efCfrsom6",
+   "older_sessions": [],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-11-27T07:32:40Z",
+   "model": "sonnet",
+   "working_on": "key commits on key/cl-6.travel",
+   "waits_on": "go to push both commits and open the PR"
+  },
+  {
+   "agent": "cl-6.video@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJJGeykkv3E7LaRFbzN",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJoEF5W5sDcpX4tMWj",
+     "state": "archived",
+     "updated_at": "2026-12-02T03:35:20Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-03T02:05:53Z",
+   "model": "opus",
+   "working_on": "lead, video cell; vault sourcing sent to security",
+   "waits_on": "cl-6.rights ruling on music and Higgsfield clips"
+  },
+  {
+   "agent": "cl-6.videos@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJMuWrQhMqNFVLoX3dS",
+   "older_sessions": [],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T02:57:33Z",
+   "model": "sonnet",
+   "working_on": "schema draft (51039a4)",
+   "waits_on": "cl-6.rights credits"
+  },
+  {
+   "agent": "cl-6.weather@PrompTugal.dinis",
+   "cell": "none",
+   "class": "DORMANT",
+   "live_session": "session_016CrbJKsegVvrJZmjp8PZAo",
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMaWr7p8W8MaDmhsYG",
+     "state": "handed over per its own summary (session not archived)",
+     "updated_at": "2026-12-01T23:55:11Z"
+    }
+   ],
+   "status_bucket": "BLOCKED",
+   "updated_at": "2026-12-01T23:58:09Z",
+   "model": "sonnet",
+   "working_on": "1 Dec successor, stopped at first step (P26 add_repo)",
+   "waits_on": "permission for add_repo"
+  },
+  {
+   "agent": "cl-6.accountant@dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKYfRDvxNCKWagJ9Sc",
+     "state": "archived",
+     "updated_at": "2026-11-26T17:58:20Z"
+    },
+    {
+     "id": "session_016CrbJJ7NP5eaJypGAHgdGi",
+     "state": "archived",
+     "updated_at": "2026-11-26T17:58:20Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-26T17:58:20Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.conductor-sw@SovereignWebsite.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJDDrc1h8iMR8TwXKq",
+     "state": "archived",
+     "updated_at": "2026-11-26T16:59:00Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-26T16:59:00Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.conductor@CBR.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMcK18EPwejc2vhzB5",
+     "state": "archived",
+     "updated_at": "2026-11-26T16:40:56Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-26T16:40:56Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.conductor@SGSend.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJL9HXMutDbCSwhPb6o",
+     "state": "archived",
+     "updated_at": "2026-11-27T02:03:50Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-27T02:03:50Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.conductor@SovereignWebsite.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMEoSe4amZo797Zpta",
+     "state": "archived",
+     "updated_at": "2026-11-30T18:48:07Z"
+    }
+   ],
+   "status_bucket": "FAILED",
+   "updated_at": "2026-11-30T18:48:07Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.conductor@sgit.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJApzXjpoWrGMpA4u9",
+     "state": "archived",
+     "updated_at": "2026-11-27T01:43:00Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-27T01:43:00Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.design@dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJN8TyFQTFEyKbVKSXf",
+     "state": "archived",
+     "updated_at": "2026-11-30T20:41:27Z"
+    }
+   ],
+   "status_bucket": "FAILED",
+   "updated_at": "2026-11-30T20:41:27Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.fringe@PrompTugal.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKaYmvvH9W9jBkyyHE",
+     "state": "archived",
+     "updated_at": "2026-11-26T02:12:23Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-26T02:12:23Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.helm@dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMrS4XKpxUPGCj2Yhf",
+     "state": "archived",
+     "updated_at": "2026-11-25T23:09:45Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-25T23:09:45Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.observability-sw@SovereignWebsite.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJLxxCM4FYbD8NdRvQV",
+     "state": "archived",
+     "updated_at": "2026-11-30T08:14:28Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-30T08:14:28Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.onboarding@SovereignWebsite.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJL9nXnBiLGoiXLGM2N",
+     "state": "archived",
+     "updated_at": "2026-11-30T16:08:55Z"
+    }
+   ],
+   "status_bucket": "FAILED",
+   "updated_at": "2026-11-30T16:08:55Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.router@dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJ742C2CdXXkrRs1Zq",
+     "state": "archived",
+     "updated_at": "2026-11-30T18:47:57Z"
+    }
+   ],
+   "status_bucket": "FAILED",
+   "updated_at": "2026-11-30T18:47:57Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.social@SovereignWebsite.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJMyN2aLFYQ5HJR3HqP",
+     "state": "archived",
+     "updated_at": "2026-12-01T00:30:53Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-12-01T00:30:53Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.strategy@dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJKwZL7zgYhVwDosQsT",
+     "state": "archived",
+     "updated_at": "2026-11-25T23:18:25Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-25T23:18:25Z",
+   "model": "opus",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.studio@SovereignWebsite.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJe27HT4pDaUAkSFEi",
+     "state": "archived",
+     "updated_at": "2026-11-30T20:18:20Z"
+    }
+   ],
+   "status_bucket": "FAILED",
+   "updated_at": "2026-11-30T20:18:20Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.swarm@PrompTugal.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJNB2WPgCAvU2KSmRmY",
+     "state": "archived",
+     "updated_at": "2026-11-26T02:15:51Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-26T02:15:51Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  },
+  {
+   "agent": "cl-6.website@sgit.dinis",
+   "cell": "none",
+   "class": "ARCHIVED/REPLACED",
+   "live_session": null,
+   "older_sessions": [
+    {
+     "id": "session_016CrbJJBxxMtZtCXzFBB9Nf",
+     "state": "archived",
+     "updated_at": "2026-11-27T01:43:31Z"
+    }
+   ],
+   "status_bucket": "COMPLETED",
+   "updated_at": "2026-11-27T01:43:31Z",
+   "model": "sonnet",
+   "working_on": "none (no live session)",
+   "waits_on": "n/a"
+  }
+ ]
+}

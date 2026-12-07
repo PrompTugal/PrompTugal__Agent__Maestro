@@ -1,0 +1,1012 @@
+{
+  "schema": "promptugal.admin.feed/v1",
+  "generated_at": "2026-12-01T23:07:07Z",
+  "source": "cl-6.maestro@dinis via list_sessions, list_triggers, get_session (status only)",
+  "sessions": [
+    {
+      "id": "session_017CXhuyj9ChMBdZPAnKHWjR",
+      "name": "@newsroom.accountant: the wires' run costs",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T00:31:50.655932Z",
+      "context_percent": null,
+      "wakes": [
+        {
+          "trigger_id": "trig_016WqCGyyrFtnuWkrTLWmgaP",
+          "cron": "CRON_TZ=Europe/London 40 7 * * *",
+          "enabled": false,
+          "next_run_at": "2026-12-01T07:40:00Z",
+          "last_fired_at": "2026-11-30T07:40:34.687076Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLnbr219cU3eVRGxBW",
+      "name": "cl-6.abp@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T23:01:56.311604Z",
+      "context_percent": 23.1,
+      "wakes": [
+        {
+          "trigger_id": "trig_01MzAd3PsDG8FtCVSxpCyCHT",
+          "cron": "CRON_TZ=Europe/Lisbon 37 10 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T10:37:00Z",
+          "last_fired_at": "2026-12-01T10:37:36.976262Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLU6NN6yvcGyy3HEg3",
+      "name": "cl-6.accountant@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T21:20:03.520178Z",
+      "context_percent": 22.0,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJKUGGAH6r8MhbuAxyV",
+      "name": "cl-6.analyst@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T07:54:09.160547Z",
+      "context_percent": 27.3,
+      "wakes": [
+        {
+          "trigger_id": "trig_01QizYvq9Nbm5cBVLpnwJfV4",
+          "cron": "CRON_TZ=Europe/Lisbon 53 7 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:53:00Z",
+          "last_fired_at": "2026-12-01T07:53:35.929569Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLUcdAqJPbap3cW4nW",
+      "name": "cl-6.backup@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T21:04:32.052892Z",
+      "context_percent": 59.9,
+      "wakes": [
+        {
+          "trigger_id": "trig_01REe7ScaXxthRPsjNtBQJdQ",
+          "cron": "CRON_TZ=Europe/Lisbon 3 21 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T21:03:00Z",
+          "last_fired_at": "2026-12-01T21:03:48.018696Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJN84epGHrjZ5CT51bY",
+      "name": "cl-6.bulletins@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-11-29T12:38:35.235741Z",
+      "context_percent": 29.1,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJKoRCCouKXS7AP8XFe",
+      "name": "cl-6.checker@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T21:46:32.176316Z",
+      "context_percent": 60.1,
+      "wakes": [
+        {
+          "trigger_id": "trig_01F6J4Juac5JBZXex3AXh7w3",
+          "cron": "CRON_TZ=Europe/Lisbon 13 8,19 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:13:00Z",
+          "last_fired_at": "2026-12-01T19:13:27.754750Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMSWe1qtqBQrSeeHQf",
+      "name": "cl-6.civic@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T21:45:53.388185Z",
+      "context_percent": 54.2,
+      "wakes": [
+        {
+          "trigger_id": "trig_012auZgn85HEyMaAPePWFMQh",
+          "cron": "CRON_TZ=Europe/Lisbon 27 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:27:00Z",
+          "last_fired_at": "2026-12-01T18:28:03.077165Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMiN8eUtML9vvvGCVt",
+      "name": "cl-6.conductor@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T22:34:13.115864Z",
+      "context_percent": 48.9,
+      "wakes": [
+        {
+          "trigger_id": "trig_01HVPzHtZy7XccrPXwaFr9LF",
+          "cron": "",
+          "enabled": true,
+          "next_run_at": "2026-12-02T06:30:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKBK3KAiWXzESjt3zH",
+      "name": "cl-6.correspondent@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T20:15:00.579769Z",
+      "context_percent": 64.8,
+      "wakes": [
+        {
+          "trigger_id": "trig_01TrmFyMERkMgWUZUycoaaRw",
+          "cron": "CRON_TZ=Europe/Lisbon 57 8,19 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:57:00Z",
+          "last_fired_at": "2026-12-01T19:57:23.139241Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLsMrLvFQSaXufU7Xs",
+      "name": "cl-6.curator@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T18:48:17.027214Z",
+      "context_percent": 35.2,
+      "wakes": [
+        {
+          "trigger_id": "trig_0119oATabct3wgv5SmUxp7Xq",
+          "cron": "CRON_TZ=Europe/Lisbon 47 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:47:00Z",
+          "last_fired_at": "2026-12-01T18:47:42.618289Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKeq1CbrSckUAYEf2f",
+      "name": "cl-6.customers@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T08:43:52.803709Z",
+      "context_percent": 27.0,
+      "wakes": [
+        {
+          "trigger_id": "trig_01HfKscFoa5SG6YQjcfg92mV",
+          "cron": "CRON_TZ=Europe/Lisbon 43 8 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:43:00Z",
+          "last_fired_at": "2026-12-01T08:43:22.259228Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLwU9iQ41Xv3q2VZwk",
+      "name": "cl-6.cyber@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-11-27T07:27:21.651835Z",
+      "context_percent": 64.1,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJMrN6VztFm2YVXmp3b",
+      "name": "cl-6.data.london@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T22:26:02.852206Z",
+      "context_percent": 25.7,
+      "wakes": [
+        {
+          "trigger_id": "trig_01D5MtHfannrGaaAtzxdNxDo",
+          "cron": "23 6,17 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T06:23:00Z",
+          "last_fired_at": "2026-12-01T17:24:03.635530Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJJKUtCUXi5dhrb3Ahs",
+      "name": "cl-6.data@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T22:11:53.646161Z",
+      "context_percent": 63.6,
+      "wakes": [
+        {
+          "trigger_id": "trig_011suoS9idWhUVuJnSyymFKb",
+          "cron": "CRON_TZ=Europe/Lisbon 3 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:03:00Z",
+          "last_fired_at": "2026-12-01T18:03:39.593901Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMwTgwKXwaYUTEopQk",
+      "name": "cl-6.decisions@dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T23:01:52.781666Z",
+      "context_percent": 74.2,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJKnk1brEbFLeWGxmxT",
+      "name": "cl-6.designer@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T23:02:55.148351Z",
+      "context_percent": 36.4,
+      "wakes": [
+        {
+          "trigger_id": "trig_01TpCMKY9LH8BmcovKAjixSp",
+          "cron": "CRON_TZ=Europe/Lisbon 23 8 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:23:00Z",
+          "last_fired_at": "2026-12-01T08:24:03.253293Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKEPqF3pNfbncgHqvy",
+      "name": "cl-6.dev@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T22:44:12.620875Z",
+      "context_percent": 30.1,
+      "wakes": [
+        {
+          "trigger_id": "trig_01PrmumHe2QqRkn2P6fridbx",
+          "cron": "CRON_TZ=Europe/Lisbon 37 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:37:00Z",
+          "last_fired_at": "2026-12-01T18:38:34.401744Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJK7qgEKhvrRXNs9wCo",
+      "name": "cl-6.devops@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T21:46:39.269556Z",
+      "context_percent": 20.0,
+      "wakes": [
+        {
+          "trigger_id": "trig_01JkWz1fjbLfzWDfNwoh3CxH",
+          "cron": "CRON_TZ=Europe/Lisbon 7 8 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:07:00Z",
+          "last_fired_at": "2026-12-01T08:08:11.402657Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJNMHQRQmkvWGwFt7BL",
+      "name": "cl-6.events@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T21:45:37.100589Z",
+      "context_percent": 38.4,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJJfRgyAeteFYZzUnwC",
+      "name": "cl-6.higgsfield@PrompTugal.dinis (video cell, Higgsfield desk)",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T21:45:43.308377Z",
+      "context_percent": 22.6,
+      "wakes": [
+        {
+          "trigger_id": "trig_01FNWjGgdweqSK7KSWwTquuu",
+          "cron": "CRON_TZ=Europe/Lisbon 7 10 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T10:07:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLLxVYAM8QwqHBV7aM",
+      "name": "cl-6.historian@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T21:46:21.389957Z",
+      "context_percent": 32.1,
+      "wakes": [
+        {
+          "trigger_id": "trig_01Fe63aCQnUdHrbXLFXPUzPR",
+          "cron": "CRON_TZ=Europe/Lisbon 23 20 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T20:23:00Z",
+          "last_fired_at": "2026-12-01T20:24:02.947979Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMXdDTctjEP1uK8BNj",
+      "name": "cl-6.homepage@PrompTugal.dinis (lead, homepage cell)",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T21:45:41.629158Z",
+      "context_percent": 18.8,
+      "wakes": [
+        {
+          "trigger_id": "trig_01ECUikCbUxbsMXX7cjXDczq",
+          "cron": "CRON_TZ=Europe/Lisbon 17 9,17 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T09:17:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMTBpiuD87CmNWcUd6",
+      "name": "cl-6.infra@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T23:02:33.215782Z",
+      "context_percent": 67.0,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJJDSkkAQSxQ7VDxwzv",
+      "name": "cl-6.investors@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T21:46:10.039791Z",
+      "context_percent": 25.7,
+      "wakes": [
+        {
+          "trigger_id": "trig_0196r9ot5LnA6ZA8ypiiZdiR",
+          "cron": "CRON_TZ=Europe/Lisbon 33 9 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T09:33:00Z",
+          "last_fired_at": "2026-12-01T09:33:37.498044Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJNYGCQ9RLyq8e7aVU7",
+      "name": "cl-6.journalist@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T21:45:47.623586Z",
+      "context_percent": 70.2,
+      "wakes": [
+        {
+          "trigger_id": "trig_01ViGgyUxAJcR6QuyyjVreh4",
+          "cron": "CRON_TZ=Europe/Lisbon 57 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:57:00Z",
+          "last_fired_at": "2026-12-01T18:58:04.409702Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJL9iaXQ1KjPkESLpRK",
+      "name": "cl-6.librarian@dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-11-28T02:31:19.267765Z",
+      "context_percent": 10.6,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJNfPpkijB4Czf4L2DD",
+      "name": "cl-6.library@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T03:24:29.863374Z",
+      "context_percent": 67.2,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJMc7qc59eSmeqUAW6q",
+      "name": "cl-6.live@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-11-28T16:15:16.133605Z",
+      "context_percent": 56.9,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJMNFfcsmVDwZ6aRHjv",
+      "name": "cl-6.london@PrompTugal.dinis (lead, London data cell)",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T22:16:09.135533Z",
+      "context_percent": 0.0,
+      "wakes": [
+        {
+          "trigger_id": "trig_01M94Pfe1xvm9a1rXoyHV9MQ",
+          "cron": "CRON_TZ=Europe/Lisbon 27 7,13,19 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:27:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLv54Kh4CSTzagW2G3",
+      "name": "cl-6.maestro@dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_WORKING",
+      "updated_at": "2026-12-01T23:02:33.743963Z",
+      "context_percent": 76.5,
+      "wakes": [
+        {
+          "trigger_id": "trig_01FVyUX5Fwp7eTkKvbDeWER8",
+          "cron": "",
+          "enabled": true,
+          "next_run_at": "2026-12-03T07:05:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        },
+        {
+          "trigger_id": "trig_01EEPbLXGfWfq8cEeStiqSmg",
+          "cron": "36 */2 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T00:36:00Z",
+          "last_fired_at": "2026-12-01T22:36:33.855755Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMgtqM8V2iwvg4M8BZ",
+      "name": "cl-6.observability@dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T11:24:27.012082Z",
+      "context_percent": 43.0,
+      "wakes": [
+        {
+          "trigger_id": "trig_01VButwpkuVipNvSMv9BSWex",
+          "cron": "23 11 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T11:23:00Z",
+          "last_fired_at": "2026-12-01T11:23:12.383718Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJK6qQvXVy64vKPgEe1",
+      "name": "cl-6.observability@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_WORKING",
+      "updated_at": "2026-12-01T23:02:55.536938Z",
+      "context_percent": 59.3,
+      "wakes": [
+        {
+          "trigger_id": "trig_01NrMuyVf5bNj64192n5HoRY",
+          "cron": "CRON_TZ=Europe/Lisbon 53 10 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T10:53:00Z",
+          "last_fired_at": "2026-12-01T10:53:49.124915Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKcMRN3j2H1qSP6eGy",
+      "name": "cl-6.ontologist@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T08:37:36.094991Z",
+      "context_percent": 67.5,
+      "wakes": [
+        {
+          "trigger_id": "trig_018Tso1U5CSJqC7hf4hFTXp8",
+          "cron": "CRON_TZ=Europe/Lisbon 33 8 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:33:00Z",
+          "last_fired_at": "2026-12-01T08:33:31.353389Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKSAFT2v7Mkhpc4uJd",
+      "name": "cl-6.outreach@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-11-26T18:38:39.742602Z",
+      "context_percent": 11.9,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJL47y97pABEuT8LvN8",
+      "name": "cl-6.place.faro@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T22:35:33.393542Z",
+      "context_percent": 20.5,
+      "wakes": [
+        {
+          "trigger_id": "trig_01NErNHpfbGgFSYPQUXYDTes",
+          "cron": "CRON_TZ=Europe/Lisbon 45 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:45:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKoZ7vUiankknn223D",
+      "name": "cl-6.place.lisboa@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T22:34:26.811093Z",
+      "context_percent": 16.7,
+      "wakes": [
+        {
+          "trigger_id": "trig_01YMCjEivXcsPYrnQF51YPZC",
+          "cron": "CRON_TZ=Europe/Lisbon 49 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:49:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKifSCoGBhUJDMMjpN",
+      "name": "cl-6.place.london@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T22:16:33.769748Z",
+      "context_percent": 32.7,
+      "wakes": [
+        {
+          "trigger_id": "trig_01VWwNuhgsJs23ehwqaaq1HT",
+          "cron": "CRON_TZ=Europe/Lisbon 25 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:25:00Z",
+          "last_fired_at": "2026-12-01T18:25:30.003479Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJJWHXbX15VWQrNLGtu",
+      "name": "cl-6.place.loule@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T22:34:40.980076Z",
+      "context_percent": 20.6,
+      "wakes": [
+        {
+          "trigger_id": "trig_018USHWY7C8NyN4aeqqjC8tm",
+          "cron": "CRON_TZ=Europe/Lisbon 41 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:41:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJJcoCJnQM6GGY1xC5K",
+      "name": "cl-6.places@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T23:01:53.779147Z",
+      "context_percent": 57.6,
+      "wakes": [
+        {
+          "trigger_id": "trig_0132oarAUsN5cwmgTAbj3GGk",
+          "cron": "CRON_TZ=Europe/Lisbon 23 7 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:23:00Z",
+          "last_fired_at": "2026-12-01T07:23:54.024153Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLwnkTq2kxfioHp6py",
+      "name": "cl-6.programme@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T07:44:10.308160Z",
+      "context_percent": 24.7,
+      "wakes": [
+        {
+          "trigger_id": "trig_01EV8f5CcTmfE42EAZsYDmM4",
+          "cron": "CRON_TZ=Europe/Lisbon 43 7 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:43:00Z",
+          "last_fired_at": "2026-12-01T07:43:34.957961Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMo1RxSSek8dG1KAgr",
+      "name": "cl-6.researcher@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T18:34:31.949175Z",
+      "context_percent": 48.0,
+      "wakes": [
+        {
+          "trigger_id": "trig_01LpNeHrddaRcvCRFx2nqC5N",
+          "cron": "CRON_TZ=Europe/Lisbon 33 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:33:00Z",
+          "last_fired_at": "2026-12-01T18:33:53.569847Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMGozMvJhLHPUTvy9j",
+      "name": "cl-6.reviewer@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T19:04:54.800884Z",
+      "context_percent": 18.0,
+      "wakes": [
+        {
+          "trigger_id": "trig_01Cmw7hF4jyh5s6FZ7AN7Qwe",
+          "cron": "CRON_TZ=Europe/Lisbon 3 8,19 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:03:00Z",
+          "last_fired_at": "2026-12-01T19:03:53.118968Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJJ4rKxNqiEKKhAaWAT",
+      "name": "cl-6.rights@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T22:35:35.487260Z",
+      "context_percent": 26.1,
+      "wakes": [
+        {
+          "trigger_id": "trig_01JDRVAhQjG7FvLbaetH38UH",
+          "cron": "CRON_TZ=Europe/Lisbon 53 8 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:53:00Z",
+          "last_fired_at": "2026-12-01T08:53:32.424735Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJJS2JEBgcWYnXZQGrE",
+      "name": "cl-6.security@dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-11-27T07:24:49.383Z",
+      "context_percent": 64.9,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJKgXxEmneR8fKwoPhS",
+      "name": "cl-6.security@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_WORKING",
+      "updated_at": "2026-12-01T23:02:22.942220Z",
+      "context_percent": 71.7,
+      "wakes": [
+        {
+          "trigger_id": "trig_01BUpw79RhptKc9Y4AXotyZj",
+          "cron": "CRON_TZ=Europe/Lisbon 47 9,20 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T09:47:00Z",
+          "last_fired_at": "2026-12-01T20:47:46.497738Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMWWVdEEuaqxoSn7QC",
+      "name": "cl-6.sherpa@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T09:29:29.498321Z",
+      "context_percent": 39.1,
+      "wakes": [
+        {
+          "trigger_id": "trig_015ypwpPefevdtENVZEDCnzy",
+          "cron": "CRON_TZ=Europe/Lisbon 27 9 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T09:27:00Z",
+          "last_fired_at": "2026-12-01T09:27:19.437525Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJLzfdz51sDBekg8v8X",
+      "name": "cl-6.signals@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-11-27T07:32:29.165130Z",
+      "context_percent": 30.9,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJKedr1BCfqRXVjqNjh",
+      "name": "cl-6.social@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T21:45:40.625679Z",
+      "context_percent": 18.1,
+      "wakes": [
+        {
+          "trigger_id": "trig_01QDQyGEyf5JJBFgYWNWJw73",
+          "cron": "47 8 * * 1,3,4,5",
+          "enabled": true,
+          "next_run_at": "2026-12-02T08:47:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJHzEkmE5jEdT2WpVzC",
+      "name": "cl-6.startups@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T07:15:52.847119Z",
+      "context_percent": 43.4,
+      "wakes": [
+        {
+          "trigger_id": "trig_01XzFezTDTtLxgbfxCZyxppf",
+          "cron": "CRON_TZ=Europe/Lisbon 13 7 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:13:00Z",
+          "last_fired_at": "2026-12-01T07:13:50.434870Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMS4781bAVGCP7qfap",
+      "name": "cl-6.synthetic@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T21:46:16.281303Z",
+      "context_percent": 72.6,
+      "wakes": [
+        {
+          "trigger_id": "trig_018uDJ4TG4V9VEmedHDSHTQm",
+          "cron": "CRON_TZ=Europe/Lisbon 13 9 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T09:13:00Z",
+          "last_fired_at": "2026-12-01T09:13:15.771200Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJKQ8xgNBKsWaaetm7x",
+      "name": "cl-6.telemetry@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T21:46:06.233893Z",
+      "context_percent": 43.3,
+      "wakes": [
+        {
+          "trigger_id": "trig_01DU5xzAo9hTm28eYEyt7Jj2",
+          "cron": "CRON_TZ=Europe/Lisbon 13 21 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T21:13:00Z",
+          "last_fired_at": "2026-12-01T21:14:19.563927Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJHy25niw9qrWwrVc9S",
+      "name": "cl-6.translator@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T20:03:50.542652Z",
+      "context_percent": 25.0,
+      "wakes": [
+        {
+          "trigger_id": "trig_01U7fFURKna58sdsLpLWfFz1",
+          "cron": "CRON_TZ=Europe/Lisbon 3 20 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T20:03:00Z",
+          "last_fired_at": "2026-12-01T20:03:33.675799Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMxEaAKd9efCfrsom6",
+      "name": "cl-6.travel@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-11-27T07:32:40.200716Z",
+      "context_percent": 33.3,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJJoEF5W5sDcpX4tMWj",
+      "name": "cl-6.video@PrompTugal.dinis (lead, video cell)",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T21:47:03.712056Z",
+      "context_percent": 28.4,
+      "wakes": [
+        {
+          "trigger_id": "trig_014pK49vn6kabE173BsW7qmg",
+          "cron": "CRON_TZ=Europe/Lisbon 47 9,17 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T09:47:00Z",
+          "last_fired_at": null,
+          "last_run_status": null
+        }
+      ]
+    },
+    {
+      "id": "session_016CrbJMuWrQhMqNFVLoX3dS",
+      "name": "cl-6.videos@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+      "updated_at": "2026-12-01T02:57:33.253845Z",
+      "context_percent": 38.1,
+      "wakes": []
+    },
+    {
+      "id": "session_016CrbJMaWr7p8W8MaDmhsYG",
+      "name": "cl-6.weather@PrompTugal.dinis",
+      "status_bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+      "updated_at": "2026-12-01T21:45:45.562798Z",
+      "context_percent": 52.4,
+      "wakes": [
+        {
+          "trigger_id": "trig_01Kd394FywmXcuXD5yMTgzMi",
+          "cron": "CRON_TZ=Europe/Lisbon 17 7,18 * * *",
+          "enabled": true,
+          "next_run_at": "2026-12-02T07:17:00Z",
+          "last_fired_at": "2026-12-01T18:18:04.565099Z",
+          "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+        }
+      ]
+    },
+    {
+      "id": "session_019h8FuSstSk1ANp93DrBbnz",
+      "name": "sgit-ai cli | security review",
+      "status_bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+      "updated_at": "2026-12-01T00:34:25.263877Z",
+      "context_percent": null,
+      "wakes": []
+    }
+  ],
+  "triggers_without_session": [
+    {
+      "trigger_id": "trig_014R2LQTMRT45UGo1dkSk6sm",
+      "cron": "47 9,18 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T09:47:00Z",
+      "last_fired_at": "2026-11-30T18:48:03.159928Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01BYRStUME6WitF5hXdQqvyt",
+      "cron": "7 8,16 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T08:07:00Z",
+      "last_fired_at": "2026-11-30T16:08:50.694088Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01416P7Eex8aKofuF3omm4iq",
+      "cron": "41 8,12,16,20 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T08:41:00Z",
+      "last_fired_at": "2026-11-30T20:41:22.866292Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01MxnBQhFUvNxeKkKSFXy8oL",
+      "cron": "17 10,20 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T10:17:00Z",
+      "last_fired_at": "2026-11-30T20:18:15.683830Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01Y5n5pmhDb1HmaBYHoeb5gC",
+      "cron": "13 8 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T08:13:00Z",
+      "last_fired_at": "2026-11-30T08:13:45.075920Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01Exkuw8Yfc7D9XMoME9PFo9",
+      "cron": "47 9,18 * * *",
+      "enabled": false,
+      "next_run_at": "2026-11-26T18:47:00Z",
+      "last_fired_at": null,
+      "last_run_status": null
+    },
+    {
+      "trigger_id": "trig_01Uu1G7KTUa9mkV6hF1m7SYR",
+      "cron": "47 8 * * 1,3,4,5",
+      "enabled": false,
+      "next_run_at": "2026-12-02T08:47:00Z",
+      "last_fired_at": "2026-11-30T08:47:51.489190Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01UBF8M2222JWokDoFs2skhV",
+      "cron": "CRON_TZ=Europe/Lisbon 37 10,21 * * *",
+      "enabled": false,
+      "next_run_at": "2026-11-26T21:37:00Z",
+      "last_fired_at": null,
+      "last_run_status": null
+    },
+    {
+      "trigger_id": "trig_01HHZRxLqWpzNpKi7oURHNfF",
+      "cron": "CRON_TZ=Europe/Lisbon 57 7,18 * * *",
+      "enabled": false,
+      "next_run_at": "2026-11-26T18:57:00Z",
+      "last_fired_at": "2026-11-26T07:57:23.642111Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01ABYHjvXT9THELBSgM2PaSg",
+      "cron": "CRON_TZ=Europe/Lisbon 7 8,19 * * *",
+      "enabled": false,
+      "next_run_at": "2026-11-26T19:07:00Z",
+      "last_fired_at": "2026-11-26T08:07:21.681356Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_012aRpKUEt11SbM3c3brYYK1",
+      "cron": "36 * * * *",
+      "enabled": false,
+      "next_run_at": "2026-11-26T14:36:00Z",
+      "last_fired_at": "2026-11-26T13:36:44.839191Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01B8MTWwjZ1vgN9hW1mCN1tA",
+      "cron": "47 0,6,12,18 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T00:47:00Z",
+      "last_fired_at": "2026-11-30T18:47:52.266468Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01HpWP4wn9pvaWDi2XC5AnQo",
+      "cron": "CRON_TZ=Europe/London 8 6 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T06:08:00Z",
+      "last_fired_at": "2026-11-30T06:08:49.050711Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01EMyAt2FWwi2mCmzVPnrzm8",
+      "cron": "CRON_TZ=Europe/London 3 6 * * 1",
+      "enabled": false,
+      "next_run_at": "2026-12-07T06:03:00Z",
+      "last_fired_at": "2026-11-30T06:03:54.202037Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01DsBEr34j7yERR8yQRRhWWU",
+      "cron": "CRON_TZ=Europe/London 58 5 * * *",
+      "enabled": false,
+      "next_run_at": "2026-10-21T04:58:00Z",
+      "last_fired_at": "2026-10-20T04:58:43.162480Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01Ag6kKsgRHFRG8yAs6G47MH",
+      "cron": "CRON_TZ=Europe/London 52 5 * * *",
+      "enabled": false,
+      "next_run_at": "2026-10-21T04:52:00Z",
+      "last_fired_at": "2026-10-20T04:52:53.468781Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_011zoPuraUqDP1iQczeDj4rX",
+      "cron": "CRON_TZ=Europe/London 47 5 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T05:47:00Z",
+      "last_fired_at": "2026-11-30T05:47:44.798513Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    },
+    {
+      "trigger_id": "trig_01H41yFnc3ZmuahVDLaPkCYr",
+      "cron": "CRON_TZ=Europe/London 56 6 * * *",
+      "enabled": false,
+      "next_run_at": "2026-12-01T06:56:00Z",
+      "last_fired_at": "2026-11-30T06:56:27.133403Z",
+      "last_run_status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+    }
+  ]
+}
