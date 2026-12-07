@@ -1,0 +1,43 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.platform.f",
+ "cell_repository": "PrompTugal/AgileCell__Platform__Infra",
+ "lead": "cl-6.infra@PrompTugal.dinis",
+ "members": [
+  "cl-6.dev@PrompTugal.dinis",
+  "cl-6.dev.ios@PrompTugal.dinis",
+  "cl-6.observability@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.infra@PrompTugal.dinis",
+   "role": "lead",
+   "state": "DUPLICATE",
+   "working_on": "recording the first wave in now.md and pushing; #63 archive waits on cl-6.dev's strip",
+   "last_active": "2026-12-07T00:30:18Z"
+  },
+  {
+   "agent": "cl-6.dev@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "archive patch (#63) held by the Edition freeze",
+   "last_active": "2026-12-06T10:54:41Z"
+  },
+  {
+   "agent": "cl-6.dev.ios@PrompTugal.dinis",
+   "role": "member",
+   "state": "DORMANT",
+   "working_on": "push blocked on GitHub access",
+   "last_active": "2026-12-04T15:11:21Z"
+  },
+  {
+   "agent": "cl-6.observability@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "unknown",
+   "last_active": "2026-12-06T10:55:43Z"
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead"
+}

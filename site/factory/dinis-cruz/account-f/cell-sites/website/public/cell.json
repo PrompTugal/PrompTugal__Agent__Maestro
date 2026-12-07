@@ -1,0 +1,43 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.website.f",
+ "cell_repository": "PrompTugal/AgileCell__Sites__Website",
+ "lead": "cl-6.website@PrompTugal.dinis",
+ "members": [
+  "cl-6.website.dev@PrompTugal.dinis",
+  "cl-6.website.designer@PrompTugal.dinis",
+  "cl-6.homepage@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.website@PrompTugal.dinis",
+   "role": "lead",
+   "state": "ACTIVE",
+   "working_on": "building home v2 (option A); strap wording pending",
+   "last_active": "2026-12-07T00:28:44Z"
+  },
+  {
+   "agent": "cl-6.website.dev@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "reading security's 7 conditions; next, decisions record format",
+   "last_active": "2026-12-07T00:28:35Z"
+  },
+  {
+   "agent": "cl-6.website.designer@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "home v5.1 delivered; C2PA raw-image rule recorded (d563d88)",
+   "last_active": "2026-12-05T16:21:44Z"
+  },
+  {
+   "agent": "cl-6.homepage@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "images cell started; data band with cl-6.website; IPMA and Tavira answers for Dinis",
+   "last_active": "2026-12-06T17:17:44Z"
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead"
+}

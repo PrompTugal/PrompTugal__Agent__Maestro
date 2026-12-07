@@ -1,0 +1,51 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.newsroom.f",
+ "cell_repository": "PrompTugal/AgileCell__News__Newsroom",
+ "lead": "cl-6.editor@PrompTugal.dinis",
+ "members": [
+  "cl-6.newsroom.dev@PrompTugal.dinis",
+  "cl-6.newsroom.designer@PrompTugal.dinis",
+  "cl-6.vault@PrompTugal.dinis",
+  "cl-6.chatgpt@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.editor@PrompTugal.dinis",
+   "role": "lead",
+   "state": "ACTIVE",
+   "working_on": "30 stories live; s32 update live (website 98d22c1); next, stories on government data feeds",
+   "last_active": "2026-12-06T18:21:17Z"
+  },
+  {
+   "agent": "cl-6.newsroom.dev@PrompTugal.dinis",
+   "role": "member",
+   "state": "DORMANT",
+   "working_on": "commits 97e30a4 and 1ed0e4d pushed; security passed (2f087a7)",
+   "last_active": "2026-12-03T12:07:10Z"
+  },
+  {
+   "agent": "cl-6.newsroom.designer@PrompTugal.dinis",
+   "role": "member",
+   "state": "DORMANT",
+   "working_on": "security verified a5d8e17 and f9ec669",
+   "last_active": "2026-12-03T12:06:24Z"
+  },
+  {
+   "agent": "cl-6.vault@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "needs Dinis's word in newsroom's session to pin its key (cc12711)",
+   "last_active": "2026-12-07T00:28:09Z"
+  },
+  {
+   "agent": "cl-6.chatgpt@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "interacts with ChatGPT and owns the review brief; home PrompTugal__Agent__ChatGPT (IaC #69)",
+   "last_active": ""
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead"
+}

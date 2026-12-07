@@ -65,7 +65,7 @@
    "follow_up": [
     "designer layout: fold agents and data, page is very long",
     "glob text \"content/about/**\" renders a stray \"**\"",
-    "Vicky's team needs a real feed",
+    "the other team needs a real feed",
     "refresh is twice a day (snapshot at release and wake)"
    ]
   },

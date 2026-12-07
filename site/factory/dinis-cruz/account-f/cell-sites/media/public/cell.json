@@ -1,0 +1,35 @@
+{
+ "schema": "agile-cells/cell-site/v0",
+ "cell": "cell.media.f",
+ "cell_repository": "PrompTugal/AgileCell__Media__PrompTugal-Images",
+ "lead": "cl-6.images@PrompTugal.dinis",
+ "members": [
+  "cl-6.images.genai@PrompTugal.dinis",
+  "cl-6.vault@PrompTugal.dinis"
+ ],
+ "agents": [
+  {
+   "agent": "cl-6.images@PrompTugal.dinis",
+   "role": "lead",
+   "state": "ACTIVE",
+   "working_on": "decision pages to go on newsroom admin with a vault; signing word still needed",
+   "last_active": "2026-12-07T00:28:12Z"
+  },
+  {
+   "agent": "cl-6.images.genai@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "s27 PNG hashes and job id sent; sidecars written, nothing committed or pushed",
+   "last_active": "2026-12-07T00:27:59Z"
+  },
+  {
+   "agent": "cl-6.vault@PrompTugal.dinis",
+   "role": "member",
+   "state": "ACTIVE",
+   "working_on": "needs Dinis's word in newsroom's session to pin its key (cc12711)",
+   "last_active": "2026-12-07T00:28:09Z"
+  }
+ ],
+ "source": "7 Dec 2026, from the account F inventory of 00:34Z and the maestro's start prompt (gen 13)",
+ "kept_by": "the cell lead"
+}

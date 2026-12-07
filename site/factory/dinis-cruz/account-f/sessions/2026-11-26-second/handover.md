@@ -1,6 +1,6 @@
 # Handover: cl-6.maestro's second session (26 Nov 2026, 13:43 to 17:40 UTC)
 
-Session https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3, key signing sha256:e4d19ee9e1180130. Written at 17:40 UTC at 55.7% of the context window. Read with: restart.md, now.md (the "Waits on Dinis" lists at the top), learnings.md (26 Nov entries), sessions.json, cost-events.json, pending-wakes.md, decisions/ (five records from 26 Nov), plans/, start-prompts/vicky-conductor.md.
+Session https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3, key signing sha256:e4d19ee9e1180130. Written at 17:40 UTC at 55.7% of the context window. Read with: restart.md, now.md (the "Waits on Dinis" lists at the top), learnings.md (26 Nov entries), sessions.json, cost-events.json, pending-wakes.md, decisions/ (five records from 26 Nov), plans/, start-prompts/other-team-conductor.md.
 
 ## Dinis's standing words from this session
 
@@ -9,7 +9,7 @@ Session https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3, key signing sha
 - Never network access tied to the maestro; data calls belong to the data agent (decisions/2026-11-26-network-capture.md).
 - No role suffix that repeats the @project; plain names.
 - Retitle a replaced session at once ("[ARCHIVED, replaced <date> <time>] <name>") and give Dinis the new link to pin.
-- Visibility into Vicky's team: tools/vicky.py writes vicky.md each hourly wake.
+- Visibility into the other team: tools/other_team.py writes other-team.md each hourly wake.
 
 ## Sessions this session started (all in sessions.json)
 

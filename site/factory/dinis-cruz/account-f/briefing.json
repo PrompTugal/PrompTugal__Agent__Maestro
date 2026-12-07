@@ -6,7 +6,7 @@
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
   "agents_view": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Observability/dev/site/factory/dinis-cruz/account-f/agents.json",
-  "vicky": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/vicky.md",
+  "other_team": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/other-team.md",
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
@@ -411,11 +411,11 @@
    "category": "later"
   },
   {
-   "id": "vicky-n2-n3",
+   "id": "other-team-n2-n3",
    "urgency": "next",
-   "what": "Two findings for Vicky's team on \"Two studies of agent-written code...\" (cl-6.synthetic, PrompTugal__Agent__Synthetic 6d37860): N2 the \"In short\" still says the second paper was read from its abstract only, though the 27 Nov update says full text; N3 the provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. No agent route to her lane.",
-   "where": "Vicky (her journalist-ai and reviewer)",
-   "line": "pass N2 and N3 to Vicky, with PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860)",
+   "what": "Two findings for the other team on \"Two studies of agent-written code...\" (cl-6.synthetic, PrompTugal__Agent__Synthetic 6d37860): N2 the \"In short\" still says the second paper was read from its abstract only, though the 27 Nov update says full text; N3 the provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. No agent route to her lane.",
+   "where": "the other team's lead (her journalist-ai and reviewer)",
+   "line": "pass N2 and N3 to the other team's lead, with PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860)",
    "category": "later"
   },
   {
@@ -487,7 +487,7 @@
    "name": "PrompTugal.news",
    "conductor": "cl-6.conductor@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJMiN8eUtML9vvvGCVt",
-   "state": "41 agents with key and area; London place and data agents new; Vicky's team publishing (S87 at 08:11)"
+   "state": "41 agents with key and area; London place and data agents new; the other team publishing (S87 at 08:11)"
   },
   {
    "name": "PrompTugal editor-in-chief",
@@ -549,8 +549,8 @@
   },
   {
    "date": "2026-11-26",
-   "title": "Unblock Vicky's team; visibility",
-   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-26-unblock-vickys-team.md"
+   "title": "Unblock the other team; visibility",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/decisions/2026-11-26-unblock-other-team.md"
   },
   {
    "date": "2026-11-26",

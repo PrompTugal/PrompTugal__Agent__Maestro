@@ -5,7 +5,7 @@ Written at 02:45 UTC 26 Nov, at 58% of the context window (handover protocol: ab
 ## What this session did
 
 - Joined as f.maestro (24 Nov), renamed cl-6.maestro@dinis (25 Nov); home Site__Agent__Maestro__Claude__6; key sha256:0f5422eb5ca8dcd6 (signing), published here and as f.maestro on the shared Maestro site.
-- Started, at Dinis's word: cl-6.router, cl-6.helm, the decision panel (decisions, security, strategy, accountant; counsel on demand), cl-6.infra and cl-6.conductor (PrompTugal), PrompTugal wave 2 (14 sections), wave 3 (places) and wave 4 (21 roles and Vicky's twins). The conductor started wave 0 (abp) and wave 1 (journalist, dev, security, correspondent). Fringe and swarm archived after their history moved.
+- Started, at Dinis's word: cl-6.router, cl-6.helm, the decision panel (decisions, security, strategy, accountant; counsel on demand), cl-6.infra and cl-6.conductor (PrompTugal), PrompTugal wave 2 (14 sections), wave 3 (places) and wave 4 (21 roles and the other team lead's twins). The conductor started wave 0 (abp) and wave 1 (journalist, dev, security, correspondent). Fringe and swarm archived after their history moved.
 - Rules learnt: twins share their role's repository (only maestro and router get __Claude__6 homes); the conductor starts its team's sessions and wakes; every agent moves its ENTIRE history into its home (history/, PROVENANCE.md, git-log.md); a session's own check refuses add_repo asked by another agent, so the human says one line in that session.
 
 ## Open, and whose
