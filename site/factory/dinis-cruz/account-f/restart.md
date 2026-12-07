@@ -10,6 +10,10 @@
 4a. Route every open line for Dinis through cl-6.decisions first (guidance section 6).
 5. Tell Dinis in a few lines that you have taken over, the link to pin, and what waits on him.
 
+## Home moved 01:05Z 7 Dec
+
+The maestro's home is now PrompTugal/Site__Agent__Maestro (this repository): key 9ca72f0, signers gate 17a927d, snapshot 9b6aff2 (manifest snapshot-manifest.json). SovereignWebsite/Site__Agent__Maestro__Claude__6 is frozen (account F removed from SovereignWebsite by Dinis) and SovereignWebsite/Site__Agent__Maestro is read-only to watch. Open with Dinis: beside or replace for the next wave of Site__Agent__<Role> homes (infra has the list of 18); the new cl-6.decisions session on PrompTugal/Site__Agent__Decisions (decisions cannot attach it in its current session); cell for Site__Agent__ChatGPT (#69 passed by security; recommended Governance__Trust); his check of riskmandate-chatgpt in People and Member privileges. Security is post-reviewing 9b6aff2.
+
 ## Hand-over 00:42Z 7 Dec (twelfth maestro, session_016CrbJNbUBdrASP1X3mRwgr, lineage depth 7 of 8, ~335k of 375k)
 
 Read first: map-2026-12-07.md (clean map), inventory-2026-12-07.json, cells/index.json, onboarding.md, plans/2026-12-07-agile-cells/plan.md, outbox/2026-12-07__to-all-maestros__promptugal-organisation-homes.md, now.md (top).
