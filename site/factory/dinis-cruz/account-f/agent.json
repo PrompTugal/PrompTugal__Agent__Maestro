@@ -12,7 +12,7 @@
   "focus": "Gen 13 (Opus), started by Dinis from the web 01:59Z 7 Dec. Priority (Dinis): recreate everything in the PrompTugal structure and clean up: (1) a site per cell, (2) leavers sweep, (3) setup.json per active agent, (4) Licence to Operate round",
   "waiting_on": [
     {
-      "what": "signers gate fix S-2026-12-07-a (KEYS_URL '' so only site/keys/ count)",
+      "what": "signers gate fix S-2026-12-07-a: commit 390d227 on branch claude/pensive-carson-jv2a6t (approved by decisions under S3; security reviewing); on dev at his yes",
       "who": "Dinis",
       "since": "2026-12-07T01:05Z"
     },
@@ -22,13 +22,13 @@
       "since": "2026-12-07T02:05Z"
     },
     {
-      "what": "hand-over checklist: wake off, key retired, nothing unpushed",
-      "who": "cl-6.maestro gen 12 (session_016CrbJNbUBdrASP1X3mRwgr)",
+      "what": "the wires envelope vaults/2026-12-01__newsroom-wires.sealed is dead (sealed to the seventh maestro's key); revoke its credential at source if still valid (Security 7c1d6ba)",
+      "who": "Dinis",
       "since": "2026-12-07T02:03Z"
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-07T02:05Z",
+  "updated": "2026-12-07T02:06Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -69,6 +69,10 @@
     {
       "at": "2026-12-07T02:03Z",
       "event": "gen 13 session_016CrbJLBDcRJSva2DWpKKvV took over (started by Dinis from the web 01:59Z); own key cl-6.maestro-gen13 7c8e0fb after Security 1f4f858; heartbeat trig_017V3LyZATDJAQgsJ3muR7nc; gen 12 asked to disable trig_01N8dKR67U3RZi5a4LVj3qpc and retire its key"
+    },
+    {
+      "at": "2026-12-07T02:03Z",
+      "event": "gen 12 checklist done (wake off, key retired 5f8ab38, nothing unpushed); archived by gen 13"
     }
   ],
   "wake": "trig_017V3LyZATDJAQgsJ3muR7nc (heartbeat 36 */4; real-time mode, modes.md)",
