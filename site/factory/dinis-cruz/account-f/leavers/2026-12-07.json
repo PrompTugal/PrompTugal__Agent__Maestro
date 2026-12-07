@@ -3,7 +3,7 @@
  "made": "2026-12-07",
  "by": "cl-6.maestro@dinis gen 13 (session_016CrbJLBDcRJSva2DWpKKvV)",
  "source": "inventory-2026-12-07.json (00:34Z); shape: cl-8.jml leaver draft (SovereignWebsite/Site__Agent__Maestro, site/factory/dinis-cruz/cl-8/jml-drafts/leaver.md)",
- "state": "DRAFT: no session is archived until Dinis gives his go on this list (leaver.md, maestro step 2), then one by one: retitle, wakes off, keys retired, archive",
+ "state": "APPROVED by Dinis (event 09bca440, 02:08:38Z, in the maestro's session: \"yes, archive the leavers list as proposed\"; recorded by decisions b52007b). Keys retired by this batch record at 2026-12-07T02:12:12Z (security's route, 02:11Z); archive after security passes it, one at a time, wakes off first. The 11 for their cell lead are not in this batch.",
  "order": [
   "agent (if it can still commit): state saved, successor or 'none, wound down', key retired, run report",
   "maestro: retitle '[archived] <title>, <note>'",
@@ -35,7 +35,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
   {
    "agent": "cl-6.decisions@dinis",
@@ -54,7 +55,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
   {
    "agent": "cl-6.library@PrompTugal.dinis",
@@ -73,7 +75,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
   {
    "agent": "cl-6.library@PrompTugal.dinis",
@@ -92,7 +95,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
   {
    "agent": "cl-6.library@PrompTugal.dinis",
@@ -111,7 +115,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "none retired: the agent's current key belongs to its live session (ACTIVE); this older session's key, if any, was superseded at its replacement"
   },
   {
    "agent": "cl-6.infra@PrompTugal.dinis",
@@ -130,7 +135,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "none retired: the agent's current key belongs to its live session (DUPLICATE); this older session's key, if any, was superseded at its replacement"
   },
   {
    "agent": "cl-6.security@PrompTugal.dinis",
@@ -149,7 +155,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "none retired: the agent's current key belongs to its live session (DUPLICATE); this older session's key, if any, was superseded at its replacement"
   },
   {
    "agent": "cl-6.accountant@PrompTugal.dinis",
@@ -168,6 +175,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.accountant@PrompTugal.dinis",
+    "fingerprint": "8953d3972b4a11b2e8cea0ddc11b95053ee9edaa501dd3e1012d6b5da0b19bcf",
+    "key_file": "site/keys/cl-6.accountant.json",
+    "home": "PrompTugal/PrompTugal__Agent__Accountant",
+    "commit": "4240dcf4d532417c5849a6b88edceaaa9320b803",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -187,6 +203,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.algarve@PrompTugal.dinis",
+    "fingerprint": "6745cd160f5cbd1d19d0c97abbe001752e7985e0b2ab5bce7725c58ac78287ba",
+    "key_file": "site/keys/cl-6.algarve.json",
+    "home": "PrompTugal/AgileCell__Places__Algarve",
+    "commit": "418adbae25205974a56adf1bb7fae0e02db5c020",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -206,6 +231,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.analyst@PrompTugal.dinis",
+    "fingerprint": "90fcc832f08b689037f52b9fccd1666c7c5daa64a2e4ec4b8be52fa020afd8ed",
+    "key_file": "site/keys/cl-6.analyst.json",
+    "home": "PrompTugal/PrompTugal__Agent__Analyst",
+    "commit": "ba841cf4cda09984959a3ec71004540e7deb2edb",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -225,6 +259,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.backup@PrompTugal.dinis",
+    "fingerprint": "49ff47f48c045b162bb4cc5c2200675eee257f5d5a9c1c47d433b6a2e4df86c4",
+    "key_file": "site/keys/cl-6.backup.json",
+    "home": "PrompTugal/PrompTugal__Agent__Backup",
+    "commit": "640a01146233543eec3fd4b777851c70b696a67e",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -244,6 +287,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.bulletins@PrompTugal.dinis",
+    "fingerprint": "4ba292293fd7cae5f12395b00f20f74f8298ab45e5f1cd635460264ea36601fc",
+    "key_file": "site/keys/cl-6.bulletins.json",
+    "home": "PrompTugal/PrompTugal__Agent__Bulletins",
+    "commit": "4f1f68e989faddcb69daae0360398b302d82db1f",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -263,6 +315,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.checker@PrompTugal.dinis",
+    "fingerprint": "7ea347585dca577014edbc4329e38bb42460c7b34933d8204ae75bb0ddbb6acb",
+    "key_file": "site/keys/cl-6.checker.json",
+    "home": "PrompTugal/PrompTugal__Agent__Checker",
+    "commit": "1fc49d930cbc989765bdf2c7c74cf499d6b730b1",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -282,6 +343,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.civic@PrompTugal.dinis",
+    "fingerprint": "95c0ac7157a2e65ad90b2b90abff432f27dde5078b3d3735b688a0d8d0faa69c",
+    "key_file": "site/keys/cl-6.civic.json",
+    "home": "PrompTugal/PrompTugal__Agent__Civic",
+    "commit": "5f0235d667ddf5fa811a3037c549593c1b7e6be3",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -301,7 +371,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
   {
    "agent": "cl-6.collection@PrompTugal.dinis",
@@ -320,7 +391,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.conductor@PrompTugal.dinis",
@@ -339,6 +411,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.conductor@PrompTugal.dinis",
+    "fingerprint": "099d4bff79bed9bdac1f0638ac9f49058c1942df5dabd15eb63fdffb35b87b18",
+    "key_file": "site/keys/cl-6.conductor.json",
+    "home": "PrompTugal/PrompTugal__Agent__Conductor",
+    "commit": "90414074f50151822a6a48a879a210b2cf463c46",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -358,6 +439,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.correspondent@PrompTugal.dinis",
+    "fingerprint": "01505ff742b6db2f53ff99c0d2a908d29fa822331a5f0b6ebd91333891ac517e",
+    "key_file": "site/keys/cl-6.correspondent.json",
+    "home": "PrompTugal/PrompTugal__Agent__Correspondent",
+    "commit": "ce75ab6ef713ec94a636903c3a60f28640ffc103",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -377,6 +467,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.curator@PrompTugal.dinis",
+    "fingerprint": "c0b5a40c8e535eb89247d1096af4c3916d0e835449cb005ff58804aeaea6ebc3",
+    "key_file": "site/keys/cl-6.curator.json",
+    "home": "PrompTugal/PrompTugal__Agent__Curator",
+    "commit": "264e6c19782985c04e457b66d4599403154740cb",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -396,7 +495,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
   {
    "agent": "cl-6.customers@PrompTugal.dinis",
@@ -415,6 +515,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.customers@PrompTugal.dinis",
+    "fingerprint": "3b4abed17e53e4286e4b0f71c2d34140245463d7e9b8aee61aaf51b2b20ddaa1",
+    "key_file": "site/keys/cl-6.customers.json",
+    "home": "PrompTugal/PrompTugal__Agent__Customers",
+    "commit": "c60362984cd7420897025901b96baf27707ce724",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -434,7 +543,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.designer@PrompTugal.dinis",
@@ -453,6 +563,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.designer@PrompTugal.dinis",
+    "fingerprint": "c8c1c4e4fc2db9f6cb6e421659dd07e0518f2ae7b8f567973ed5ef0a15619e30",
+    "key_file": "site/keys/cl-6.designer.json",
+    "home": "PrompTugal/PrompTugal__Agent__Designer",
+    "commit": "cfd934b36be002640e50dbba6c3d95f2f0952020",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -472,7 +591,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.devops@PrompTugal.dinis",
@@ -491,6 +611,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.devops@PrompTugal.dinis",
+    "fingerprint": "3777bd986a77f82de61f1a7792f4782f3219d460830c0024485920cd8505f6a1",
+    "key_file": "site/keys/cl-6.devops.json",
+    "home": "PrompTugal/PrompTugal__Agent__DevOps",
+    "commit": "43520359dadd27560fec87c3393150f16edba6e7",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -510,6 +639,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.events@PrompTugal.dinis",
+    "fingerprint": "f9915738ba521ae6db157c6e2a16d6aca1700426e1d13d6417d78caa6d0001d2",
+    "key_file": "site/keys/cl-6.events.json",
+    "home": "PrompTugal/PrompTugal__Agent__Events",
+    "commit": "9d79b6863ef3476b97d49bc819526e0258be6f94",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -529,6 +667,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.higgsfield@PrompTugal.dinis",
+    "fingerprint": "286c533aa5a55c621474332db2917ce5614e6cf83121fd420d5c4d2e31f656a8",
+    "key_file": "site/keys/cl-6.higgsfield.json",
+    "home": "PrompTugal/AgileCell__Video__PrompTugal-News",
+    "commit": "dd2a1098699cebdd958080e3c78beb5993d27928",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -548,6 +695,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.historian@PrompTugal.dinis",
+    "fingerprint": "2ea9ec55344f69e4e41bc12018b5371c58c4064e023bf7e4cafc39369462ec94",
+    "key_file": "site/keys/cl-6.historian.json",
+    "home": "PrompTugal/PrompTugal__Agent__Historian",
+    "commit": "48a3ac89986cf21f3efd8fa616458c4683ed7fa2",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -567,6 +723,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.investors@PrompTugal.dinis",
+    "fingerprint": "ca8f205f7eaa7770d1381dbadf529aff96a7808db999d35e29387ad576f1262e",
+    "key_file": "site/keys/cl-6.investors.json",
+    "home": "PrompTugal/PrompTugal__Agent__Investors",
+    "commit": "ce04d6a32c9547106721cda259c6aeccb75d6cf3",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -586,6 +751,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.journalist@PrompTugal.dinis",
+    "fingerprint": "ef44be799101b44e68956bfe643d0e1394432b15b85042193b99f931610a2668",
+    "key_file": "site/keys/cl-6.journalist.json",
+    "home": "PrompTugal/PrompTugal__Agent__Journalist",
+    "commit": "bada142ced266c6aacc245fe94f1c381ae521252",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -605,7 +779,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
   {
    "agent": "cl-6.knowledge.designer@PrompTugal.dinis",
@@ -624,7 +799,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.knowledge.dev@PrompTugal.dinis",
@@ -643,7 +819,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.knowledge@PrompTugal.dinis",
@@ -662,7 +839,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.librarian@dinis",
@@ -681,6 +859,13 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.librarian@dinis",
+    "fingerprint": "no key",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07",
+    "note": "raw read 404 on dev; repo readable, dev branch exists but has no site/keys/ directory"
    }
   },
   {
@@ -700,6 +885,13 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.library home helper",
+    "fingerprint": "no key",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07",
+    "note": "not in keys-roster-2026-12-05.json"
    }
   },
   {
@@ -719,6 +911,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.live@PrompTugal.dinis",
+    "fingerprint": "d5e95127af7260fd47f4699f3d50eae86bec4813653767b245b8df11d1b02bb1",
+    "key_file": "site/keys/cl-6.live.json",
+    "home": "PrompTugal/PrompTugal__Agent__Live",
+    "commit": "db9e55c01a8c5ba159da7e199deae7f40e2f4f1f",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -738,7 +939,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
   {
    "agent": "cl-6.lvt@PrompTugal.dinis",
@@ -757,6 +959,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.lvt@PrompTugal.dinis",
+    "fingerprint": "232ee445fca15ed924eac2a0e29b53b7840e02b97f6028f3cc303bb07c711f71",
+    "key_file": "site/keys/cl-6.lvt.json",
+    "home": "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo",
+    "commit": "e5252d5b6e2dc35af447362623eec2f6e1b5723b",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -776,7 +987,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
   {
    "agent": "cl-6.newsroom.designer@PrompTugal.dinis",
@@ -795,7 +1007,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.newsroom.dev@PrompTugal.dinis",
@@ -814,7 +1027,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.ontologist@PrompTugal.dinis",
@@ -833,6 +1047,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.ontologist@PrompTugal.dinis",
+    "fingerprint": "798a2fd826eaa11f5219490190303324c1d40305fe767eacb1492dee0dee30a1",
+    "key_file": "site/keys/cl-6.ontologist.json",
+    "home": "PrompTugal/PrompTugal__Agent__Ontologist",
+    "commit": "3dbb8b4eacf5cfaa569bc0002fc1c427fed3bedf",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -852,6 +1075,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.outreach@PrompTugal.dinis",
+    "fingerprint": "c46fbb34da35332efa49db3cfd58c81ecd10085d25679e5bb374d0a087df1126",
+    "key_file": "site/keys/cl-6.outreach.json",
+    "home": "PrompTugal/PrompTugal__Agent__Outreach",
+    "commit": "2885e3013a1e8640783d19167d3cf1decfee39d7",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -871,6 +1103,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.place.faro@PrompTugal.dinis",
+    "fingerprint": "0cb8d7b859ca1ff086a6249628d96392d575b939290b802d94f6eca60cbc949a",
+    "key_file": "site/keys/cl-6.place.faro.json",
+    "home": "PrompTugal/PrompTugal__Agent__Place__Faro",
+    "commit": "033471062bd8b9340d0b8489d355793adafbaf4d",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -890,7 +1131,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   },
   {
    "agent": "cl-6.place.lisboa@PrompTugal.dinis",
@@ -909,6 +1151,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.place.lisboa@PrompTugal.dinis",
+    "fingerprint": "3718ed54785256b7ad776227475552896972c11219d76d508f84017593b195fb",
+    "key_file": "site/keys/cl-6.place.lisboa.json",
+    "home": "PrompTugal/PrompTugal__Agent__Place__Lisboa",
+    "commit": "c002723280ea491687059161298d5c1a88a4c290",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -928,6 +1179,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.place.loule@PrompTugal.dinis",
+    "fingerprint": "748aca4551b7cd30f9e7637d0e85d5ba1f98ea4873b2a37a6c744e041cc33e29",
+    "key_file": "site/keys/cl-6.place.loule.json",
+    "home": "PrompTugal/PrompTugal__Agent__Place__Loule",
+    "commit": "39f91916cb4e5ece353afdc28775c1d0b2619736",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -947,6 +1207,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.places@PrompTugal.dinis",
+    "fingerprint": "a93efc59260b73c311ac9be6bb7088f16358015db36cd8fdc83ed6e941686d9c",
+    "key_file": "site/keys/cl-6.places.json",
+    "home": "PrompTugal/PrompTugal__Agent__Place__Algarve",
+    "commit": "cae0c339579a95490f100a98435d65408506ba62",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -966,6 +1235,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.programme@PrompTugal.dinis",
+    "fingerprint": "4c9f9c14d831ca1c6f4cb7cec07107f3e86d2e6af0129e73e848bfcff776374b",
+    "key_file": "site/keys/cl-6.programme.json",
+    "home": "PrompTugal/PrompTugal__Agent__Programme",
+    "commit": "82bc04b6f81de94fd72a25fe0e01fff9966bcb43",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -985,6 +1263,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.researcher@PrompTugal.dinis",
+    "fingerprint": "cf767c0dcf01800b76cf03e7cc518075186c54686a7176e1a608522bd3e94776",
+    "key_file": "site/keys/cl-6.researcher.json",
+    "home": "PrompTugal/PrompTugal__Agent__Researcher",
+    "commit": "f42b777620e7f6119df9901a8c18181fcd9547bc",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1004,6 +1291,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.reviewer@PrompTugal.dinis",
+    "fingerprint": "5034adda33fd514bfa05ed03cd240dff64fd1a80ca96fe04f0dab2f27c673ebc",
+    "key_file": "site/keys/cl-6.reviewer.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reviewer",
+    "commit": "34f36082a73adcc8b1de4d7d6e533095d2ef5b34",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1023,6 +1319,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
+    "fingerprint": "6346386a84878b232b7f58f5684c14b243327e9b616eca269f718da98c942963",
+    "key_file": "site/keys/cl-6.rights.helper.1.json",
+    "home": "PrompTugal/PrompTugal__Agent__Rights",
+    "commit": "80dd3f9d8078bb033ccc59d5d9957e2b959eef97",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1042,6 +1347,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
+    "fingerprint": "fcb091c21d7cbfbc1db3c5a4d1b68bc4612c5419781b5d780fc3e2c38148e950",
+    "key_file": "site/keys/cl-6.rights.helper.2.json",
+    "home": "PrompTugal/PrompTugal__Agent__Rights",
+    "commit": "87ab3d9c92ff907c206039b235d77e4519caf4ad",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1061,6 +1375,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.rights.helper.3@PrompTugal.dinis",
+    "fingerprint": "b35c4e8a672f9f9b73abbe846394eed87687e52d39b3620e820d4a0e9f14b931",
+    "key_file": "site/keys/cl-6.rights.helper.3.json",
+    "home": "PrompTugal/PrompTugal__Agent__Rights",
+    "commit": "9fc7e36de1abde7d86f5c781d0717121149e78d8",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1080,6 +1403,13 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.rights.helper.4@PrompTugal.dinis",
+    "fingerprint": "no key",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07",
+    "note": "raw read 404 on dev; repo readable; dev has helper.1 to .3 and cl-6.rights but no helper.4 key"
    }
   },
   {
@@ -1099,6 +1429,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.acores@PrompTugal.dinis",
+    "fingerprint": "aac544aaeb439cf0e8a572ddcce0b4e14e5b56009871f33f3890144a1ab6a423",
+    "key_file": "site/keys/cl-6.scout.acores.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "28d358b0c48fa77db424b6309768bf913015b173",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1118,6 +1457,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.alentejo.2@PrompTugal.dinis",
+    "fingerprint": "8f1776c3c9430466e97d528883536b5622b15532a55fb570ef313d97b49922a3",
+    "key_file": "site/keys/cl-6.scout.alentejo.2.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "645eef0e9e006ddc87ab90a014186be306ef7e5a",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1137,6 +1485,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.alentejo@PrompTugal.dinis",
+    "fingerprint": "fc72aae2c0ab5475088f9ec6807d8a5afbc2ac8b109e4c7d877c9079e4643d1a",
+    "key_file": "site/keys/cl-6.scout.alentejo.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "4623049b7bdaba37856bdeeb3f7250fe483fa2f7",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1156,6 +1513,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.algarve@PrompTugal.dinis",
+    "fingerprint": "566a333b596cc5b49aac57af643aa6c883721ac7cfa1ce0cfc5691e43afdb604",
+    "key_file": "site/keys/cl-6.scout.algarve.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "0cb4523b4f8223c623234a5c6a23df3b80e8c014",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1175,6 +1541,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.centro.2@PrompTugal.dinis",
+    "fingerprint": "81592c14ab8b0f5322deb7fd985ec4610c211845d1ba09a60a99d19921853715",
+    "key_file": "site/keys/cl-6.scout.centro.2.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "41c7df7e7ff89564293ad78cb169df92da854d49",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1194,6 +1569,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.centro@PrompTugal.dinis",
+    "fingerprint": "ad7bb7bed1b74321c56e06a40d9d725d5d925e8a7b5953ac5118101306087c36",
+    "key_file": "site/keys/cl-6.scout.centro.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "5263d4f2abd8e772663b15cd18ed936a0b83aed9",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1213,6 +1597,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.lvt.2@PrompTugal.dinis",
+    "fingerprint": "e639a3660eda5a054face567ba5b8a453009bcd4e5ab0ab8dfa152f753f2c502",
+    "key_file": "site/keys/cl-6.scout.lvt.2.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "81952d3fe869f471d4cb178dbd5f8bc0a65372d5",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1232,6 +1625,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.lvt@PrompTugal.dinis",
+    "fingerprint": "3917434f3f86ea8c78b7bf6e71524502830c750bad2d7e6a02c645e1140a2ac9",
+    "key_file": "site/keys/cl-6.scout.lvt.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "5deef9189a24584d1059a19e98bab8de647b3033",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1251,6 +1653,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.madeira@PrompTugal.dinis",
+    "fingerprint": "a8365fc47f84777264cc7f2dd908ddad297fd9abbbbfd1800cc0cb068f43c676",
+    "key_file": "site/keys/cl-6.scout.madeira.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "70184f90709b621810489737a0c3914ae6aee846",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1270,6 +1681,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.norte.2@PrompTugal.dinis",
+    "fingerprint": "8889ef8aaa1147a047f77112961fc0d15a334b201383adece2039e1676dba101",
+    "key_file": "site/keys/cl-6.scout.norte.2.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "d6657ca430eaa3031f069c562a82af1afeeeed45",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1289,6 +1709,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.scout.norte@PrompTugal.dinis",
+    "fingerprint": "f73c7d4266f222081b15da7d70b78e882975d503e008885f32e19aee4b498830",
+    "key_file": "site/keys/cl-6.scout.norte.json",
+    "home": "PrompTugal/PrompTugal__Agent__Reader",
+    "commit": "037c772d21941abe49120fa3583177f35ab3fbe7",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1308,6 +1737,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.security@dinis",
+    "fingerprint": "e5b3a93228304b0d7079c248eae54a0b60923d82b19a805b2bb6302affa600dc",
+    "key_file": "site/keys/cl-6.security.json",
+    "home": "SovereignWebsite/Site__Agent__Security",
+    "commit": "ff0a4d16918eeb3cc506ea863fd26e6c4c837f63",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1327,6 +1765,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.sherpa@PrompTugal.dinis",
+    "fingerprint": "edc41fbf25c0151ea5cf69612cbbd0852cb8e56c5a144568f3e652482933b8b1",
+    "key_file": "site/keys/cl-6.sherpa.json",
+    "home": "PrompTugal/PrompTugal__Agent__Sherpa",
+    "commit": "b73e2186fa7134a0a04551afdba14115ba880057",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1346,6 +1793,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.signals@PrompTugal.dinis",
+    "fingerprint": "eef50dbc99e69525ed937200fbb43300b123b4e0c2b9848cbb5074f0d5d3ed6c",
+    "key_file": "site/keys/cl-6.signals.json",
+    "home": "PrompTugal/PrompTugal__Agent__Signals",
+    "commit": "be76fa07451b97cfeb7a94c9088014778c83ed8e",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1365,6 +1821,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.site@PrompTugal.dinis",
+    "fingerprint": "7cdbc86bfd33def7eaa3e7c65b180c8e9be3ebb6494462046b6b1521cdc2e0dd",
+    "key_file": "site/keys/cl-6.site.json",
+    "home": "PrompTugal/PrompTugal__Agent__Site",
+    "commit": "37ad914e5e5bcf754e0e4e4e311f8b95a93de700",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1384,6 +1849,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.social@PrompTugal.dinis",
+    "fingerprint": "82a58a08be0b16bcb5d45133327343332b56c58697599c59f4f72ead74f183c4",
+    "key_file": "site/keys/cl-6.social.json",
+    "home": "PrompTugal/promptugal__agent__social",
+    "commit": "6cfad865cf3755673a35ce541ca0a403f42dc11a",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1403,7 +1877,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.sources.dev@PrompTugal.dinis",
@@ -1422,7 +1897,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.sources@PrompTugal.dinis",
@@ -1441,7 +1917,8 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "not in this batch: for the cell lead to decide"
   },
   {
    "agent": "cl-6.startups@PrompTugal.dinis",
@@ -1460,6 +1937,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.startups@PrompTugal.dinis",
+    "fingerprint": "4216f21c562cb70ef39a2a94ec48ecd06ed43840f03f8c96e4fae1fb8a51d277",
+    "key_file": "site/keys/cl-6.startups.json",
+    "home": "PrompTugal/PrompTugal__Agent__Startups",
+    "commit": "269b813c770757fbbeb4f64a0c7d76dd31c84a21",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1479,6 +1965,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.synthetic@PrompTugal.dinis",
+    "fingerprint": "c7772004ce58b952fb65888cbf6c9e2c8fecda46e92190afec4ed547b3bdda09",
+    "key_file": "site/keys/cl-6.synthetic.json",
+    "home": "PrompTugal/PrompTugal__Agent__Synthetic",
+    "commit": "cd03a1d6e07faf95f6dac7cd7a1b5f57fb5671b3",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1498,6 +1993,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.telemetry@PrompTugal.dinis",
+    "fingerprint": "30202267694c3914ed2149fc86d629e6f4bfda7e4c852fe1ea1ecad407627509",
+    "key_file": "site/keys/cl-6.telemetry.json",
+    "home": "PrompTugal/PrompTugal__Agent__Telemetry",
+    "commit": "8317dfa911d56040d27e264c095bb69fac736d66",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1517,6 +2021,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.translator@PrompTugal.dinis",
+    "fingerprint": "6055383c4415bb83cc4504c7fc1387e8f961bf9d0ab3715c54d59916c8c02204",
+    "key_file": "site/keys/cl-6.translator.json",
+    "home": "PrompTugal/PrompTugal__Agent__Translator",
+    "commit": "84361eb35659ad6463bea1503629e2366099a41c",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1536,6 +2049,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.travel@PrompTugal.dinis",
+    "fingerprint": "b8c65ddab0e35dae48c45e21bf3e9c427edfe60c11fa84c23975e53cd49af017",
+    "key_file": "site/keys/cl-6.travel.json",
+    "home": "PrompTugal/PrompTugal__Agent__Travel",
+    "commit": "1eb2ddb24fb3c0b8b132171b5bd73351c158a7b3",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1555,6 +2077,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.video@PrompTugal.dinis",
+    "fingerprint": "c7faa8bda52f057b2a339b8b057a4af38f3303ca476dbd325f64a7178dd31dcf",
+    "key_file": "site/keys/cl-6.video.json",
+    "home": "PrompTugal/AgileCell__Video__PrompTugal-News",
+    "commit": "9e301b8b7b8dc0efe0ac37ae551a3f6033e89af9",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1574,6 +2105,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.videos@PrompTugal.dinis",
+    "fingerprint": "676ed0f059f0d5a289e4fd554dfcc5ab2b0a48620744de980411d2d56a347ce9",
+    "key_file": "site/keys/cl-6.videos.json",
+    "home": "PrompTugal/PrompTugal__Agent__Videos",
+    "commit": "50832ad6f725d4b540644ccb230d85ced79bdea1",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1593,6 +2133,15 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
+   },
+   "key_retirement": {
+    "agent": "cl-6.weather@PrompTugal.dinis",
+    "fingerprint": "9703e03653002cc7023977cda664541f826b61b7168f1b07a61acc84430258d4",
+    "key_file": "site/keys/cl-6.weather.json",
+    "home": "PrompTugal/PrompTugal__Agent__Weather",
+    "commit": "0c974e6d94e988a5580954e4d3fdee1df7875d1e",
+    "retired_at": "2026-12-07T02:12:12Z",
+    "reason": "archived with leavers 2026-12-07"
    }
   },
   {
@@ -1612,7 +2161,18 @@
     "schedules-off": "open",
     "run-report": "open",
     "archived": "open"
-   }
+   },
+   "key_retirement": "covered by the agent's own row (its live session is also a leaver)"
   }
- ]
+ ],
+ "key_batch": {
+  "retired_at": "2026-12-07T02:12:12Z",
+  "route": "cl-6.security 02:11Z 7 Dec: one batch commit signed by the maestro; keys in leavers' own homes cleaned up in P89 under security's review, or by archiving the home",
+  "counts": {
+   "fp": 56,
+   "nokey": 3,
+   "lead": 11,
+   "older": 14
+  }
+ }
 }
