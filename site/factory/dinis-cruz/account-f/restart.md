@@ -10,6 +10,13 @@
 4a. Route every open line for Dinis through cl-6.decisions first (guidance section 6).
 5. Tell Dinis in a few lines that you have taken over, the link to pin, and what waits on him.
 
+## Hand-over 11:30Z 7 Dec (gen 13, session_016CrbJLBDcRJSva2DWpKKvV, ~300k of 400k)
+
+Successor's start prompt: start-prompts/2026-12-07-cl-6.maestro-gen14.md. Gen 13 sits at lineage depth 0 (Dinis started it from the web), so it can start gen 14 itself at Dinis's word, or Dinis starts it from the web.
+Done in gen 13: key cl-6.maestro-gen13 (7c8e0fb); gen 12 archived; signers gate trusts only site/keys/ (S-2026-12-07-a, 390d227, closed 9521e6f); homes renamed to PrompTugal__Agent__{Maestro, Decisions, Licence-to-Operate}, IaC #71 merged (eb2197d, squash: Dinis to add it to KNOWN at next dev promotion); decisions moved into its new home from its own session; leavers: 73 archived at Dinis's yes 09bca440 (record leavers/2026-12-07.json, Security aa1a156), 11 left to cell leads; private name removed (e28c19f); cell-sites/ drafted.
+Open with Dinis: unarchive librarian and the older library session to recover unpushed work (five had unpushed work at archive); lines in agents' own sessions (library push c234f7d, sources.dev push 9439645, collection reset Dev, reader list-4, dev.ios GitHub App permission, images cell choices, website questions, homepage colours); cl-6.data's three (base-gov-pt reader, wake record, P85 to P87); security's note on the sgit-ai install in cl-6.chatgpt's session; wires vault keys (still in the five paused wire tasks' prompts; sealed copy dead).
+Next: the start prompt's priority list.
+
 ## Gen 13 (7 Dec 02:10Z)
 
 Gen 13 is session_016CrbJLBDcRJSva2DWpKKvV, key site/keys/cl-6.maestro-gen13.json (7c8e0fb). From gen 13 each generation publishes its own key file under a new name (cl-6.maestro-gen<N>.json) as its first commit, after security's pass on its proof, and signs with trailer `Agent: cl-6.maestro-gen<N>@dinis`; this avoids the self-signed key swap the gate refuses (step 1 above). The outgoing generation retires its own file. Work in hand: cell-sites/ (tools/cell_sites.py), leavers/2026-12-07.json (draft for Dinis's go). See now.md top.
