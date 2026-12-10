@@ -1,0 +1,850 @@
+{
+ "commits": {
+  "window": "2026-12-03T00:00:00Z to 2026-12-11T00:00:00Z (committer date, git --since/--until semantics), measured ~2026-12-10T18:30Z",
+  "total_repos": 136,
+  "repos_cloned_ok": 136,
+  "repos_failed": [],
+  "week_commits_unique": 1707,
+  "week_commits_by_author_date": 1706,
+  "week_commits_in_multiple_repos": 23,
+  "commits_per_day_utc_committer_date": {
+   "2026-12-03": 1132,
+   "2026-12-04": 147,
+   "2026-12-05": 193,
+   "2026-12-06": 31,
+   "2026-12-07": 171,
+   "2026-12-08": 11,
+   "2026-12-09": 10,
+   "2026-12-10": 12
+  },
+  "repos_with_commits_in_week": 70,
+  "top15_repos": [
+   [
+    "PrompTugal__Agent__Security",
+    426
+   ],
+   [
+    "PrompTugal__Agent__ABP",
+    194
+   ],
+   [
+    "PrompTugal__News__Website",
+    122
+   ],
+   [
+    "AgileCell__Sites__PrompTugal-Homepage",
+    108
+   ],
+   [
+    "PrompTugal__Agent__Editor",
+    105
+   ],
+   [
+    "PrompTugal__Agent__Reader",
+    93
+   ],
+   [
+    "PrompTugal__Agent__Rights",
+    69
+   ],
+   [
+    "PrompTugal__Agent__Data",
+    65
+   ],
+   [
+    "PrompTugal__Agent__Infrastructure",
+    62
+   ],
+   [
+    "PrompTugal__News__Website__WebSumit-Edition",
+    53
+   ],
+   [
+    "PrompTugal__IaC",
+    52
+   ],
+   [
+    "AgileCell__Data__PrompTugal-Collection",
+    37
+   ],
+   [
+    "PrompTugal__News__Data",
+    34
+   ],
+   [
+    "PrompTugal__Agent__Decisions",
+    30
+   ],
+   [
+    "PrompTugal__News__Newsroom",
+    30
+   ]
+  ],
+  "week_distinct_git_author_names": 43,
+  "top10_git_authors": [
+   [
+    "Claude",
+    583
+   ],
+   [
+    "cl-6.security@PrompTugal.dinis",
+    163
+   ],
+   [
+    "cl-6.abp",
+    127
+   ],
+   [
+    "cl-6.homepage",
+    107
+   ],
+   [
+    "cl-6.editor",
+    103
+   ],
+   [
+    "cl-6.data@PrompTugal.dinis",
+    95
+   ],
+   [
+    "cl-6.infra",
+    92
+   ],
+   [
+    "agenticcells-site-factory[bot]",
+    76
+   ],
+   [
+    "cl-6.abp@PrompTugal.dinis",
+    67
+   ],
+   [
+    "cl-6.collection",
+    30
+   ]
+  ],
+  "week_commits_with_agent_trailer": 1471,
+  "distinct_agent_trailer_values": 52,
+  "top15_agents": [
+   [
+    "cl-6.security@PrompTugal.dinis",
+    424
+   ],
+   [
+    "cl-6.homepage@PrompTugal.dinis",
+    108
+   ],
+   [
+    "cl-6.infra@PrompTugal.dinis",
+    107
+   ],
+   [
+    "cl-6.editor@PrompTugal.dinis",
+    103
+   ],
+   [
+    "cl-6.data@PrompTugal.dinis",
+    95
+   ],
+   [
+    "cl-6.website.dev@PrompTugal.dinis",
+    73
+   ],
+   [
+    "cl-6.abp@PrompTugal.dinis",
+    67
+   ],
+   [
+    "cl-6.dev@PrompTugal.dinis",
+    59
+   ],
+   [
+    "cl-6.rights@PrompTugal.dinis",
+    46
+   ],
+   [
+    "cl-6.collection@PrompTugal.dinis",
+    36
+   ],
+   [
+    "cl-6.website@PrompTugal.dinis",
+    25
+   ],
+   [
+    "cl-6.decisions",
+    24
+   ],
+   [
+    "cl-6.website.designer@PrompTugal.dinis",
+    21
+   ],
+   [
+    "cl-6.reader@PrompTugal.dinis",
+    18
+   ],
+   [
+    "cl-6.newsroom.dev@PrompTugal.dinis",
+    18
+   ]
+  ],
+  "all_agent_trailer_values": [
+   "cl-6.abp@PrompTugal.dinis",
+   "cl-6.chatgpt@PrompTugal.dinis",
+   "cl-6.collection@PrompTugal.dinis",
+   "cl-6.conductor@PrompTugal.dinis",
+   "cl-6.cyber@PrompTugal.dinis",
+   "cl-6.data.london@PrompTugal.dinis",
+   "cl-6.data@PrompTugal.dinis",
+   "cl-6.decisions",
+   "cl-6.decisions@dinis",
+   "cl-6.designer@PrompTugal.dinis",
+   "cl-6.dev@PrompTugal.dinis",
+   "cl-6.editor@PrompTugal.dinis",
+   "cl-6.homepage@PrompTugal.dinis",
+   "cl-6.infra@PrompTugal.dinis",
+   "cl-6.journalist@PrompTugal.dinis",
+   "cl-6.knowledge@PrompTugal.dinis",
+   "cl-6.library@PrompTugal.dinis",
+   "cl-6.london@PrompTugal.dinis",
+   "cl-6.maestro-gen13@dinis",
+   "cl-6.maestro@dinis",
+   "cl-6.newsroom.designer@PrompTugal.dinis",
+   "cl-6.newsroom.dev@PrompTugal.dinis",
+   "cl-6.newsroom@PrompTugal.dinis",
+   "cl-6.place.london@PrompTugal.dinis",
+   "cl-6.reader@PrompTugal.dinis",
+   "cl-6.rights.helper.1@PrompTugal.dinis",
+   "cl-6.rights.helper.2@PrompTugal.dinis",
+   "cl-6.rights.helper.3@PrompTugal.dinis",
+   "cl-6.rights@PrompTugal.dinis",
+   "cl-6.scout.acores@PrompTugal.dinis",
+   "cl-6.scout.alentejo.2@PrompTugal.dinis",
+   "cl-6.scout.alentejo@PrompTugal.dinis",
+   "cl-6.scout.algarve@PrompTugal.dinis",
+   "cl-6.scout.centro.2@PrompTugal.dinis",
+   "cl-6.scout.centro@PrompTugal.dinis",
+   "cl-6.scout.lvt.2@PrompTugal.dinis",
+   "cl-6.scout.lvt@PrompTugal.dinis",
+   "cl-6.scout.madeira@PrompTugal.dinis",
+   "cl-6.scout.norte.2@PrompTugal.dinis",
+   "cl-6.scout.norte@PrompTugal.dinis",
+   "cl-6.security@PrompTugal.dinis",
+   "cl-6.site@PrompTugal.dinis",
+   "cl-6.sources.designer@PrompTugal.dinis",
+   "cl-6.sources.dev@PrompTugal.dinis",
+   "cl-6.sources@PrompTugal.dinis",
+   "cl-6.vault@PrompTugal.dinis",
+   "cl-6.video@PrompTugal.dinis",
+   "cl-6.website.designer@PrompTugal.dinis",
+   "cl-6.website.dev@PrompTugal.dinis",
+   "cl-6.website@PrompTugal.dinis",
+   "data.d@AgentiCCells.dinis",
+   "maestro.b@account-b.dinis"
+  ],
+  "alltime_commits_unique": 20570,
+  "alltime_first_commit_author_date": "2026-11-04T00:08:21+00:00",
+  "alltime_first_commit_committer_date": "2026-11-04T00:08:21+00:00",
+  "alltime_latest_commit_committer_date": "2026-12-10T18:15:24+00:00"
+ },
+ "sessions": {
+  "source": "list_sessions mine=true, 3 pages, has_more false on the last; window rows transcribed by hand from page 1, read ~2026-12-10T18:35Z",
+  "created_in_window": 56,
+  "created_per_day": {
+   "2026-12-03": 49,
+   "2026-12-04": 1,
+   "2026-12-05": 3,
+   "2026-12-07": 3
+  },
+  "window_status_now": {
+   "IDLE": 30,
+   "ARCHIVED": 26
+  },
+  "window_status_bucket_now": {
+   "WORKING": 1,
+   "REVIEW_READY": 7,
+   "BLOCKED": 10,
+   "COMPLETED": 38
+  },
+  "not_archived_now_total": 39,
+  "not_archived_now_bucket": {
+   "WORKING": 1,
+   "REVIEW_READY": 9,
+   "BLOCKED": 15,
+   "COMPLETED": 14
+  },
+  "not_archived_now": [
+   {
+    "created": "2026-12-07",
+    "status": "IDLE",
+    "bucket": "WORKING",
+    "title": "\ud83d\udfe3 \u267b\ufe0f \ud83c\udfbc cl-6.maestro@dinis (gen 13)"
+   },
+   {
+    "created": "2026-12-07",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe3 \u25b6\ufe0f \ud83e\udd1d cl-6.chatgpt@PrompTugal.dinis (gen 1)"
+   },
+   {
+    "created": "2026-12-07",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe3 \u25b6\ufe0f \ud83e\udeaa cl-6.licence-to-operate@PrompTugal.dinis (gen 1)"
+   },
+   {
+    "created": "2026-12-05",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe3 \u25b6\ufe0f \ud83c\udfa8 cl-6.images.genai@PrompTugal.dinis (from 5 Dec): onboarding, Higgsfield and ElevenLabs"
+   },
+   {
+    "created": "2026-12-05",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe1 \ud83d\ude4b \ud83c\udfa8 cl-6.images@PrompTugal.dinis (from 5 Dec): decision pages to go on newsroom admin with a vault; signing word still needed"
+   },
+   {
+    "created": "2026-12-05",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \u2696\ufe0f cl-6.decisions@dinis: onboarded, key live, working the handover"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udd34 \u23f3 \ud83d\udcf1 cl-6.dev.ios@PrompTugal.dinis: push blocked, GitHub access (from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.cyber@PrompTugal.dinis (London cyber feed reader, from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 waiting editor cl-6.editor@PrompTugal.dinis: 30 stories live; next, stories on our own government data feeds"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83d\udee1\ufe0f cl-6.security@PrompTugal.dinis: reviewing"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe2 \u23f3 lead cl-6.sources: site live (abcfc52); waiting on security's live review and designer's notes"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83c\udf10 cl-6.website@PrompTugal.dinis: building home v2 (option A), strap wording pending"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.collection@PrompTugal.dinis (from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.reader@PrompTugal.dinis (from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \u23f3 infra cl-6.infra: #63 archive waits on cl-6.dev's strip"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe1 \ud83d\ude4b vault cl-6.vault: needs Dinis's word in newsroom's session to pin my key (cc12711)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe1 \ud83d\ude4b \ud83d\udcec \ud83c\udfe0 cl-6.homepage@PrompTugal.dinis: images cell started; data band with cl-6.website; IPMA and Tavira answers for Dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \u2696\ufe0f cl-6.abp@PrompTugal.dinis: S4 and status titles applied; joining the shared ABP repo"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 \ud83d\udca4 rights cl-6.rights: findings D28/D29, run report and now.md filed (f41d3b8); waiting on SNIG URL, decisions block 1, Dinis's questions"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe0 \u23f8\ufe0f \ud83d\udcda cl-6.library@PrompTugal.dinis: P61 part 2 applied; push of seed c234f7d blocked by session permission check, needs Dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.knowledge.dev@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "cl-6.knowledge.designer@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.knowledge@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe2 \u23f3 \ud83d\udee0\ufe0f cl-6.sources.dev@PrompTugal.dinis: sources site live at abcfc52; waiting on security and designer reviews"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 \u23f3 designer cl-6.sources.designer: review of abcfc52 sent; waiting on the dev's fixes"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.newsroom.dev@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.newsroom.designer@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.newsroom@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \ud83d\udca4 \ud83c\udf10 cl-6.website.dev@PrompTugal.dinis: /admin/ live, off (a01b43b); key list off; waiting on vault and P88"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "ok idle designer cl-6.website.designer: home v5.1 delivered (content cut, verification slot)"
+   },
+   {
+    "created": "2026-12-02",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.dev@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-01",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "cl-6.observability@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-01",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.london@PrompTugal.dinis (lead, London data cell)"
+   },
+   {
+    "created": "2026-11-26",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.observability@dinis"
+   },
+   {
+    "created": "2026-11-26",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.data.london@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-11-26",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.place.london@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-11-26",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 idle data cl-6.data: 5 Dec 07:03 wake released (5e3d48e); waiting P85 vault push, P86 seed, Dinis on BASE history"
+   },
+   {
+    "created": "2026-10-16",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "@newsroom.accountant: the wires' run costs"
+   },
+   {
+    "created": "2026-10-11",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "sgit-ai cli | security review"
+   }
+  ],
+  "window_sessions": [
+   {
+    "created": "2026-12-07",
+    "status": "IDLE",
+    "bucket": "WORKING",
+    "title": "\ud83d\udfe3 \u267b\ufe0f \ud83c\udfbc cl-6.maestro@dinis (gen 13)"
+   },
+   {
+    "created": "2026-12-07",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe3 \u25b6\ufe0f \ud83e\udd1d cl-6.chatgpt@PrompTugal.dinis (gen 1)"
+   },
+   {
+    "created": "2026-12-07",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe3 \u25b6\ufe0f \ud83e\udeaa cl-6.licence-to-operate@PrompTugal.dinis (gen 1)"
+   },
+   {
+    "created": "2026-12-05",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe3 \u25b6\ufe0f \ud83c\udfa8 cl-6.images.genai@PrompTugal.dinis (from 5 Dec): onboarding, Higgsfield and ElevenLabs"
+   },
+   {
+    "created": "2026-12-05",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe1 \ud83d\ude4b \ud83c\udfa8 cl-6.images@PrompTugal.dinis (from 5 Dec): decision pages to go on newsroom admin with a vault; signing word still needed"
+   },
+   {
+    "created": "2026-12-05",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \u2696\ufe0f cl-6.decisions@dinis: onboarded, key live, working the handover"
+   },
+   {
+    "created": "2026-12-04",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[ARCHIVED, replaced 2026-12-07 02:00Z] cl-6.maestro@dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udd34 \u23f3 \ud83d\udcf1 cl-6.dev.ios@PrompTugal.dinis: push blocked, GitHub access (from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[ARCHIVED, replaced 2026-12-04 21:42Z] cl-6.maestro@dinis (eleventh)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.cyber@PrompTugal.dinis (London cyber feed reader, from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 waiting editor cl-6.editor@PrompTugal.dinis: 30 stories live; next, stories on our own government data feeds"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83d\udee1\ufe0f cl-6.security@PrompTugal.dinis: reviewing"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe2 \u23f3 lead cl-6.sources: site live (abcfc52); waiting on security's live review and designer's notes"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83c\udf10 cl-6.website@PrompTugal.dinis: building home v2 (option A), strap wording pending"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.collection@PrompTugal.dinis (from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.reader@PrompTugal.dinis (from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \u23f3 infra cl-6.infra: #63 archive waits on cl-6.dev's strip"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe1 \ud83d\ude4b vault cl-6.vault: needs Dinis's word in newsroom's session to pin my key (cc12711)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe1 \ud83d\ude4b \ud83d\udcec \ud83c\udfe0 cl-6.homepage@PrompTugal.dinis: images cell started; data band with cl-6.website; IPMA and Tavira answers for Dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "cl-6.editor@PrompTugal.dinis (from 3 Dec)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \u25b6\ufe0f \u2696\ufe0f cl-6.abp@PrompTugal.dinis: S4 and status titles applied; joining the shared ABP repo"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 \ud83d\udca4 rights cl-6.rights: findings D28/D29, run report and now.md filed (f41d3b8); waiting on SNIG URL, decisions block 1, Dinis's questions"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[ARCHIVED, replaced 2026-12-05 15:00Z] cl-6.decisions@dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[ARCHIVED, replaced 2026-12-03 12:06Z] cl-6.maestro@dinis (tenth)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe0 \u23f8\ufe0f \ud83d\udcda cl-6.library@PrompTugal.dinis: P61 part 2 applied; push of seed c234f7d blocked by session permission check, needs Dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.rights.helper.4"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.rights.helper.3"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.alentejo.2"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.lvt.2"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.centro.2"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.norte.2"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.library (home helper)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.knowledge.dev@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "cl-6.knowledge.designer@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.knowledge@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.library"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "cl-6.vault@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "\ud83d\udfe2 \u23f3 \ud83d\udee0\ufe0f cl-6.sources.dev@PrompTugal.dinis: sources site live at abcfc52; waiting on security and designer reviews"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "REVIEW_READY",
+    "title": "\ud83d\udfe2 \u23f3 designer cl-6.sources.designer: review of abcfc52 sent; waiting on the dev's fixes"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "cl-6.sources@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "cl-6.collection@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.newsroom.dev@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "cl-6.newsroom.designer@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "BLOCKED",
+    "title": "cl-6.newsroom@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "\ud83d\udfe2 \ud83d\udca4 \ud83c\udf10 cl-6.website.dev@PrompTugal.dinis: /admin/ live, off (a01b43b); key list off; waiting on vault and P88"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "IDLE",
+    "bucket": "COMPLETED",
+    "title": "ok idle designer cl-6.website.designer: home v5.1 delivered (content cut, verification slot)"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "cl-6.website@PrompTugal.dinis"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.rights.helper.2"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.rights.helper.1"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.acores"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.madeira"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.algarve"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.alentejo"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.lvt"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.centro"
+   },
+   {
+    "created": "2026-12-03",
+    "status": "ARCHIVED",
+    "bucket": "COMPLETED",
+    "title": "[archived] cl-6.scout.norte"
+   }
+  ]
+ }
+}
