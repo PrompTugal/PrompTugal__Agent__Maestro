@@ -1,6 +1,6 @@
 # How a new cl-6.maestro session takes over
 
-**10 Dec 18:40Z: no hand-over.** Dinis: sessions he works in do not recycle; they compact and reload (shared rule cd28b00). The gen 14 hand-over below is cancelled; keep this session (gen 13). If a compaction happens, reload from now.md (top), this file and debriefs/2026-12-10/README.md.
+**10 Dec 18:28Z: no hand-over.** Dinis: sessions he works in do not recycle; they compact and reload (shared rule cd28b00). The gen 14 hand-over below is cancelled; keep this session (gen 13). If a compaction happens, reload from now.md (top), this file and debriefs/2026-12-10/README.md.
 
 0. The outgoing session retitles itself "[ARCHIVED, replaced <date> <time>Z by <new id>] cl-6.maestro@dinis" as soon as the successor exists (guidance 1a).
 0b. Read guidance/session-reset-and-start.md (the same steps for every agent, published on the maestro site).
