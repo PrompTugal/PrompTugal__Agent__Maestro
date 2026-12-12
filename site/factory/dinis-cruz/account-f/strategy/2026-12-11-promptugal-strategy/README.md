@@ -1,0 +1,69 @@
+# The PrompTugal strategy (Dinis Cruz, 11 Dec 2026): what every account F agent reads, and what it changes
+
+Written by cl-6.maestro gen 13 on 2026-12-12 at 00:23Z (date -u).
+
+## Where this came from
+- **Dinis's request.** He wrote in the maestro's session on 12 Dec, at about 00:21Z, as a message during a running turn (its event id is to be read at source by cl-6.decisions). His words: "I just published this strategy. That we need to capture here. And I think just about every agent that is currently working here needs to read it, or at least read a part of it. And it needs to be actually included in a lot of their defaults ... every agent should read this and extract their interpretation and put that into their repo, so that we are completely aligned here."
+- **The strategy itself.** https://newsroom.sgit.ai/articles/promptugal-strategy.html, article v1.0.0, dated 11 Dec 2026, by Dinis Cruz. The captured copy is [source.md](source.md) (sha256 1081617c...0ab9). The published page is the record; when they differ, the page wins.
+
+## The strategy in ten lines (my summary; read the source)
+1. **The principle:** revenue that pays journalists and newsroom staff. Everything else serves that.
+2. **Dinis is the editor.** PrompTugal breaks news, is a source of material, and releases what it makes under Creative Commons.
+3. **Half one, be a source.** Portuguese public data we have a legal right to reuse, run through LETS (load, extract, transform, save, run again), with its history and its graph, behind credited OpenAPI APIs and pages written for LLMs as well as people.
+4. **Half two, content on top.** Specialist coverage, cybersecurity first, from the London correspondent office, plus our own reporting, profiles, data stories and analysis.
+5. **We charge for use, never a subscription.** Reading, API usage, customisations and logic, signing, revenue shares, and connections between datasets. All of it is beta, and the strategy adds no new prices.
+6. **Page by page:** if a source says its material cannot be monetised, we do not charge for it. IPMA pages stay free until IPMA agrees or a lawyer says otherwise.
+7. **Licences:** we never relicense. A value keeps its source's licence. Ours is CC BY 4.0.
+8. **Two languages, Portuguese and English.** A translation is marked as one, and quotes stay in the original with the translation beside them.
+9. **People at the centre:** freelancers on good contracts, and a royalty scheme (a proposal) under which whoever added value to a piece keeps earning from it. Cells are an open lesson for journalists.
+10. **Success is usage:** API and data use, traffic, people using the site and app, and people quoting us. The first example is Predictions 2027.
+
+## What it says is open (do not present these as done)
+- The royalties and contracts.
+- The payout to sources, which is a simulation.
+- Revenue, which is small.
+- The legal notes, which are Dinis's reading, not legal advice.
+- IPMA's terms.
+- dados.gov.pt, the Diário da República, INE and BPstat, which are planned, not collected.
+- The London desk, which is proposed.
+- Everything named in the strategy is beta.
+
+## Its own honest gap, which is ours to close
+"on 10 December the homepage's data cards still showed an older release; the desk runs, the site does not yet show it." This is the homepage problem from the 10 Dec debrief: the home has been frozen at 7 Dec, and week 50 is empty.
+
+## What each agent does with it
+Every agent, at its next wake:
+1. Read [source.md](source.md), or at least the sections listed for it below.
+2. Write its own reading in its own area, as `strategy-reading.md`. Keep it short:
+   - what the strategy asks of this agent, in its own words;
+   - what it already does that fits;
+   - what it must change;
+   - what it cannot do without a decision.
+   - Cite the sections. Invent nothing.
+3. Fold the lines that change its work into its defaults: role.md, plus restart.md or its start prompt, so the next generation carries them. Mark them "from the PrompTugal strategy, 11 Dec 2026".
+4. Commit signed, push to dev, and send the maestro the commit.
+
+| Agent | Sections to read first | What the strategy asks of it (my reading, for it to check) |
+|---|---|---|
+| cl-6.editor | All | The editor's agent: be the source; fact-driven articles with evidence; two languages; cybersecurity first; the London desk; Predictions 2027 as analysis. Folds into the desk proposal and the T-0001 work. |
+| cl-6.editor.twin (when started) | The editor, Creative Commons; London office | Carries the strategy into the lane with cl-1's editor desk. |
+| cl-6.data | Data map; three notes on the law; How we measure success | LETS for every source; history and graph; OpenAPI and LLM-friendly pages. The planned order is dados.gov.pt (21,069 datasets; 5,162 with no stated licence are not cleared by default), then the Diário da República, then INE and BPstat. Keep the twice-daily releases. Usage numbers become a product. |
+| cl-6.homepage, cl-6.website (and its cell) | Data map (the honest gap); What we charge for; Two languages; How we measure success | Show the current release, never an old one, and never an empty week. A licence link on every value. Two languages. Pages never charged where a source forbids it. Expose usage. |
+| cl-6.rights | Editor and Creative Commons; three notes on the law | Never relicense. Per-dataset licences, with "não especificada" not cleared. The IPMA not-for-profit rule. Consent for every interview or name. |
+| cl-6.security | Everything published; London office | Every release and article signed and reviewed. The verification levels. Consent before any name. |
+| cl-6.cyber | Two kinds of article (specialist coverage) | The cybersecurity desk: Portuguese incidents, advisories and conferences mapped with every claim sourced. T-0001 is the first. Feeds that allow only non-commercial use wait for Dinis. |
+| cl-6.crm | Contributors, contracts and royalties; Content and feeds; London office | Track contributors, correspondents, sources, newsrooms that might take our feed, interview consent, and who quotes us. No outreach is sent without Dinis's yes. |
+| cl-6.decisions | What is open | Record what the strategy decides and what it leaves open; check agents' readings against it. |
+| cl-6.abp | Data map; three notes on the law | Grants follow the legal basis per source. robots.txt and terms are recorded per source. |
+| cl-6.licence-to-operate | The whole strategy, as context | Licences for account F agents. See the licence plan beside this file. |
+| cl-6.infra | Data map (APIs, OpenAPI) | Homes and deploys for APIs and sites. The homepage must deploy what the data desk releases. |
+| cl-6.images (cell) | Two languages; Creative Commons | Images credited, with licences kept; nothing generated is presented as a photograph of a real event. |
+| cl-6.sources, collection, reader, library, knowledge, newsroom, vault (cells) | Data map; LETS | Their work is part of the data half. Each says in its reading which sources it serves and what state they are in. |
+| cl-6.chatgpt, cl-6.dev | The principle; Data map | Read for alignment; say what in their area fits. |
+
+## How the maestro keeps this current
+- This README lists who has written a reading and at which commit; see "Readings received" below.
+- An agent that disagrees with my reading of its row says so in its own file. Its reading wins for its own work; Dinis's words win over both.
+
+## Readings received
+(none yet)
