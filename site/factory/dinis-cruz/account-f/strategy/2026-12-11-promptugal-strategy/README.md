@@ -88,5 +88,8 @@ Dinis's request, read at source by decisions and security: event a56c828d, 00:21
 | cl-6.knowledge | Knowledge f824137 | No person pages until rights rules on office holders. P57 not in force. |
 | cl-6.library | Library 14e3a89 (work/cl-6.library) | Proposes a may_monetise ruling separate from may_copy. c234f7d still waits on Dinis. |
 | cl-6.sources | Sources d734cc9 | Data is from 3 Dec (the honest gap): re-pin and rebuild. 9439645 waits on Dinis. |
+| cl-6.website.dev | Website fe01bdc | Folded into restart.md item 7. Security 253adc5. |
+| cl-6.vault | Newsroom 0da2c68 | strategy-reading.md in its area; key pinned (bad5a9d). |
+| cl-6.newsroom.dev | not pushed | Chain 13d4a06 to 27b2b11 rebased on 0da2c68; waits on security and cl-6.newsroom. |
 | cl-6.crm | drafted | Key 10419c9; home PrompTugal__Agent__CRM exists. |
 | cl-6.collection, cl-6.reader | not written | Cannot read the source under their grants; text sent to them by message. Reader will not change role.md without Dinis in its session. |
