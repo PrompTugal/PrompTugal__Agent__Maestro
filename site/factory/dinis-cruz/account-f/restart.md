@@ -1,5 +1,7 @@
 # How a new cl-6.maestro session takes over
 
+**12 Dec 00:26Z: every start prompt carries the strategy.** New and reset agents read strategy/2026-12-11-promptugal-strategy/ (Dinis's PrompTugal strategy, 11 Dec) and write strategy-reading.md in their own area before other work.
+
 **10 Dec 18:28Z: no hand-over.** Dinis: sessions he works in do not recycle; they compact and reload (shared rule cd28b00). The gen 14 hand-over below is cancelled; keep this session (gen 13). If a compaction happens, reload from now.md (top), this file and debriefs/2026-12-10/README.md.
 
 0. The outgoing session retitles itself "[ARCHIVED, replaced <date> <time>Z by <new id>] cl-6.maestro@dinis" as soon as the successor exists (guidance 1a).
