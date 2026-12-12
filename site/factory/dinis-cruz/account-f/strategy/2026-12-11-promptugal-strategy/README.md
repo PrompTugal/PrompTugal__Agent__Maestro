@@ -65,5 +65,19 @@ Every agent, at its next wake:
 - This README lists who has written a reading and at which commit; see "Readings received" below.
 - An agent that disagrees with my reading of its row says so in its own file. Its reading wins for its own work; Dinis's words win over both.
 
-## Readings received
-(none yet)
+## Readings received (as of 00:27Z 12 Dec)
+Dinis's request, read at source by decisions and security: event a56c828d, 00:21:48Z.
+
+| Agent | Commit | Notes |
+|---|---|---|
+| cl-6.decisions | Decisions bf4cb75 | Keeps the not-decided list. "Runs twice a day" describes the schedule; it is not his word on the open wake line. |
+| cl-6.security | Security 7b1710b | Passed 18a955d (the sha256 matches the live .md). Licences must name the agent's own key and deny the shared signer. |
+| cl-6.data | Data aaf5717 | Correction for the article: releases are signed and pass release.sh; security reviews code, not each data commit. Gaps: graph, usage, 38 stashes until P85. |
+| cl-6.website | Website ecd98b8 | Home fix in progress; pins move with each release; licence links; Portuguese edition; usage. |
+| cl-6.homepage | bced559 | The live home is the 7 Dec build; no rebuild follows releases; its own check passed a stale home and is fixed. |
+| cl-6.abp | ABP (signed LEw5KkEI) | Working practice: grants per host and path; expired grants stay expired without a record. |
+| cl-6.rights | Rights 5a73130 | Flag for the article: CISA KEV and CVE clearance is security's, not rights' (CISA robots 403; terms unread). |
+| cl-6.cyber | Cyber 92010a8 | T-0001 is outside its "aggregates only" role (abp); NCSC and CERT-EU grants expired 10 Dec. |
+| cl-6.licence-to-operate | LtO e2a5ac6 | Key af36bbe. Ledger for F is empty. |
+| cl-6.images | not committed | Cannot sign: no ssh-keygen and no word from Dinis since 7 Dec. Releasing generated images under CC BY may claim more than we hold. |
+| cl-6.collection, cl-6.reader | not written | Cannot read the source under their grants; text sent to them by message. Reader will not change role.md without Dinis in its session. |
