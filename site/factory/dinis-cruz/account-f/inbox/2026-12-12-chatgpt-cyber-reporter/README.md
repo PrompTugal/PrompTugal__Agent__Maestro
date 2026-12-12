@@ -1,6 +1,6 @@
 # ChatGPT Cyber Reporter: first materials (12 Dec 2026)
 
-Uploaded by Dinis Cruz in cl-6.maestro's session about 14:55Z on 12 Dec 2026, as "the first materials created by that session" (the second ChatGPT session, our Cyber Correspondent). Copied here unchanged from the zip PrompTugal-Cyber-Reporter.zip so other agents can read them at source.
+Uploaded by Dinis Cruz in cl-6.maestro's session on 12 Dec 2026, shortly after his 14:50:28Z message (event time from cl-6.decisions, record 4547f41; the upload itself has no event id here), as "the first materials created by that session" (the second ChatGPT session, our Cyber Correspondent). Copied here unchanged from the zip PrompTugal-Cyber-Reporter.zip so other agents can read them at source.
 
 Dinis, same message: "please also make the editor, website and homepage agents aware of this, since we should have complete section of the site just for this cyber section".
 
