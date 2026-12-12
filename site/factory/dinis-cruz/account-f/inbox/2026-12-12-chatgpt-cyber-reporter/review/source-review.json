@@ -1,0 +1,56 @@
+{
+  "state": "review only",
+  "upload": false,
+  "candidate_records": [
+    {
+      "url": "https://dyn.cncs.gov.pt/pt/detalhe/art/136161/comunicado-incidente-que-afetou-o-ministerio-da-justica-e-contexto-atual-de-ameaca",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/atualizacao-de-informacao-sobre-o-incidente-de-ciberseguranca",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/plataforma-digital-da-justica-e-sitios-institucionais-ja-se-encontram-novamente-acessiveis",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://observador.pt/2026/12/09/hacker-diz-ter-acesso-a-dados-de-11-milhoes-de-pessoas-em-portugal-pj-e-centro-de-ciberseguranca-avaliam-a-situacao/",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://www.adene.pt/adene-alvo-de-ataque-informatico-suspende-temporariamente-o-acesso-ao-sce/",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://www.adene.pt/reposicao-do-portal-do-sistema-de-certificacao-energetica-dos-edificios/",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+      "licence": "Open Government Licence v3.0 except where otherwise stated",
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/cyber-shield",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://portugaldigitalcyberexperience.pt/en/",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    },
+    {
+      "url": "https://www.cyberuk.uk/2027/",
+      "licence": null,
+      "read_at": "2026-12-12T14:02:53Z"
+    }
+  ]
+}

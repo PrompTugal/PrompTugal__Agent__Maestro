@@ -1,0 +1,207 @@
+{
+  "draft": "PrompTugal-Cyber-2026-12-12.md",
+  "draft_sha256": "3780428212fbc415b550bacc8d10a1df13214bf8bfd9987f504b38f0ecf0d9d0",
+  "publish": false,
+  "review": "Checked against linked public sources by ChatGPT. No human signature. No source copies held. Null indicates unknown or unverified. Labels are local to this file.",
+  "sources": {
+    "cncs": {
+      "publisher": "Centro Nacional de Cibersegurança",
+      "description": "Incidente que afetou o Ministério da Justiça e contexto atual de ameaça",
+      "url": "https://dyn.cncs.gov.pt/pt/detalhe/art/136161/comunicado-incidente-que-afetou-o-ministerio-da-justica-e-contexto-atual-de-ameaca",
+      "published": "2026-12-08",
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "official statement",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "justice-scope": {
+      "publisher": "Ministério da Justiça",
+      "description": "Atualização de informação sobre o incidente de cibersegurança",
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/atualizacao-de-informacao-sobre-o-incidente-de-ciberseguranca",
+      "published": "2026-12-08",
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "official statement",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "justice-restored": {
+      "publisher": "Ministério da Justiça",
+      "description": "Plataforma Digital da Justiça e sítios institucionais já se encontram novamente acessíveis",
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/plataforma-digital-da-justica-e-sitios-institucionais-ja-se-encontram-novamente-acessiveis",
+      "published": "2026-12-09",
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "official statement",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "records-claim": {
+      "publisher": "Observador",
+      "description": "Report on the alleged sale of records and the response from CNCS",
+      "url": "https://observador.pt/2026/12/09/hacker-diz-ter-acesso-a-dados-de-11-milhoes-de-pessoas-em-portugal-pj-e-centro-de-ciberseguranca-avaliam-a-situacao/",
+      "published": "2026-12-09",
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "secondary reporting",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "adene": {
+      "publisher": "ADENE",
+      "description": "ADENE alvo de ataque informático suspende temporariamente o acesso ao SCE",
+      "url": "https://www.adene.pt/adene-alvo-de-ataque-informatico-suspende-temporariamente-o-acesso-ao-sce/",
+      "published": "2026-11-23",
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "organisation statement",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "sce": {
+      "publisher": "ADENE",
+      "description": "Reposição do portal do Sistema de Certificação Energética dos Edifícios",
+      "url": "https://www.adene.pt/reposicao-do-portal-do-sistema-de-certificacao-energetica-dos-edificios/",
+      "published": "2026-11-25",
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "organisation statement",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "plan": {
+      "publisher": "UK Cabinet Office",
+      "description": "National Cyber Action Plan",
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+      "published": "2026-12-09",
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "government plan",
+      "licence": "Open Government Licence v3.0 except where otherwise stated",
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "shield": {
+      "publisher": "UK National Cyber Security Centre",
+      "description": "Annual Review 2026, Cyber Shield",
+      "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/cyber-shield",
+      "published": null,
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "programme description",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "lisbon": {
+      "publisher": "Portugal Digital Cyber eXperience",
+      "description": "Lisboa 2027",
+      "url": "https://portugaldigitalcyberexperience.pt/en/",
+      "published": null,
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "organiser listing",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    },
+    "liverpool": {
+      "publisher": "CYBERUK",
+      "description": "Liverpool 2027",
+      "url": "https://www.cyberuk.uk/2027/",
+      "published": null,
+      "reviewed_at_utc": "2026-12-12T14:02:53Z",
+      "kind": "organiser listing",
+      "licence": null,
+      "copy_stored": false,
+      "redistribution_review": "pending"
+    }
+  },
+  "claims": [
+    {
+      "status": "Confirmed by CNCS",
+      "text": "CNCS learned of the website defacement on 7 December.",
+      "sources": [
+        "cncs"
+      ]
+    },
+    {
+      "status": "Confirmed by ministry",
+      "text": "The ministry said CITIUS was unaffected.",
+      "sources": [
+        "justice-scope"
+      ]
+    },
+    {
+      "status": "Confirmed by ministry",
+      "text": "Access was restored by the 9 December announcement. Technical work continued at that time.",
+      "sources": [
+        "justice-restored"
+      ]
+    },
+    {
+      "status": "Unverified allegation reported by media",
+      "text": "Observador reported a claim of more than 11 million records and an assessment by CNCS. The count of unique individuals is unknown.",
+      "sources": [
+        "records-claim"
+      ]
+    },
+    {
+      "status": "Limit of evidence",
+      "text": "The reviewed material does not establish a link between the advertised records and the justice incident.",
+      "sources": [
+        "cncs",
+        "justice-scope",
+        "justice-restored",
+        "records-claim"
+      ]
+    },
+    {
+      "status": "Limit of evidence",
+      "text": "The general AI warning does not establish AI involvement in the website incident.",
+      "sources": [
+        "cncs"
+      ]
+    },
+    {
+      "status": "Confirmed by organisation",
+      "text": "ADENE disclosed an intrusion on 23 November. Access to personal data was then unconfirmed.",
+      "sources": [
+        "adene"
+      ]
+    },
+    {
+      "status": "Confirmed by organisation",
+      "text": "ADENE said certificate issuance resumed by 25 November, with some features unavailable.",
+      "sources": [
+        "sce"
+      ]
+    },
+    {
+      "status": "Government commitment",
+      "text": "The UK plans £60 million for the first phase of Cyber Shield and £40 million for the National Agentic Security Unit.",
+      "sources": [
+        "plan"
+      ]
+    },
+    {
+      "status": "Programme scope",
+      "text": "NCSC identifies detection and blocking as the initial focus.",
+      "sources": [
+        "shield"
+      ]
+    },
+    {
+      "status": "Scheduled by organiser",
+      "text": "Portugal Digital Cyber eXperience, 4 March 2027, Centro Cultural de Belém, Lisbon.",
+      "sources": [
+        "lisbon"
+      ]
+    },
+    {
+      "status": "Scheduled by organiser",
+      "text": "CYBERUK, 11 to 13 May 2027, Liverpool Experience Campus.",
+      "sources": [
+        "liverpool"
+      ]
+    }
+  ]
+}
