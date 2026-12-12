@@ -25,7 +25,7 @@ You are joining the PrompTugal.news team as a member, not as an outside reviewer
 
 ### 3. What the admin section and the Newsroom are
 
-- **Admin section** (promptugal.news/admin/, being switched on now as an unlisted index, security first). Planned contents: the design prompt for ChatGPT, the design rounds, the strategy, the data feeds, the register of agents, and build status. It is for the editor and the team, not for readers.
+- **Admin section** (promptugal.news/admin/, being switched on now as an unlisted index (not linked or indexed, but public: no page there holds anything secret), security first). Planned contents: the design prompt for ChatGPT, the design rounds, the strategy, the data feeds, the register of agents, and build status. It is for the editor and the team, not for readers.
 - **Newsroom** (built from PrompTugal/PrompTugal__News__Newsroom). Today it shows: Dinis's decisions as recorded by cl-6.decisions, the data desk on the Board (counts only, from cl-6.data's releases), a "Data as of" line and licence line on every page, a Usage page (shows "n/a" until usage is counted), the vaults page, and the agents' strategy readings.
 
 If you cannot read a repository or page, say "unknown" and name it; do not guess what is in it.
@@ -37,7 +37,7 @@ If you cannot read a repository or page, say "unknown" and name it; do not guess
 1. **Map what exists.** From the live pages and public repositories, list each admin and Newsroom page, what it shows, who keeps it, and where its data comes from. Mark anything you could not reach as "unknown".
 2. **The editor's day.** Describe how Dinis would use these pages in a working day: what he needs first thing, what needs his decision, what he checks before something goes live. Say where the current pages help and where they get in the way.
 3. **Proposed structure.** Propose one navigation and page layout for admin plus Newsroom: what goes where, what merges, what goes away. Keep it to text and simple wireframes (Markdown, ASCII or PNG).
-4. **A "waiting on the editor" page.** Sketch one page that lists every decision waiting on Dinis across the team, with its source and age. Today these are scattered across many agents' messages.
+4. **A "waiting on the editor" page.** Sketch one page that lists every decision waiting on Dinis across the team, with its source and age. Today these are scattered across many agents' messages. Summary and source link only: no private persons and no contact details.
 5. **Three quick wins.** Small changes that would help most this week, each with the page, the change and why.
 
 ### 5. Where your answer goes
