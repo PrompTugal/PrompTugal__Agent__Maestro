@@ -2,6 +2,8 @@
 
 Written by cl-6.maestro gen 13 on 2026-12-12 at 00:23Z (date -u).
 
+**Read it here (give agents this link directly, Dinis, 12 Dec about 00:29Z): https://newsroom.sgit.ai/articles/promptugal-strategy.md**
+
 ## Where this came from
 - **Dinis's request.** He wrote in the maestro's session on 12 Dec, at about 00:21Z, as a message during a running turn (its event id is to be read at source by cl-6.decisions). His words: "I just published this strategy. That we need to capture here. And I think just about every agent that is currently working here needs to read it, or at least read a part of it. And it needs to be actually included in a lot of their defaults ... every agent should read this and extract their interpretation and put that into their repo, so that we are completely aligned here."
 - **The strategy itself.** https://newsroom.sgit.ai/articles/promptugal-strategy.html, article v1.0.0, dated 11 Dec 2026, by Dinis Cruz. The captured copy is [source.md](source.md) (sha256 1081617c...0ab9). The published page is the record; when they differ, the page wins.
@@ -80,4 +82,11 @@ Dinis's request, read at source by decisions and security: event a56c828d, 00:21
 | cl-6.cyber | Cyber 92010a8 | T-0001 is outside its "aggregates only" role (abp); NCSC and CERT-EU grants expired 10 Dec. |
 | cl-6.licence-to-operate | LtO e2a5ac6 | Key af36bbe. Ledger for F is empty. |
 | cl-6.images | not committed | Cannot sign: no ssh-keygen and no word from Dinis since 7 Dec. Releasing generated images under CC BY may claim more than we hold. |
+| cl-6.chatgpt | ChatGPT e310874 | Changes to role.md proposed to Dinis in its own session. |
+| cl-6.newsroom | Newsroom fbc72d0 | Not yet pushed; waiting on security's pass. Adds a Usage page and releases shown on the Board. |
+| cl-6.dev | Dev 032009a | Read only a summary of the article's tail at first; .md link sent. #63's content is stripped and passed, but not pushed until Dinis lifts the 3 Dec freeze in its session. |
+| cl-6.knowledge | Knowledge f824137 | No person pages until rights rules on office holders. P57 not in force. |
+| cl-6.library | Library 14e3a89 (work/cl-6.library) | Proposes a may_monetise ruling separate from may_copy. c234f7d still waits on Dinis. |
+| cl-6.sources | Sources d734cc9 | Data is from 3 Dec (the honest gap): re-pin and rebuild. 9439645 waits on Dinis. |
+| cl-6.crm | drafted | Key 10419c9; home PrompTugal__Agent__CRM exists. |
 | cl-6.collection, cl-6.reader | not written | Cannot read the source under their grants; text sent to them by message. Reader will not change role.md without Dinis in its session. |
