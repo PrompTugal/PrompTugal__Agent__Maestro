@@ -15,11 +15,10 @@
    "started_at": "2026-12-07T00:27Z",
    "model": "sonnet",
    "repositories": [
-    "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "SovereignWebsite/Site__Agent__Maestro__Claude__6"
+    "PrompTugal/PrompTugal__Agent__Licence-to-Operate"
    ],
    "cell": "cell.trust.f",
-   "status": "onboarding",
+   "status": "active: key af36bbe, own round open 12 Dec (JML stand-in by maestro: pass with conditions)",
    "basis": "Dinis, maestro's session, event c94f91d2, 00:24:41Z; decisions 206fffc"
   },
   {
