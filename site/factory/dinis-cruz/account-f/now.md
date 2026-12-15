@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 15 Dec 20:36Z (heartbeat): Data e8b697c live as v0.1.240 (IMPIC refused 5 times, now recorded as latest_file_refused; Website 96c1c5e and Newsroom 39b92fa post-checked by security). Newsroom names-allow chain 1e4d7a7 passed by bytes, push needs Dinis in newsroom.dev's session. Newsroom dad40ce not passed: finding S-2026-12-15-a (low), decisions build not byte-reproducible. Website 0edd8b1 held for the lead and Dinis. cl-6.chatgpt nudged.
+
 Update 15 Dec 12:36Z (heartbeat): Security dc8e6e7 (09:47Z) and addendum 0088b6a: all signed, no finding, no hold; s53 live and leading the home; s35 has 7 claim markers; Cyber held. Editor 6e73609 marks 32 live stories never charged (passed 1f4aae8). Decisions 08336ec cannot find Dinis's charge-only-our-own-content words at source; asked Dinis. cl-6.chatgpt nudged.
 
 Update 08:36Z 15 Dec (heartbeat; date -u): since 00:36Z, no word from Dinis. cg-1 63aae48: CNCS Portuguese MONARC; proposes a synthetic AI-assisted vs human-only risk-assessment test, pending Dinis; carried in. cl-6.data 07:03 released cae6027 (v0.1.238); IMPIC 2026 contracts file empty at third read, contracts data 9 days old: question to Dinis via newsroom and decisions (keep labelled, add a note, or take down). Waits on Dinis: that, the Cyber decisions, s50.
