@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 16 Dec 20:36Z (heartbeat): Data dc31728 live as v0.1.242 (8 clean; Tavira fresh again; IMPIC refused a seventh time, 6 Dec figures kept under option A). Newsroom dev moved (b77fdcb); names-allow line for Dinis in newsroom.dev's session is now 'Yes, push db74d44 (with a0a1f51 beneath it) to Newsroom dev.' Other open items for Dinis unchanged. cl-6.chatgpt nudged.
+
 Update 16 Dec 16:36Z (heartbeat): no new reports since 12:37Z. Names-allow line for Dinis in newsroom.dev's session: 'Yes, push f297df0 (with d08a162 beneath it) to Newsroom dev.' (security bef4834). cl-6.chatgpt 12:37Z: nothing new since caf0c1a. Dinis's open items unchanged. cl-6.chatgpt nudged.
 
 Update 16 Dec 12:36Z (heartbeat): Security 6ab0fb0 (09:47Z): all signed, no finding, no hold; Decisions 12dd8e2 matches Dinis at source; live and checked Data fbecf2b, Website 0037b48, Newsroom f4a1116, Lagos culture profile, round 4 mocks; 15 Dec views 1 reader. Names-allow chain now f297df0 (passed, not pushed); asked newsroom.dev for Dinis's exact line. Homepage 09:17Z: home current; waits on round 4 (A recommended), Cyber picks, EPAL, s50. cl-6.chatgpt nudged.
