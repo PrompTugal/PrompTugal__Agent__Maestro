@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 17 Dec 20:36Z (heartbeat): ChatGPT 8c5a7e2 carried in cg-1 d72a7f0 (datacentre01: AICEP ranks Portugal 2nd of 33 on projected data-centre capacity; mostly announcements; proposes an assurance ledger; facts unchecked). Data c09fbb4 live as v0.1.244, 9 sources clean, contracts still IMPIC's 16 Dec file. Open for Dinis unchanged. cl-6.chatgpt nudged.
+
 Update 17 Dec 12:36Z (heartbeat): Homepage 09:20Z: home current, IMPIC 1,613 contracts and s32 updated live. Security ac42137 (09:47Z): all signed, no finding, no hold; em dash fix passed; s32 figures recomputed; 6e73609's label undone and 0edd8b1 withdrawn; contracts card always dated; Lagos profile credit. Open for Dinis: names-allow push word in newsroom.dev, charging line wording, views test record, homepage picks (round 4, Cyber, EPAL, s50), tabletop study. cl-6.chatgpt nudged.
 
 Update 17 Dec 08:36Z (heartbeat): ChatGPT 4b40560 carried in cg-1 2b5de1b (swiss01: Swiss NCSC 101 reports in early Dec vs 82 in Nov; claim that PT 2027-2031 cyber strategy approved, cited link may not support it; facts unchecked). Data 6896d96 live as v0.1.243 about 15 min late: IMPIC file usable again (1,613 contracts); an em dash in a company name failed the wording check, fixed with security (71d5835 plus one-off data fix). Names-allow chain now 24e9de1 over 4f6a96b; newsroom.dev also accepts 'Yes, push the names-allow chain to Newsroom dev.' Open for Dinis unchanged. cl-6.chatgpt nudged.
