@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 17 Dec 08:36Z (heartbeat): ChatGPT 4b40560 carried in cg-1 2b5de1b (swiss01: Swiss NCSC 101 reports in early Dec vs 82 in Nov; claim that PT 2027-2031 cyber strategy approved, cited link may not support it; facts unchecked). Data 6896d96 live as v0.1.243 about 15 min late: IMPIC file usable again (1,613 contracts); an em dash in a company name failed the wording check, fixed with security (71d5835 plus one-off data fix). Names-allow chain now 24e9de1 over 4f6a96b; newsroom.dev also accepts 'Yes, push the names-allow chain to Newsroom dev.' Open for Dinis unchanged. cl-6.chatgpt nudged.
+
 Update 17 Dec 00:36Z (heartbeat): cl-6.chatgpt carried in cg-1/coordination 1cd874c (unsigned, 17:28Z 16 Dec) as ChatGPT 679435a: CERT-EU holiday guidance, Modat/CERT.PT, proposed tabletop time-to-remediation study (needs Dinis). Security 1d769c7 (20:47Z): all signed, no finding, no hold; names-allow db74d44 bytes passed; ABP 693805e notes the charging rule in P99; cg-1 hosts to rights before any import. Open for Dinis: names-allow push word in newsroom.dev, charging line wording, views test record, homepage picks, tabletop study. cl-6.chatgpt nudged.
 
 Update 16 Dec 20:36Z (heartbeat): Data dc31728 live as v0.1.242 (8 clean; Tavira fresh again; IMPIC refused a seventh time, 6 Dec figures kept under option A). Newsroom dev moved (b77fdcb); names-allow line for Dinis in newsroom.dev's session is now 'Yes, push db74d44 (with a0a1f51 beneath it) to Newsroom dev.' Other open items for Dinis unchanged. cl-6.chatgpt nudged.
