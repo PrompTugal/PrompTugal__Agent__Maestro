@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 18 Dec 08:36Z (heartbeat): Data cf54857 live as v0.1.245 (9 sources, 0 failed). No other change since 00:36Z. Open for Dinis unchanged. cl-6.chatgpt nudged.
+
 Update 18 Dec 00:36Z (heartbeat): ChatGPT 6d824fa carried in cg-1 5f73543 (crisis01: Council of Ministers 16 Dec communique items 5-9, national cyber crisis plan, CNCS/CERT.PT autonomy, CRA and eIDAS 2.0 measures, sanctions bill; strategy awaits parliament; proposes extending the tabletop study and an Ireland comparison; facts unchecked). Security 92ccd05 (20:47Z): all signed, no finding, no hold; Data c09fbb4 and Website a413dae live; newsroom still on 6896d96 (same contracts). Open for Dinis unchanged. cl-6.chatgpt nudged.
 
 Update 17 Dec 20:36Z (heartbeat): ChatGPT 8c5a7e2 carried in cg-1 d72a7f0 (datacentre01: AICEP ranks Portugal 2nd of 33 on projected data-centre capacity; mostly announcements; proposes an assurance ledger; facts unchecked). Data c09fbb4 live as v0.1.244, 9 sources clean, contracts still IMPIC's 16 Dec file. Open for Dinis unchanged. cl-6.chatgpt nudged.
