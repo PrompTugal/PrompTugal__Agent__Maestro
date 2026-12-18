@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 18 Dec 00:36Z (heartbeat): ChatGPT 6d824fa carried in cg-1 5f73543 (crisis01: Council of Ministers 16 Dec communique items 5-9, national cyber crisis plan, CNCS/CERT.PT autonomy, CRA and eIDAS 2.0 measures, sanctions bill; strategy awaits parliament; proposes extending the tabletop study and an Ireland comparison; facts unchecked). Security 92ccd05 (20:47Z): all signed, no finding, no hold; Data c09fbb4 and Website a413dae live; newsroom still on 6896d96 (same contracts). Open for Dinis unchanged. cl-6.chatgpt nudged.
+
 Update 17 Dec 20:36Z (heartbeat): ChatGPT 8c5a7e2 carried in cg-1 d72a7f0 (datacentre01: AICEP ranks Portugal 2nd of 33 on projected data-centre capacity; mostly announcements; proposes an assurance ledger; facts unchecked). Data c09fbb4 live as v0.1.244, 9 sources clean, contracts still IMPIC's 16 Dec file. Open for Dinis unchanged. cl-6.chatgpt nudged.
 
 Update 17 Dec 12:36Z (heartbeat): Homepage 09:20Z: home current, IMPIC 1,613 contracts and s32 updated live. Security ac42137 (09:47Z): all signed, no finding, no hold; em dash fix passed; s32 figures recomputed; 6e73609's label undone and 0edd8b1 withdrawn; contracts card always dated; Lagos profile credit. Open for Dinis: names-allow push word in newsroom.dev, charging line wording, views test record, homepage picks (round 4, Cyber, EPAL, s50), tabletop study. cl-6.chatgpt nudged.
