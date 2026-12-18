@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 18 Dec 20:36Z (heartbeat): Data released 9897e6a, live as v0.1.246 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin not yet reported. cl-6.chatgpt found nothing new since 6d824fa at 16:36Z; nudged again. Open for Dinis unchanged.
+
 Update 18 Dec 16:36Z (heartbeat): Newsroom repinned to Data cf54857 (1,595 contracts), live as ff38e0d, on cl-6.newsroom's word. Names-allow chain now aa63cad over 947e393; Dinis's line in newsroom.dev: 'Yes, push the names-allow chain to Newsroom dev.' Open for Dinis otherwise unchanged. cl-6.chatgpt nudged.
 
 Update 18 Dec 12:36Z (heartbeat): Security e108762 (09:47Z): all signed, no finding, no hold; Data cf54857 (1,595 contracts) and Website dba930a live; Newsroom still on 6896d96 (1,613), asked newsroom.dev why. Open for Dinis unchanged. cl-6.chatgpt nudged.
