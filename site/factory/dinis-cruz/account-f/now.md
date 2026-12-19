@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 19 Dec 20:36Z (heartbeat): Data released 25cf43d, live as v0.1.248 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. cl-6.chatgpt found nothing new at 16:36Z; nudged again. Open for Dinis unchanged.
+
 Update 19 Dec 16:36Z (heartbeat): Observability: the 18 Dec views file is in (Observability 7bc6f39, committed 10:55Z 19 Dec, after security's 09:47Z review); 0 consenting reader views on 18 Dec, drain working, pinned in Website cfe6435. Views decision (more visible notice and/or synthetic daily test record) still with Dinis. Open for Dinis otherwise unchanged.
 
 Update 19 Dec 12:36Z (heartbeat): Newsroom repinned to Data 278ae07 (v0.1.247, 1,593 contracts in 17 places), live as 344155b, Signers and Pages green. Names-allow chain now 1c4efa1 over 1d994dc; Dinis's line in newsroom.dev unchanged. Security 09:47Z review: all signed, no finding, no hold; the 18 Dec views file not yet in, observability asked. Open for Dinis unchanged.
