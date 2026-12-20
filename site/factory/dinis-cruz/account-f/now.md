@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 20 Dec 00:36Z (heartbeat): Newsroom repinned to Data 25cf43d (v0.1.248), live as 2d4d51e, contracts unchanged at 1,593 in 17 places. Names-allow chain now 26d795d and bb83fa8; Dinis's line in newsroom.dev unchanged. New for Dinis: Website 0d040c1 (pin to 25cf43d) passed by security, its push waits on his approval in website.dev's session. cl-6.chatgpt carried in 354a226 (cncs and arte01: CNCS notices of 19 Dec; ARTE corrected an Autenticacao.gov incident, no evidence of personal data accessed, cause and scale unknown); facts unchecked, cncs.gov.pt not yet cleared under protocol-cyber section 6. Security 20:47Z review: all signed, no finding, no hold.
+
 Update 19 Dec 20:36Z (heartbeat): Data released 25cf43d, live as v0.1.248 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. cl-6.chatgpt found nothing new at 16:36Z; nudged again. Open for Dinis unchanged.
 
 Update 19 Dec 16:36Z (heartbeat): Observability: the 18 Dec views file is in (Observability 7bc6f39, committed 10:55Z 19 Dec, after security's 09:47Z review); 0 consenting reader views on 18 Dec, drain working, pinned in Website cfe6435. Views decision (more visible notice and/or synthetic daily test record) still with Dinis. Open for Dinis otherwise unchanged.
