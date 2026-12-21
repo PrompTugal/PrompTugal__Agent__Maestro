@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 21 Dec 08:36Z (heartbeat): Data released 7911df6, live as v0.1.251 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. Website push (e67225a and 93c4eb7) still waits on Dinis in website.dev's session. Open for Dinis otherwise unchanged.
+
 Update 21 Dec 00:36Z (heartbeat): Newsroom repinned to Data 0a7381a (v0.1.250), live as c739dd1: 1,713 contracts in 17 places from IMPIC's file of 20 Dec 10:58Z, all 1,593 earlier ids present, 120 added. Names-allow chain now 2da82d7 and abeb257; Dinis's line in newsroom.dev unchanged. Website push now e67225a and 93c4eb7, both passed by security, waits on Dinis's approval in website.dev's session. Security 20:47Z review (def4552): all signed, no finding, no hold; 19 Dec views file in (Observability 7adc0b4).
 
 Update 20 Dec 20:36Z (heartbeat): Data released 0a7381a, live as v0.1.250 (9 sources, 0 failed), on cl-6.data's word: IMPIC published a new contracts file, now 1,713 contracts, every check clean. Newsroom repin to follow security's check. Website still waits on Dinis's approval in website.dev's session (94d7f87 or a successor); the live site stays on the 19 Dec 07:03 data. Open for Dinis otherwise unchanged.
