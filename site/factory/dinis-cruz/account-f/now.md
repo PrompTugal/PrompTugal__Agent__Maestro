@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 22 Dec 00:36Z (heartbeat): Newsroom repinned to Data 4106db7 (v0.1.252), live as 0641ba6, contracts unchanged at 1,677 in 17 places. Names-allow chain now e86ba42 and 1d4403d. Still STUCK on Dinis: website.dev's push, now 292aa82, 3f5265a and 3155170, all passed by security; the live site is still on the 19 Dec data. Security 20:47Z review (4482efe): all signed, no finding, no hold; 20 Dec views file in (Observability 63111ba).
+
 Update 21 Dec 20:36Z (heartbeat): Data released 4106db7, live as v0.1.252 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. Still STUCK on Dinis: website.dev's push (live home still the 19 Dec build). Open for Dinis otherwise unchanged.
 
 Update 21 Dec 12:36Z (heartbeat): STUCK, needs Dinis: the live home page is the 19 Dec build (no Data as of label, still says Week 51) because cl-6.website.dev's push to dev has been refused by its session's permission guard since 19 Dec evening; only Dinis can approve it there (session_016CrbJNKnbndw5U5FoF2kYE). Website commits waiting, passed by security: 4457486 and fca23f0. Newsroom repinned to Data 7911df6 (v0.1.251), live as 276b057, 1,677 contracts in 17 places: the 90-day window start moved to 22 Sep and 36 contracts of 21 Sep aged out, none added or changed. Names-allow chain now 9d2a761 and 03daef5. Security 09:47Z review (3ab1bcf): all signed, no finding, no hold.
