@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 23 Dec 12:36Z (heartbeat): Newsroom repinned to Data 2c063ad (v0.1.255), live as dafa190, 1,617 contracts in 17 places (window start moved to 24 Sep, 18 aged out). Names-allow chain now 3bc0194 and eb64c28. Security 09:47Z review: all signed, no finding, no hold. Security S-2026-12-23-a (low, Security 0b5165a): its own browser tests on 22 Dec sent 11 made-up records to the live counter; no reader data, dropped by the drain, no count changed; method fixed; website.dev asked whether its tests had the same gap. Observability's first "under 5" day file passes. Still STUCK on Dinis: the eight-commit website push before 26 Dec; live site on 19 Dec data.
+
 Update 23 Dec 08:36Z (heartbeat): Data released 2c063ad, live as v0.1.255 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. The website set stays on edba121. Still STUCK on Dinis: the eight-commit website push in website.dev's session, needed before 26 Dec; live site still on 19 Dec data. Open for Dinis otherwise unchanged.
 
 Update 23 Dec 00:36Z (heartbeat): Security 20:47Z review (4397b10): all signed, clean, no hold; five findings on 22 Dec (S-2026-12-22-a to -e), every fix passed, none live because the website push waits on Dinis. Dinis asked about the website push repeatedly on 22 Dec (09:21Z to 20:36Z); no answer yet. Order for Dinis: (1) eight website commits before 26 Dec, (2) privacy text Rights 2f330ae, (3) old day files, (4) names-allow push. Live site still on 19 Dec data.
