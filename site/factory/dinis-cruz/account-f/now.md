@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 23 Dec 08:36Z (heartbeat): Data released 2c063ad, live as v0.1.255 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. The website set stays on edba121. Still STUCK on Dinis: the eight-commit website push in website.dev's session, needed before 26 Dec; live site still on 19 Dec data. Open for Dinis otherwise unchanged.
+
 Update 23 Dec 00:36Z (heartbeat): Security 20:47Z review (4397b10): all signed, clean, no hold; five findings on 22 Dec (S-2026-12-22-a to -e), every fix passed, none live because the website push waits on Dinis. Dinis asked about the website push repeatedly on 22 Dec (09:21Z to 20:36Z); no answer yet. Order for Dinis: (1) eight website commits before 26 Dec, (2) privacy text Rights 2f330ae, (3) old day files, (4) names-allow push. Live site still on 19 Dec data.
 
 Update 22 Dec 20:36Z (heartbeat): Data released c2e5cbc (v0.1.254, same 1,635 contracts), passed by security (32eb2a8). Newsroom repinned to it, live as ba566ba. Names-allow chain now b237af7 and b96aa53. The website set stays on edba121 (no rebuild; newer data goes on top after the push), agreed with the website lead. List for Dinis, in website.dev's session only (session_016CrbJNKnbndw5U5FoF2kYE): A, push approval for edba121, 3fe552b, 3ce20ff, f386f61, 4caf92d, 2081716, f1c599a, 5af9b6d (all passed; needed before 26 Dec); B, approve the privacy text at Rights 2f330ae by name, which releases a375b70 and 519c30c and asks everyone again. Live site still cfe6435 (19 Dec data).
