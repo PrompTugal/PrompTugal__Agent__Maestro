@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 24 Dec 08:36Z (heartbeat): Data released ae8fa34, live as v0.1.257 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. Still STUCK on Dinis: the eight-commit website push (edba121 to 5af9b6d) in website.dev's session; 24 and 25 Dec are the last days for s54 (26 Dec to 1 Jan) to be on time; live site on 19 Dec data.
+
 Update 24 Dec 00:36Z (heartbeat): Newsroom repinned to Data ae44a1c (v0.1.256), live as 744fbff, 1,617 contracts unchanged. Names-allow chain now held at 3bc0194 and eb64c28, no further rebasing. Security 20:47Z review: all signed, clean, no hold. Still STUCK on Dinis: the eight-commit website push (edba121 to 5af9b6d) in website.dev's session; 24 and 25 Dec are the last days for s54 to be on time; live site on 19 Dec data.
 
 Update 23 Dec 20:36Z (heartbeat): Data released ae44a1c, live as v0.1.256 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. Still STUCK on Dinis: the eight-commit website push (edba121 to 5af9b6d) in website.dev's session, needed before 26 Dec; live site on 19 Dec data. Open for Dinis otherwise unchanged.
