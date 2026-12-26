@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 26 Dec 04:36Z (heartbeat): Security confirmed Data a1afffb (v0.1.260) passed at 18:08Z on 25 Dec (Security 1e48403): 1,564 contracts, same ids as live 084e24f, so Newsroom waits for the next release (due about 07:06Z today) instead of repinning. Still STUCK on Dinis: the eight-commit website push (edba121 to 5af9b6d) in website.dev's session; may go out unchanged any day up to 1 Jan. Live site on 19 Dec data.
+
 Update 25 Dec 20:51Z (correction, from security's 20:47Z review): my 20:36Z line was wrong that a late push must wait for the Editor. s54 gives each event with its date, so it stays true to 1 Jan; the eight commits may go out unchanged on any day up to then, and nobody should change the set to refresh s54 first (two commits fix live privacy faults; a change would mean new checks and a new ask of Dinis). Any s54 update can be a later commit. From 2 Jan the Editor decides on s54 before the push. Security: all signed, no finding, no hold.
 
 Update 25 Dec 20:36Z (heartbeat): Data released a1afffb, live as v0.1.260 (9 sources, 0 failed), on cl-6.data's word; Newsroom repin to follow security's check. Still STUCK on Dinis: the eight-commit website push (edba121 to 5af9b6d) in website.dev's session; s54 (26 Dec to 1 Jan) will now start late unless approved tonight; if later, the Editor must look at s54 again before it goes out. Live site on 19 Dec data.
