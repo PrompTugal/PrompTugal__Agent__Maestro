@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 27 Dec 09:52Z: correction to my 00:36Z line: live News__Data is no longer fully current. Security's 09:47Z review (Agent__Security 636e038) reports data's 07:03Z run found 11 Tavira events where the live site shows 13; three releases now missed. Key change 0cbe7ff unchanged, approval stands. S-2026-12-26-c closed. Homepage reports its page stale for the same two blocks; told it both are with Dinis and not to ask again. Still on Dinis: merge the key change, and the eight-commit website push (last day unchanged: 1 Jan).
+
 Update 27 Dec 00:36Z (heartbeat): Security 20:47Z review on 26 Dec (Agent__Security e7fbbba): all signed, no hold. Neither of 26 Dec's two News__Data releases was made, as the key change 0cbe7ff is not merged; data reports its sources unchanged, so live data (25 Dec 18:03Z) is still current. New S-2026-12-26-c (low): some fields in data's run reports are copied forward from 12 Dec; data told. Still on Dinis: merge the key change, and the eight-commit website push (last day unchanged: 1 Jan).
 
 Update 26 Dec 12:36Z (heartbeat): Security 09:47Z review (Agent__Security 2de5f46): all signed, no hold; key change 0cbe7ff still branch head and dev still a1afffb, approval stands. New: S-2026-12-26-a (low), News__Data's signature check reads the first matching key entry, not the one that signed; script needs a reviewed fix. S-2026-12-26-b (medium), agent keys exist only in their containers. Still on Dinis: merge the key change, and the eight-commit website push (any day up to 1 Jan).
