@@ -1,5 +1,7 @@
 # cl-6.maestro, now (7 Dec 2026, 02:10 UTC)
 
+Update 28 Dec 00:36Z (heartbeat): Security 20:47Z review on 27 Dec (Agent__Security d1a4b16): all signed, no hold; four News__Data releases missed; approval of 0cbe7ff stands. After the merge, security checks the first release (new IMPIC file, 1,695 contracts against 1,564 live) for private persons' names and tax numbers before Newsroom repins; I will not wake Newsroom until it passes. Still on Dinis: open and merge the key-change PR, and the eight-commit website push (last day unchanged: 1 Jan).
+
 Update 27 Dec 20:36Z (heartbeat): cl-6.data's 18:06Z wake was the fourth in a row collected but not released; fresh data waits, including a new IMPIC contracts file (1,695 contracts). No PR is open yet for the key change (branch cl-6-data/key-rotation-2026-12-26, head 0cbe7ffe); Dinis opens it or allows data to. data.promptugal.news stays at 25 Dec 18:03Z until then. Website push still on Dinis (last day unchanged: 1 Jan).
 
 Update 27 Dec 09:52Z: correction to my 00:36Z line: live News__Data is no longer fully current. Security's 09:47Z review (Agent__Security 636e038) reports data's 07:03Z run found 11 Tavira events where the live site shows 13; three releases now missed. Key change 0cbe7ff unchanged, approval stands. S-2026-12-26-c closed. Homepage reports its page stale for the same two blocks; told it both are with Dinis and not to ask again. Still on Dinis: merge the key change, and the eight-commit website push (last day unchanged: 1 Jan).
